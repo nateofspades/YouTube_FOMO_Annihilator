@@ -1,7 +1,7 @@
 {
   "slug": "ai-podcasts",
   "title": "AI podcasts",
-  "generated_at": "2026-11-27T18:30:27.086471Z",
+  "generated_at": "2026-11-28T17:13:46.742857Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,21 +11,21 @@
       "handle": "UCJIfeSCssxSC_Dhc5s7woww",
       "source_type": "AI podcast",
       "channel_id": "UCJIfeSCssxSC_Dhc5s7woww",
-      "recent_video_count": 21
+      "recent_video_count": 18
     },
     {
       "name": "Dwarkesh Patel",
       "handle": "UCXl4i9dYBrFOabk0xGmbkRA",
       "source_type": "AI podcast",
       "channel_id": "UCXl4i9dYBrFOabk0xGmbkRA",
-      "recent_video_count": 7
+      "recent_video_count": 8
     },
     {
       "name": "Latent Space",
       "handle": "UCxBcwypKK-W3GHd_RZ9FZrQ",
       "source_type": "AI podcast",
       "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "Cognitive Revolution",
@@ -39,7 +39,7 @@
       "handle": "UCSI7h9hydQ40K5MJHnCrQvw",
       "source_type": "AI podcast",
       "channel_id": "UCSI7h9hydQ40K5MJHnCrQvw",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "The TWIML AI Podcast",
@@ -81,7 +81,7 @@
       "handle": "UCKARTq-t5SPMzwtft8FWwnA",
       "source_type": "AI podcast",
       "channel_id": "UCKARTq-t5SPMzwtft8FWwnA",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "Machine Gods",
@@ -109,14 +109,14 @@
       "handle": "UCZcR2SVWaGWNlMqPxvQS3vw",
       "source_type": "AI podcast",
       "channel_id": "UCZcR2SVWaGWNlMqPxvQS3vw",
-      "recent_video_count": 8
+      "recent_video_count": 6
     },
     {
       "name": "Machine Learning Street Talk",
       "handle": "UCMLtBahI5DMrt0NPvDSoIRQ",
       "source_type": "AI podcast",
       "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "recent_video_count": 9
+      "recent_video_count": 7
     },
     {
       "name": "Eye on AI",
@@ -144,7 +144,7 @@
       "handle": "UCG6qpjVnBTTT8wLGBygANOQ",
       "source_type": "AI podcast",
       "channel_id": "UCG6qpjVnBTTT8wLGBygANOQ",
-      "recent_video_count": 16
+      "recent_video_count": 14
     },
     {
       "name": "Interconnects",
@@ -193,7 +193,7 @@
       "handle": "UCBKM3HATRILZyG9jGNJKGXQ",
       "source_type": "AI podcast",
       "channel_id": "UCBKM3HATRILZyG9jGNJKGXQ",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "The Robot Brains Podcast",
@@ -228,14 +228,14 @@
       "handle": "UC-DRzaGnL_vtBUpCFH5M0tg",
       "source_type": "AI podcast",
       "channel_id": "UC-DRzaGnL_vtBUpCFH5M0tg",
-      "recent_video_count": 16
+      "recent_video_count": 12
     },
     {
       "name": "Decoder with Nilay Patel",
       "handle": "UCYRwJnCWfBqFHEHrgc18FFw",
       "source_type": "AI podcast",
       "channel_id": "UCYRwJnCWfBqFHEHrgc18FFw",
-      "recent_video_count": 12
+      "recent_video_count": 9
     },
     {
       "name": "The Vergecast",
@@ -256,7 +256,7 @@
       "handle": "UCXi7Hg2nSB40ujzM2CMtF-Q",
       "source_type": "AI podcast",
       "channel_id": "UCXi7Hg2nSB40ujzM2CMtF-Q",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "Gradient Dissent",
@@ -326,7 +326,7 @@
       "playlist_id": "PLM4u6XbiXf5rnUvH5NLdV_It2QLgbHBDZ",
       "source_type": "AI podcast",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "Training Data (Sequoia)",
@@ -343,7 +343,7 @@
       "recent_video_count": 2
     }
   ],
-  "candidate_count": 176,
+  "candidate_count": 164,
   "results": [
     {
       "video_id": "ufvSPf329pA",
@@ -352,7 +352,7 @@
       "channel_title": "Dwarkesh Patel",
       "source_type": "AI podcast",
       "published_at": "2026-11-26T21:33:01Z",
-      "view_count": 274222,
+      "view_count": 371596,
       "duration_minutes": 2,
       "url": "https://www.youtube.com/watch?v=ufvSPf329pA"
     },
@@ -363,7 +363,7 @@
       "channel_title": "The Pragmatic Engineer",
       "source_type": "AI podcast",
       "published_at": "2026-11-25T17:26:20Z",
-      "view_count": 154693,
+      "view_count": 188115,
       "duration_minutes": 111,
       "url": "https://www.youtube.com/watch?v=9oNvKMd7xJo"
     },
@@ -374,7 +374,7 @@
       "channel_title": "80,000 Hours",
       "source_type": "AI podcast",
       "published_at": "2026-11-24T16:43:28Z",
-      "view_count": 106437,
+      "view_count": 136822,
       "duration_minutes": 117,
       "url": "https://www.youtube.com/watch?v=aRvrREUmm5g"
     },
@@ -385,20 +385,9 @@
       "channel_title": "Google DeepMind",
       "source_type": "AI podcast",
       "published_at": "2026-11-24T17:51:08Z",
-      "view_count": 92349,
+      "view_count": 98149,
       "duration_minutes": 43,
       "url": "https://www.youtube.com/watch?v=K8rdrWQRd20"
-    },
-    {
-      "video_id": "yTR5sD5KwD4",
-      "title": "Jensen Huang’s fall makes Anthropic’s IPO look even stranger",
-      "channel_id": "UCYRwJnCWfBqFHEHrgc18FFw",
-      "channel_title": "Decoder with Nilay Patel",
-      "source_type": "AI podcast",
-      "published_at": "2026-11-21T14:00:20Z",
-      "view_count": 43336,
-      "duration_minutes": 36,
-      "url": "https://www.youtube.com/watch?v=yTR5sD5KwD4"
     },
     {
       "video_id": "934FkIUF70Q",
@@ -407,7 +396,7 @@
       "channel_title": "AI Agents Podcast",
       "source_type": "AI podcast",
       "published_at": "2026-11-24T15:00:06Z",
-      "view_count": 30912,
+      "view_count": 40508,
       "duration_minutes": 54,
       "url": "https://www.youtube.com/watch?v=934FkIUF70Q"
     },
@@ -418,31 +407,9 @@
       "channel_title": "How I AI",
       "source_type": "AI podcast",
       "published_at": "2026-11-25T13:00:09Z",
-      "view_count": 23839,
+      "view_count": 26029,
       "duration_minutes": 32,
       "url": "https://www.youtube.com/watch?v=HnUtw3IWT3k"
-    },
-    {
-      "video_id": "8kUT9jtv_pQ",
-      "title": "AI Solves Riemann Hypothesis, Stock Market Plunges, The Mansion Section | Diet TBPN",
-      "channel_id": "UC-DRzaGnL_vtBUpCFH5M0tg",
-      "channel_title": "TBPN",
-      "source_type": "AI podcast",
-      "published_at": "2026-11-21T01:08:28Z",
-      "view_count": 17800,
-      "duration_minutes": 28,
-      "url": "https://www.youtube.com/watch?v=8kUT9jtv_pQ"
-    },
-    {
-      "video_id": "1u53LuSkKXM",
-      "title": "What If Anthropic Can't Pay Its Bills?",
-      "channel_id": "UCaKiCexVhZ459j9sZ2e7XdQ",
-      "channel_title": "Big Technology",
-      "source_type": "AI podcast",
-      "published_at": "2026-11-22T02:24:00Z",
-      "view_count": 17276,
-      "duration_minutes": 8,
-      "url": "https://www.youtube.com/watch?v=1u53LuSkKXM"
     },
     {
       "video_id": "RwYz8XhZiu0",
@@ -451,9 +418,42 @@
       "channel_title": "a16z",
       "source_type": "AI podcast",
       "published_at": "2026-11-23T15:30:33Z",
-      "view_count": 16873,
+      "view_count": 19078,
       "duration_minutes": 66,
       "url": "https://www.youtube.com/watch?v=RwYz8XhZiu0"
+    },
+    {
+      "video_id": "1u53LuSkKXM",
+      "title": "What If Anthropic Can't Pay Its Bills?",
+      "channel_id": "UCaKiCexVhZ459j9sZ2e7XdQ",
+      "channel_title": "Big Technology",
+      "source_type": "AI podcast",
+      "published_at": "2026-11-22T02:24:00Z",
+      "view_count": 18246,
+      "duration_minutes": 8,
+      "url": "https://www.youtube.com/watch?v=1u53LuSkKXM"
+    },
+    {
+      "video_id": "Qe9d9dWyED0",
+      "title": "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI",
+      "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
+      "channel_title": "Latent Space",
+      "source_type": "AI podcast",
+      "published_at": "2026-11-25T22:11:27Z",
+      "view_count": 15340,
+      "duration_minutes": 54,
+      "url": "https://www.youtube.com/watch?v=Qe9d9dWyED0"
+    },
+    {
+      "video_id": "aAbtjH0-oQQ",
+      "title": "Why Transparency Matters for AI Security",
+      "channel_id": "UCHuiy8bXnmK5nisYHUd1J5g",
+      "channel_title": "NVIDIA",
+      "source_type": "AI podcast",
+      "published_at": "2026-11-24T11:00:17Z",
+      "view_count": 14801,
+      "duration_minutes": 15,
+      "url": "https://www.youtube.com/watch?v=aAbtjH0-oQQ"
     }
   ]
 }

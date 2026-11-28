@@ -1,7 +1,7 @@
 {
   "slug": "ai-agents-and-automation",
   "title": "AI agents and automation",
-  "generated_at": "2026-11-27T18:30:27.086471Z",
+  "generated_at": "2026-11-28T17:13:46.742857Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -18,21 +18,21 @@
       "handle": "@AlexFinnOfficial",
       "source_type": "AI agent and automation",
       "channel_id": "UCfQNB91qRP_5ILeu_S_bSkg",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Matthew Berman",
       "handle": "@matthew_berman",
       "source_type": "AI agent and automation",
       "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "recent_video_count": 7
+      "recent_video_count": 6
     },
     {
       "name": "Cole Medin",
       "handle": "@ColeMedin",
       "source_type": "AI agent and automation",
       "channel_id": "UCMwVTLZIRRUyyVrkjDpn4pA",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "Futurepedia",
@@ -53,7 +53,7 @@
       "handle": "@krishnaik06",
       "source_type": "AI agent and automation",
       "channel_id": "UCNU_lfiiWBdtULKOw6X0Dig",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "AI Code King",
@@ -81,14 +81,14 @@
       "handle": "@Fireship",
       "source_type": "AI agent and automation",
       "channel_id": "UCsBjURrPoezykLs9EqgamOA",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "Tech With Tim",
       "handle": "@TechWithTim",
       "source_type": "AI agent and automation",
       "channel_id": "UC4JX40jDee_tINbkjycV4Sg",
-      "recent_video_count": 8
+      "recent_video_count": 11
     },
     {
       "name": "NetworkChuck",
@@ -102,7 +102,7 @@
       "handle": "@GregIsenberg",
       "source_type": "AI agent and automation",
       "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
-      "recent_video_count": 7
+      "recent_video_count": 6
     },
     {
       "name": "How I AI",
@@ -123,7 +123,7 @@
       "handle": "@WeightsBiases",
       "source_type": "AI agent and automation",
       "channel_id": "UCAoex7Afqs1bWf5Xy8xaSfQ",
-      "recent_video_count": 5
+      "recent_video_count": 6
     },
     {
       "name": "Hugging Face",
@@ -137,7 +137,7 @@
       "handle": "UCui4jxDaMb53Gdh-AZUTPAg",
       "source_type": "AI agent and automation",
       "channel_id": "UCui4jxDaMb53Gdh-AZUTPAg",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Nick Saraev",
@@ -165,14 +165,14 @@
       "handle": "UCMcoud_ZW7cfxeIugBflSBw",
       "source_type": "AI agent and automation",
       "channel_id": "UCMcoud_ZW7cfxeIugBflSBw",
-      "recent_video_count": 5
+      "recent_video_count": 3
     },
     {
       "name": "Sam Witteveen",
       "handle": "UC55ODQSvARtgSyc8ThfiepQ",
       "source_type": "AI agent and automation",
       "channel_id": "UC55ODQSvARtgSyc8ThfiepQ",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "AI Jason",
@@ -200,14 +200,14 @@
       "handle": "UCEvsxF4Z12vwpwDUaU02yiA",
       "source_type": "AI agent and automation",
       "channel_id": "UCEvsxF4Z12vwpwDUaU02yiA",
-      "recent_video_count": 63
+      "recent_video_count": 51
     },
     {
       "name": "LangChain",
       "handle": "UCC-lyoTfSrcJzA1ab3APAgw",
       "source_type": "AI agent and automation",
       "channel_id": "UCC-lyoTfSrcJzA1ab3APAgw",
-      "recent_video_count": 12
+      "recent_video_count": 11
     },
     {
       "name": "LlamaIndex",
@@ -235,7 +235,7 @@
       "handle": "UCXZCJLdBC09xxGZ6gcdrc6A",
       "source_type": "AI agent and automation",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "recent_video_count": 18
+      "recent_video_count": 17
     },
     {
       "name": "Anthropic",
@@ -256,7 +256,7 @@
       "handle": "UCgoJjdR6-7AMu9fDitb6nVw",
       "source_type": "AI agent and automation",
       "channel_id": "UCgoJjdR6-7AMu9fDitb6nVw",
-      "recent_video_count": 6
+      "recent_video_count": 3
     },
     {
       "name": "Supabase",
@@ -305,7 +305,7 @@
       "handle": "UCxVxcTULO9cFU6SB9qVaisQ",
       "source_type": "AI agent and automation",
       "channel_id": "UCxVxcTULO9cFU6SB9qVaisQ",
-      "recent_video_count": 12
+      "recent_video_count": 11
     },
     {
       "name": "AI Foundations",
@@ -333,7 +333,7 @@
       "handle": "UCiGWNa6QK6CiKPvv5-YPv8g",
       "source_type": "AI agent and automation",
       "channel_id": "UCiGWNa6QK6CiKPvv5-YPv8g",
-      "recent_video_count": 13
+      "recent_video_count": 14
     },
     {
       "name": "LowCode Agency",
@@ -354,10 +354,10 @@
       "handle": "UCDq7SjbgRKty5TgGafW8Clg",
       "source_type": "AI agent and automation",
       "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
-      "recent_video_count": 2
+      "recent_video_count": 3
     }
   ],
-  "candidate_count": 244,
+  "candidate_count": 226,
   "results": [
     {
       "video_id": "h4tHDFCPmQE",
@@ -366,7 +366,7 @@
       "channel_title": "IBM Technology",
       "source_type": "AI agent and automation",
       "published_at": "2026-11-23T12:00:09Z",
-      "view_count": 589942,
+      "view_count": 682584,
       "duration_minutes": 9,
       "url": "https://www.youtube.com/watch?v=h4tHDFCPmQE"
     },
@@ -377,7 +377,7 @@
       "channel_title": "Nick Saraev",
       "source_type": "AI agent and automation",
       "published_at": "2026-11-25T18:27:23Z",
-      "view_count": 193676,
+      "view_count": 208688,
       "duration_minutes": 6,
       "url": "https://www.youtube.com/watch?v=F7QcpCl0Lg4"
     },
@@ -388,7 +388,7 @@
       "channel_title": "NetworkChuck",
       "source_type": "AI agent and automation",
       "published_at": "2026-11-26T22:21:04Z",
-      "view_count": 158144,
+      "view_count": 204736,
       "duration_minutes": 26,
       "url": "https://www.youtube.com/watch?v=jHnQycWHW-s"
     },
@@ -399,7 +399,7 @@
       "channel_title": "Nate Herk | AI Automation",
       "source_type": "AI agent and automation",
       "published_at": "2026-11-22T15:39:28Z",
-      "view_count": 83572,
+      "view_count": 89699,
       "duration_minutes": 12,
       "url": "https://www.youtube.com/watch?v=0RF9ml43ups"
     },
@@ -410,20 +410,20 @@
       "channel_title": "Tech With Tim",
       "source_type": "AI agent and automation",
       "published_at": "2026-11-24T13:00:01Z",
-      "view_count": 59786,
+      "view_count": 63872,
       "duration_minutes": 13,
       "url": "https://www.youtube.com/watch?v=7KfSA7HvavE"
     },
     {
-      "video_id": "UE9rL6S8Je0",
-      "title": "9 Free Repos So Good They Feel Illegal (Claude)",
+      "video_id": "tYBXBUG0g0g",
+      "title": "Claude Video Editing is So Good... It Feels Illegal",
       "channel_id": "UCxVxcTULO9cFU6SB9qVaisQ",
       "channel_title": "Jack Roberts",
       "source_type": "AI agent and automation",
-      "published_at": "2026-11-20T19:09:48Z",
-      "view_count": 58241,
-      "duration_minutes": 31,
-      "url": "https://www.youtube.com/watch?v=UE9rL6S8Je0"
+      "published_at": "2026-11-25T22:48:40Z",
+      "view_count": 59868,
+      "duration_minutes": 13,
+      "url": "https://www.youtube.com/watch?v=tYBXBUG0g0g"
     },
     {
       "video_id": "AnTx-vALNH4",
@@ -432,20 +432,9 @@
       "channel_title": "AICodeKing",
       "source_type": "AI agent and automation",
       "published_at": "2026-11-23T04:59:19Z",
-      "view_count": 29905,
+      "view_count": 30289,
       "duration_minutes": 12,
       "url": "https://www.youtube.com/watch?v=AnTx-vALNH4"
-    },
-    {
-      "video_id": "PuHDu3Kn8sQ",
-      "title": "The Meta Software Factory: Advanced Agentic Engineering",
-      "channel_id": "UC_x36zCEGilGpB1m-V4gmjg",
-      "channel_title": "IndyDevDan",
-      "source_type": "AI agent and automation",
-      "published_at": "2026-11-23T14:00:13Z",
-      "view_count": 24753,
-      "duration_minutes": 26,
-      "url": "https://www.youtube.com/watch?v=PuHDu3Kn8sQ"
     },
     {
       "video_id": "eGCgH8q_CXM",
@@ -454,9 +443,20 @@
       "channel_title": "Supabase",
       "source_type": "AI agent and automation",
       "published_at": "2026-11-25T14:00:24Z",
-      "view_count": 21079,
+      "view_count": 25991,
       "duration_minutes": 10,
       "url": "https://www.youtube.com/watch?v=eGCgH8q_CXM"
+    },
+    {
+      "video_id": "PuHDu3Kn8sQ",
+      "title": "The Meta Software Factory: Advanced Agentic Engineering",
+      "channel_id": "UC_x36zCEGilGpB1m-V4gmjg",
+      "channel_title": "IndyDevDan",
+      "source_type": "AI agent and automation",
+      "published_at": "2026-11-23T14:00:13Z",
+      "view_count": 25468,
+      "duration_minutes": 26,
+      "url": "https://www.youtube.com/watch?v=PuHDu3Kn8sQ"
     },
     {
       "video_id": "0q0UbO4oqgQ",
@@ -465,7 +465,7 @@
       "channel_title": "Cole Medin",
       "source_type": "AI agent and automation",
       "published_at": "2026-11-23T15:23:29Z",
-      "view_count": 20989,
+      "view_count": 21939,
       "duration_minutes": 14,
       "url": "https://www.youtube.com/watch?v=0q0UbO4oqgQ"
     }
