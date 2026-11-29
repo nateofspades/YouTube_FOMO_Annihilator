@@ -1,7 +1,7 @@
 {
   "slug": "science-future-technology",
   "title": "Science and future technology",
-  "generated_at": "2026-11-28T17:13:46.742857Z",
+  "generated_at": "2026-11-29T17:13:44.858949Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -102,7 +102,7 @@
       "handle": "@fullychargedshow",
       "source_type": "Editorial/media",
       "channel_id": "UCzz4CoEgSgWNs9ZAvRMhW2A",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "IBM Research",
@@ -160,7 +160,7 @@
       "handle": "UCYO_jab_esuFRV4b17AJtAw",
       "source_type": "Additional curated source",
       "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "SciShow",
@@ -230,7 +230,7 @@
       "handle": "UCJ0-OtVpF0wOKEqT2Z1HEtA",
       "source_type": "Additional curated source",
       "channel_id": "UCJ0-OtVpF0wOKEqT2Z1HEtA",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "GreatScott!",
@@ -321,7 +321,7 @@
       "handle": "UCt5OA3LingpZBeEyPYmputQ",
       "source_type": "Additional curated source",
       "channel_id": "UCt5OA3LingpZBeEyPYmputQ",
-      "recent_video_count": 8
+      "recent_video_count": 7
     },
     {
       "name": "SpaceX",
@@ -342,7 +342,7 @@
       "handle": "UCxzC4EngIsMrPmbm6Nxvb-A",
       "source_type": "Additional curated source",
       "channel_id": "UCxzC4EngIsMrPmbm6Nxvb-A",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "Primal Space",
@@ -359,7 +359,7 @@
       "recent_video_count": 1
     }
   ],
-  "candidate_count": 99,
+  "candidate_count": 98,
   "results": [
     {
       "video_id": "WbM7GP7QoEM",
@@ -368,7 +368,7 @@
       "channel_title": "Veritasium",
       "source_type": "Independent creator",
       "published_at": "2026-11-25T14:00:52Z",
-      "view_count": 9049760,
+      "view_count": 9853744,
       "duration_minutes": 28,
       "url": "https://www.youtube.com/watch?v=WbM7GP7QoEM"
     },
@@ -379,7 +379,7 @@
       "channel_title": "Cleo Abram",
       "source_type": "Editorial/media",
       "published_at": "2026-11-25T15:11:51Z",
-      "view_count": 2636971,
+      "view_count": 2955082,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=R4viO9hnz8U"
     },
@@ -390,7 +390,7 @@
       "channel_title": "Anton Petrov",
       "source_type": "Additional curated source",
       "published_at": "2026-11-22T22:00:19Z",
-      "view_count": 1612484,
+      "view_count": 1654611,
       "duration_minutes": 15,
       "url": "https://www.youtube.com/watch?v=YuE19s4h5eU"
     },
@@ -401,7 +401,7 @@
       "channel_title": "Astrum",
       "source_type": "Additional curated source",
       "published_at": "2026-11-26T17:00:00Z",
-      "view_count": 1164655,
+      "view_count": 1330545,
       "duration_minutes": 29,
       "url": "https://www.youtube.com/watch?v=oe7ot4_DI1I"
     },
@@ -412,7 +412,7 @@
       "channel_title": "SmarterEveryDay",
       "source_type": "Independent creator",
       "published_at": "2026-11-23T15:00:07Z",
-      "view_count": 1046740,
+      "view_count": 1094025,
       "duration_minutes": 73,
       "url": "https://www.youtube.com/watch?v=J5xUnREwFhw"
     },
@@ -423,7 +423,7 @@
       "channel_title": "ColdFusion",
       "source_type": "Additional curated source",
       "published_at": "2026-11-25T16:27:29Z",
-      "view_count": 1010912,
+      "view_count": 1047819,
       "duration_minutes": 19,
       "url": "https://www.youtube.com/watch?v=UWvObtGg6Rk"
     },
@@ -434,42 +434,42 @@
       "channel_title": "PBS Space Time",
       "source_type": "Editorial/media",
       "published_at": "2026-11-24T21:30:16Z",
-      "view_count": 615591,
+      "view_count": 646565,
       "duration_minutes": 20,
       "url": "https://www.youtube.com/watch?v=sQUILVdbo4Y"
     },
     {
-      "video_id": "onzuuYXSNSc",
-      "title": "Investigating the Lightning @museumofscience",
-      "channel_id": "UCJ0-OtVpF0wOKEqT2Z1HEtA",
-      "channel_title": "ElectroBOOM",
-      "source_type": "Additional curated source",
-      "published_at": "2026-11-22T16:00:00Z",
-      "view_count": 576135,
-      "duration_minutes": 20,
-      "url": "https://www.youtube.com/watch?v=onzuuYXSNSc"
+      "video_id": "pZc1O9sgAgA",
+      "title": "Can your Cybertruck Do This? | Kickflipping Cybertruck",
+      "channel_id": "UCjgpFI5dU-D1-kh9H1muoxQ",
+      "channel_title": "Hacksmith Industries",
+      "source_type": "Official company",
+      "published_at": "2026-11-27T21:02:42Z",
+      "view_count": 638418,
+      "duration_minutes": 40,
+      "url": "https://www.youtube.com/watch?v=pZc1O9sgAgA"
     },
     {
-      "video_id": "atwnkFRcB4g",
-      "title": "Even AI Sceptics Are Changing Their Forecasts",
+      "video_id": "eYiwmVJigbM",
+      "title": "The Diamond Market is Collapsing. Here's Why",
       "channel_id": "UC1yNl2E66ZzKApQdRuTQ4tw",
       "channel_title": "Sabine Hossenfelder",
       "source_type": "Additional curated source",
-      "published_at": "2026-11-23T16:00:38Z",
-      "view_count": 507853,
-      "duration_minutes": 7,
-      "url": "https://www.youtube.com/watch?v=atwnkFRcB4g"
+      "published_at": "2026-11-28T16:00:25Z",
+      "view_count": 618960,
+      "duration_minutes": 6,
+      "url": "https://www.youtube.com/watch?v=eYiwmVJigbM"
     },
     {
-      "video_id": "QHenCvqIB70",
-      "title": "How Starship Could Fulfil The Dream Of The Space Shuttle",
-      "channel_id": "UCxzC4EngIsMrPmbm6Nxvb-A",
-      "channel_title": "Scott Manley",
+      "video_id": "KAEAzH3Nqqs",
+      "title": "Neil’s Favorite Fun Facts: StarTalk Live! @ 92NY",
+      "channel_id": "UCqoAEDirJPjEUFcF2FklnBA",
+      "channel_title": "StarTalk",
       "source_type": "Additional curated source",
-      "published_at": "2026-11-23T18:37:26Z",
-      "view_count": 423288,
-      "duration_minutes": 30,
-      "url": "https://www.youtube.com/watch?v=QHenCvqIB70"
+      "published_at": "2026-11-24T18:18:27Z",
+      "view_count": 435476,
+      "duration_minutes": 51,
+      "url": "https://www.youtube.com/watch?v=KAEAzH3Nqqs"
     }
   ]
 }

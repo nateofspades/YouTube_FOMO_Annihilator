@@ -1,7 +1,7 @@
 {
   "slug": "ai-agents-and-automation",
   "title": "AI agents and automation",
-  "generated_at": "2026-11-28T17:13:46.742857Z",
+  "generated_at": "2026-11-29T17:13:44.858949Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -32,7 +32,7 @@
       "handle": "@ColeMedin",
       "source_type": "AI agent and automation",
       "channel_id": "UCMwVTLZIRRUyyVrkjDpn4pA",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "Futurepedia",
@@ -46,14 +46,14 @@
       "handle": "@NateHerk",
       "source_type": "AI agent and automation",
       "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
-      "recent_video_count": 14
+      "recent_video_count": 15
     },
     {
       "name": "Krish Naik",
       "handle": "@krishnaik06",
       "source_type": "AI agent and automation",
       "channel_id": "UCNU_lfiiWBdtULKOw6X0Dig",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "AI Code King",
@@ -88,7 +88,7 @@
       "handle": "@TechWithTim",
       "source_type": "AI agent and automation",
       "channel_id": "UC4JX40jDee_tINbkjycV4Sg",
-      "recent_video_count": 11
+      "recent_video_count": 13
     },
     {
       "name": "NetworkChuck",
@@ -172,7 +172,7 @@
       "handle": "UC55ODQSvARtgSyc8ThfiepQ",
       "source_type": "AI agent and automation",
       "channel_id": "UC55ODQSvARtgSyc8ThfiepQ",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "AI Jason",
@@ -305,35 +305,35 @@
       "handle": "UCxVxcTULO9cFU6SB9qVaisQ",
       "source_type": "AI agent and automation",
       "channel_id": "UCxVxcTULO9cFU6SB9qVaisQ",
-      "recent_video_count": 11
+      "recent_video_count": 13
     },
     {
       "name": "AI Foundations",
       "handle": "UCWZwfV3ICOt3uEPpW6hYK4g",
       "source_type": "AI agent and automation",
       "channel_id": "UCWZwfV3ICOt3uEPpW6hYK4g",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Mervin Praison",
       "handle": "UCWTyktbw5JYoSBduu8LsBgQ",
       "source_type": "AI agent and automation",
       "channel_id": "UCWTyktbw5JYoSBduu8LsBgQ",
-      "recent_video_count": 2
+      "recent_video_count": 4
     },
     {
       "name": "AI Engineer",
       "handle": "UCLKPca3kwwd-B59HNr-_lvA",
       "source_type": "AI agent and automation",
       "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
-      "recent_video_count": 11
+      "recent_video_count": 13
     },
     {
       "name": "Sabrina Ramonov",
       "handle": "UCiGWNa6QK6CiKPvv5-YPv8g",
       "source_type": "AI agent and automation",
       "channel_id": "UCiGWNa6QK6CiKPvv5-YPv8g",
-      "recent_video_count": 14
+      "recent_video_count": 15
     },
     {
       "name": "LowCode Agency",
@@ -354,10 +354,10 @@
       "handle": "UCDq7SjbgRKty5TgGafW8Clg",
       "source_type": "AI agent and automation",
       "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
-      "recent_video_count": 3
+      "recent_video_count": 2
     }
   ],
-  "candidate_count": 226,
+  "candidate_count": 237,
   "results": [
     {
       "video_id": "h4tHDFCPmQE",
@@ -366,9 +366,20 @@
       "channel_title": "IBM Technology",
       "source_type": "AI agent and automation",
       "published_at": "2026-11-23T12:00:09Z",
-      "view_count": 682584,
+      "view_count": 768814,
       "duration_minutes": 9,
       "url": "https://www.youtube.com/watch?v=h4tHDFCPmQE"
+    },
+    {
+      "video_id": "_rUMZwo_bY0",
+      "title": "you need to try Nod RIGHT NOW!! (n8n's open-source AI agent)",
+      "channel_id": "UC9x0AN7BWHpCDHSm9NiJFJQ",
+      "channel_title": "NetworkChuck",
+      "source_type": "AI agent and automation",
+      "published_at": "2026-11-28T00:26:16Z",
+      "view_count": 324603,
+      "duration_minutes": 17,
+      "url": "https://www.youtube.com/watch?v=_rUMZwo_bY0"
     },
     {
       "video_id": "F7QcpCl0Lg4",
@@ -377,42 +388,9 @@
       "channel_title": "Nick Saraev",
       "source_type": "AI agent and automation",
       "published_at": "2026-11-25T18:27:23Z",
-      "view_count": 208688,
+      "view_count": 219569,
       "duration_minutes": 6,
       "url": "https://www.youtube.com/watch?v=F7QcpCl0Lg4"
-    },
-    {
-      "video_id": "jHnQycWHW-s",
-      "title": "you need to self-host Github RIGHT NOW!!",
-      "channel_id": "UC9x0AN7BWHpCDHSm9NiJFJQ",
-      "channel_title": "NetworkChuck",
-      "source_type": "AI agent and automation",
-      "published_at": "2026-11-26T22:21:04Z",
-      "view_count": 204736,
-      "duration_minutes": 26,
-      "url": "https://www.youtube.com/watch?v=jHnQycWHW-s"
-    },
-    {
-      "video_id": "0RF9ml43ups",
-      "title": "Anthropic Engineer Explains: How to Stop Hitting Claude's Token Limit",
-      "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
-      "channel_title": "Nate Herk | AI Automation",
-      "source_type": "AI agent and automation",
-      "published_at": "2026-11-22T15:39:28Z",
-      "view_count": 89699,
-      "duration_minutes": 12,
-      "url": "https://www.youtube.com/watch?v=0RF9ml43ups"
-    },
-    {
-      "video_id": "7KfSA7HvavE",
-      "title": "How I’d Learn Claude FAST (Do This Instead of Watching Tutorials)",
-      "channel_id": "UC4JX40jDee_tINbkjycV4Sg",
-      "channel_title": "Tech With Tim",
-      "source_type": "AI agent and automation",
-      "published_at": "2026-11-24T13:00:01Z",
-      "view_count": 63872,
-      "duration_minutes": 13,
-      "url": "https://www.youtube.com/watch?v=7KfSA7HvavE"
     },
     {
       "video_id": "tYBXBUG0g0g",
@@ -421,9 +399,20 @@
       "channel_title": "Jack Roberts",
       "source_type": "AI agent and automation",
       "published_at": "2026-11-25T22:48:40Z",
-      "view_count": 59868,
+      "view_count": 71153,
       "duration_minutes": 13,
       "url": "https://www.youtube.com/watch?v=tYBXBUG0g0g"
+    },
+    {
+      "video_id": "7KfSA7HvavE",
+      "title": "How I’d Learn Claude FAST (Do This Instead of Watching Tutorials)",
+      "channel_id": "UC4JX40jDee_tINbkjycV4Sg",
+      "channel_title": "Tech With Tim",
+      "source_type": "AI agent and automation",
+      "published_at": "2026-11-24T13:00:01Z",
+      "view_count": 68116,
+      "duration_minutes": 13,
+      "url": "https://www.youtube.com/watch?v=7KfSA7HvavE"
     },
     {
       "video_id": "AnTx-vALNH4",
@@ -432,9 +421,20 @@
       "channel_title": "AICodeKing",
       "source_type": "AI agent and automation",
       "published_at": "2026-11-23T04:59:19Z",
-      "view_count": 30289,
+      "view_count": 30629,
       "duration_minutes": 12,
       "url": "https://www.youtube.com/watch?v=AnTx-vALNH4"
+    },
+    {
+      "video_id": "PWAWVL4h5ac",
+      "title": "Claude Just Made Content Creation Dangerously Easy",
+      "channel_id": "UCiGWNa6QK6CiKPvv5-YPv8g",
+      "channel_title": "Sabrina Ramonov 🍄",
+      "source_type": "AI agent and automation",
+      "published_at": "2026-11-28T16:00:11Z",
+      "view_count": 30514,
+      "duration_minutes": 11,
+      "url": "https://www.youtube.com/watch?v=PWAWVL4h5ac"
     },
     {
       "video_id": "eGCgH8q_CXM",
@@ -443,9 +443,20 @@
       "channel_title": "Supabase",
       "source_type": "AI agent and automation",
       "published_at": "2026-11-25T14:00:24Z",
-      "view_count": 25991,
+      "view_count": 30484,
       "duration_minutes": 10,
       "url": "https://www.youtube.com/watch?v=eGCgH8q_CXM"
+    },
+    {
+      "video_id": "L21L4ugR23M",
+      "title": "Complete AI System Design And Infrastructure Bootcamp- Learn AI The Right Way in 2027",
+      "channel_id": "UCNU_lfiiWBdtULKOw6X0Dig",
+      "channel_title": "Krish Naik",
+      "source_type": "AI agent and automation",
+      "published_at": "2026-11-28T06:53:02Z",
+      "view_count": 27505,
+      "duration_minutes": 14,
+      "url": "https://www.youtube.com/watch?v=L21L4ugR23M"
     },
     {
       "video_id": "PuHDu3Kn8sQ",
@@ -454,20 +465,9 @@
       "channel_title": "IndyDevDan",
       "source_type": "AI agent and automation",
       "published_at": "2026-11-23T14:00:13Z",
-      "view_count": 25468,
+      "view_count": 26379,
       "duration_minutes": 26,
       "url": "https://www.youtube.com/watch?v=PuHDu3Kn8sQ"
-    },
-    {
-      "video_id": "0q0UbO4oqgQ",
-      "title": "Hackers Are Coming for Your AI Coding Agent (Lock It Down Now)",
-      "channel_id": "UCMwVTLZIRRUyyVrkjDpn4pA",
-      "channel_title": "Cole Medin",
-      "source_type": "AI agent and automation",
-      "published_at": "2026-11-23T15:23:29Z",
-      "view_count": 21939,
-      "duration_minutes": 14,
-      "url": "https://www.youtube.com/watch?v=0q0UbO4oqgQ"
     }
   ]
 }

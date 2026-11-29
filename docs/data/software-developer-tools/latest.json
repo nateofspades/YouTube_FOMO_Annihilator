@@ -1,7 +1,7 @@
 {
   "slug": "software-developer-tools",
   "title": "Software and developer tools",
-  "generated_at": "2026-11-28T17:13:46.742857Z",
+  "generated_at": "2026-11-29T17:13:44.858949Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,7 +11,7 @@
       "handle": "@GitHub",
       "source_type": "Official company",
       "channel_id": "UC7c3Kb6jYCRj4JOHHZTxKsQ",
-      "recent_video_count": 10
+      "recent_video_count": 8
     },
     {
       "name": "Google for Developers",
@@ -60,7 +60,7 @@
       "handle": "@cncf",
       "source_type": "Research institution",
       "channel_id": "UCvqbFHwN-nwalWPjPUKpvTA",
-      "recent_video_count": 8
+      "recent_video_count": 9
     },
     {
       "name": "GitLab",
@@ -74,7 +74,7 @@
       "handle": "@JetBrainsTV",
       "source_type": "Official company",
       "channel_id": "UCGp4UBwpTNegd_4nCpuBcow",
-      "recent_video_count": 17
+      "recent_video_count": 18
     },
     {
       "name": "Fireship",
@@ -258,7 +258,7 @@
       "handle": "UCmXmlB4-HJytD7wek0Uo97A",
       "source_type": "Additional curated source",
       "channel_id": "UCmXmlB4-HJytD7wek0Uo97A",
-      "recent_video_count": 13
+      "recent_video_count": 14
     },
     {
       "name": "ArjanCodes",
@@ -321,7 +321,7 @@
       "handle": "UCRPMAqdtSgd0Ipeef7iFsKw",
       "source_type": "Additional curated source",
       "channel_id": "UCRPMAqdtSgd0Ipeef7iFsKw",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "CodeOpinion",
@@ -359,7 +359,7 @@
       "recent_video_count": 1
     }
   ],
-  "candidate_count": 114,
+  "candidate_count": 116,
   "results": [
     {
       "video_id": "Jatwf_XOncE",
@@ -368,7 +368,7 @@
       "channel_title": "Fireship",
       "source_type": "Independent creator",
       "published_at": "2026-11-25T17:19:51Z",
-      "view_count": 1885764,
+      "view_count": 2072432,
       "duration_minutes": 6,
       "url": "https://www.youtube.com/watch?v=Jatwf_XOncE"
     },
@@ -379,7 +379,7 @@
       "channel_title": "Traversy Media",
       "source_type": "Independent creator",
       "published_at": "2026-11-25T15:40:35Z",
-      "view_count": 115365,
+      "view_count": 122051,
       "duration_minutes": 11,
       "url": "https://www.youtube.com/watch?v=6Qk9X1qzcm4"
     },
@@ -390,7 +390,7 @@
       "channel_title": "JetBrains",
       "source_type": "Official company",
       "published_at": "2026-11-24T09:02:46Z",
-      "view_count": 81267,
+      "view_count": 85381,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=NOvx9jRmZME"
     },
@@ -401,9 +401,31 @@
       "channel_title": "KodeKloud",
       "source_type": "Additional curated source",
       "published_at": "2026-11-23T19:39:37Z",
-      "view_count": 77314,
+      "view_count": 79630,
       "duration_minutes": 3,
       "url": "https://www.youtube.com/watch?v=m7l0XlZI7tQ"
+    },
+    {
+      "video_id": "ENK50B9R550",
+      "title": "If You're in Software Engineering, Watch This Now",
+      "channel_id": "UC2KfmYEM4KCuA1ZurravgYw",
+      "channel_title": "Amigoscode",
+      "source_type": "Additional curated source",
+      "published_at": "2026-11-26T17:00:28Z",
+      "view_count": 75213,
+      "duration_minutes": 12,
+      "url": "https://www.youtube.com/watch?v=ENK50B9R550"
+    },
+    {
+      "video_id": "fpQcDQJQLhg",
+      "title": "Google Antigravity in action: Building an offline wildlife field guide",
+      "channel_id": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+      "channel_title": "Google for Developers",
+      "source_type": "Official company",
+      "published_at": "2026-11-23T20:00:28Z",
+      "view_count": 74746,
+      "duration_minutes": 1,
+      "url": "https://www.youtube.com/watch?v=fpQcDQJQLhg"
     },
     {
       "video_id": "rCx4SCd4N-s",
@@ -412,7 +434,7 @@
       "channel_title": "freeCodeCamp.org",
       "source_type": "Research institution",
       "published_at": "2026-11-24T15:35:26Z",
-      "view_count": 69302,
+      "view_count": 72693,
       "duration_minutes": 283,
       "url": "https://www.youtube.com/watch?v=rCx4SCd4N-s"
     },
@@ -423,7 +445,7 @@
       "channel_title": "Gaurav Sen",
       "source_type": "Additional curated source",
       "published_at": "2026-11-23T15:24:16Z",
-      "view_count": 61816,
+      "view_count": 62793,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=FI-3eCbVN9s"
     },
@@ -434,31 +456,9 @@
       "channel_title": "Google Cloud Tech",
       "source_type": "Official company",
       "published_at": "2026-11-23T17:04:05Z",
-      "view_count": 60338,
+      "view_count": 62781,
       "duration_minutes": 28,
       "url": "https://www.youtube.com/watch?v=BKVDdL1InsA"
-    },
-    {
-      "video_id": "fpQcDQJQLhg",
-      "title": "Google Antigravity in action: Building an offline wildlife field guide",
-      "channel_id": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
-      "channel_title": "Google for Developers",
-      "source_type": "Official company",
-      "published_at": "2026-11-23T20:00:28Z",
-      "view_count": 58963,
-      "duration_minutes": 1,
-      "url": "https://www.youtube.com/watch?v=fpQcDQJQLhg"
-    },
-    {
-      "video_id": "ENK50B9R550",
-      "title": "If You're in Software Engineering, Watch This Now",
-      "channel_id": "UC2KfmYEM4KCuA1ZurravgYw",
-      "channel_title": "Amigoscode",
-      "source_type": "Additional curated source",
-      "published_at": "2026-11-26T17:00:28Z",
-      "view_count": 55642,
-      "duration_minutes": 12,
-      "url": "https://www.youtube.com/watch?v=ENK50B9R550"
     },
     {
       "video_id": "ICLA157JrpM",
@@ -467,7 +467,7 @@
       "channel_title": "Christian Lempa",
       "source_type": "Additional curated source",
       "published_at": "2026-11-24T15:00:38Z",
-      "view_count": 49035,
+      "view_count": 52729,
       "duration_minutes": 26,
       "url": "https://www.youtube.com/watch?v=ICLA157JrpM"
     }

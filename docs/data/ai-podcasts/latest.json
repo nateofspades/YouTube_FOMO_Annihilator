@@ -1,7 +1,7 @@
 {
   "slug": "ai-podcasts",
   "title": "AI podcasts",
-  "generated_at": "2026-11-28T17:13:46.742857Z",
+  "generated_at": "2026-11-29T17:13:44.858949Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,14 +11,14 @@
       "handle": "UCJIfeSCssxSC_Dhc5s7woww",
       "source_type": "AI podcast",
       "channel_id": "UCJIfeSCssxSC_Dhc5s7woww",
-      "recent_video_count": 18
+      "recent_video_count": 14
     },
     {
       "name": "Dwarkesh Patel",
       "handle": "UCXl4i9dYBrFOabk0xGmbkRA",
       "source_type": "AI podcast",
       "channel_id": "UCXl4i9dYBrFOabk0xGmbkRA",
-      "recent_video_count": 8
+      "recent_video_count": 9
     },
     {
       "name": "Latent Space",
@@ -88,7 +88,7 @@
       "handle": "UCgx8lqX3QsHgH0bQq7-EHVg",
       "source_type": "AI podcast",
       "channel_id": "UCgx8lqX3QsHgH0bQq7-EHVg",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "AI Agents Podcast",
@@ -123,7 +123,7 @@
       "handle": "UC-o9u9QL4zXzBwjvT1gmzNg",
       "source_type": "AI podcast",
       "channel_id": "UC-o9u9QL4zXzBwjvT1gmzNg",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "AI For Humans",
@@ -144,7 +144,7 @@
       "handle": "UCG6qpjVnBTTT8wLGBygANOQ",
       "source_type": "AI podcast",
       "channel_id": "UCG6qpjVnBTTT8wLGBygANOQ",
-      "recent_video_count": 14
+      "recent_video_count": 12
     },
     {
       "name": "Interconnects",
@@ -256,7 +256,7 @@
       "handle": "UCXi7Hg2nSB40ujzM2CMtF-Q",
       "source_type": "AI podcast",
       "channel_id": "UCXi7Hg2nSB40ujzM2CMtF-Q",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "Gradient Dissent",
@@ -343,18 +343,18 @@
       "recent_video_count": 2
     }
   ],
-  "candidate_count": 164,
+  "candidate_count": 156,
   "results": [
     {
-      "video_id": "ufvSPf329pA",
-      "title": "Terry Tao on AI solving the Riemann hypothesis",
+      "video_id": "TbKkN1cesTo",
+      "title": "An honest conversation about what's happening in AI",
       "channel_id": "UCXl4i9dYBrFOabk0xGmbkRA",
       "channel_title": "Dwarkesh Patel",
       "source_type": "AI podcast",
-      "published_at": "2026-11-26T21:33:01Z",
-      "view_count": 371596,
-      "duration_minutes": 2,
-      "url": "https://www.youtube.com/watch?v=ufvSPf329pA"
+      "published_at": "2026-11-27T18:33:23Z",
+      "view_count": 506948,
+      "duration_minutes": 96,
+      "url": "https://www.youtube.com/watch?v=TbKkN1cesTo"
     },
     {
       "video_id": "9oNvKMd7xJo",
@@ -363,7 +363,7 @@
       "channel_title": "The Pragmatic Engineer",
       "source_type": "AI podcast",
       "published_at": "2026-11-25T17:26:20Z",
-      "view_count": 188115,
+      "view_count": 211618,
       "duration_minutes": 111,
       "url": "https://www.youtube.com/watch?v=9oNvKMd7xJo"
     },
@@ -374,7 +374,7 @@
       "channel_title": "80,000 Hours",
       "source_type": "AI podcast",
       "published_at": "2026-11-24T16:43:28Z",
-      "view_count": 136822,
+      "view_count": 165098,
       "duration_minutes": 117,
       "url": "https://www.youtube.com/watch?v=aRvrREUmm5g"
     },
@@ -385,7 +385,7 @@
       "channel_title": "Google DeepMind",
       "source_type": "AI podcast",
       "published_at": "2026-11-24T17:51:08Z",
-      "view_count": 98149,
+      "view_count": 105147,
       "duration_minutes": 43,
       "url": "https://www.youtube.com/watch?v=K8rdrWQRd20"
     },
@@ -396,7 +396,7 @@
       "channel_title": "AI Agents Podcast",
       "source_type": "AI podcast",
       "published_at": "2026-11-24T15:00:06Z",
-      "view_count": 40508,
+      "view_count": 40677,
       "duration_minutes": 54,
       "url": "https://www.youtube.com/watch?v=934FkIUF70Q"
     },
@@ -407,7 +407,7 @@
       "channel_title": "How I AI",
       "source_type": "AI podcast",
       "published_at": "2026-11-25T13:00:09Z",
-      "view_count": 26029,
+      "view_count": 28033,
       "duration_minutes": 32,
       "url": "https://www.youtube.com/watch?v=HnUtw3IWT3k"
     },
@@ -418,20 +418,9 @@
       "channel_title": "a16z",
       "source_type": "AI podcast",
       "published_at": "2026-11-23T15:30:33Z",
-      "view_count": 19078,
+      "view_count": 20830,
       "duration_minutes": 66,
       "url": "https://www.youtube.com/watch?v=RwYz8XhZiu0"
-    },
-    {
-      "video_id": "1u53LuSkKXM",
-      "title": "What If Anthropic Can't Pay Its Bills?",
-      "channel_id": "UCaKiCexVhZ459j9sZ2e7XdQ",
-      "channel_title": "Big Technology",
-      "source_type": "AI podcast",
-      "published_at": "2026-11-22T02:24:00Z",
-      "view_count": 18246,
-      "duration_minutes": 8,
-      "url": "https://www.youtube.com/watch?v=1u53LuSkKXM"
     },
     {
       "video_id": "Qe9d9dWyED0",
@@ -440,7 +429,7 @@
       "channel_title": "Latent Space",
       "source_type": "AI podcast",
       "published_at": "2026-11-25T22:11:27Z",
-      "view_count": 15340,
+      "view_count": 16306,
       "duration_minutes": 54,
       "url": "https://www.youtube.com/watch?v=Qe9d9dWyED0"
     },
@@ -451,9 +440,20 @@
       "channel_title": "NVIDIA",
       "source_type": "AI podcast",
       "published_at": "2026-11-24T11:00:17Z",
-      "view_count": 14801,
+      "view_count": 15758,
       "duration_minutes": 15,
       "url": "https://www.youtube.com/watch?v=aAbtjH0-oQQ"
+    },
+    {
+      "video_id": "-olL-f4RGrw",
+      "title": "What Happens to AI Now",
+      "channel_id": "UCKelCK4ZaO6HeEI1KQjqzWA",
+      "channel_title": "The AI Daily Brief: Artificial Intelligence News",
+      "source_type": "AI podcast",
+      "published_at": "2026-11-24T23:36:35Z",
+      "view_count": 10045,
+      "duration_minutes": 30,
+      "url": "https://www.youtube.com/watch?v=-olL-f4RGrw"
     }
   ]
 }

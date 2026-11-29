@@ -1,7 +1,7 @@
 {
   "slug": "business-podcasts",
   "title": "Business podcasts",
-  "generated_at": "2026-11-28T17:13:46.742857Z",
+  "generated_at": "2026-11-29T17:13:44.858949Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -32,7 +32,7 @@
       "handle": "@allin",
       "source_type": "Business podcast",
       "channel_id": "UCESLZhusAkFfsNsApnjF_Cg",
-      "recent_video_count": 5
+      "recent_video_count": 3
     },
     {
       "name": "Guy Raz / How I Built This",
@@ -60,7 +60,7 @@
       "handle": "@MastersofScale_",
       "source_type": "Business podcast",
       "channel_id": "UCiemDAS1bXMBTx3jIIOukFg",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "Invest Like The Best",
@@ -158,7 +158,7 @@
       "handle": "UCGX7nGXpz-CmO_Arg-cgJ7A",
       "source_type": "Business podcast",
       "channel_id": "UCGX7nGXpz-CmO_Arg-cgJ7A",
-      "recent_video_count": 23
+      "recent_video_count": 24
     },
     {
       "name": "The Jordan Harbinger Show",
@@ -172,7 +172,7 @@
       "handle": "UCMSYZVlQmyG8_2MkIKzg0kw",
       "source_type": "Business podcast",
       "channel_id": "UCMSYZVlQmyG8_2MkIKzg0kw",
-      "recent_video_count": 13
+      "recent_video_count": 10
     },
     {
       "name": "The Money Mondays",
@@ -214,7 +214,7 @@
       "handle": "UC4g1niWj3_eXiBPERvatsFA",
       "source_type": "Business podcast",
       "channel_id": "UC4g1niWj3_eXiBPERvatsFA",
-      "recent_video_count": 7
+      "recent_video_count": 6
     },
     {
       "name": "The Best One Yet",
@@ -350,7 +350,7 @@
       "recent_video_count": 0
     }
   ],
-  "candidate_count": 196,
+  "candidate_count": 190,
   "results": [
     {
       "video_id": "4Unch--PmW0",
@@ -359,20 +359,9 @@
       "channel_title": "The Diary Of A CEO",
       "source_type": "Business podcast",
       "published_at": "2026-11-23T08:00:32Z",
-      "view_count": 4344329,
+      "view_count": 4796465,
       "duration_minutes": 94,
       "url": "https://www.youtube.com/watch?v=4Unch--PmW0"
-    },
-    {
-      "video_id": "rRI0iH-cpjg",
-      "title": "It's Boring, But It Will Make You Rich",
-      "channel_id": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "channel_title": "Alex Hormozi",
-      "source_type": "Business podcast",
-      "published_at": "2026-11-22T14:00:33Z",
-      "view_count": 928869,
-      "duration_minutes": 16,
-      "url": "https://www.youtube.com/watch?v=rRI0iH-cpjg"
     },
     {
       "video_id": "xNDm-XSV-D8",
@@ -381,31 +370,20 @@
       "channel_title": "Pivot with Kara Swisher and Scott Galloway",
       "source_type": "Business podcast",
       "published_at": "2026-11-23T21:21:34Z",
-      "view_count": 705858,
+      "view_count": 710554,
       "duration_minutes": 28,
       "url": "https://www.youtube.com/watch?v=xNDm-XSV-D8"
     },
     {
-      "video_id": "XPLS5_T51no",
-      "title": "Jensen Huang Returns to NVIDIA, DNC vs Dark Money, GTA 6 Hits $3.79B | PBD Podcast #894",
+      "video_id": "JLMn0wouXUg",
+      "title": "USAID Files Expose Biden-Era Facebook Takedown Push & Steelers Cut Aaron Rodgers | PBD Podcast #896",
       "channel_id": "UCGX7nGXpz-CmO_Arg-cgJ7A",
       "channel_title": "PBD Podcast",
       "source_type": "Business podcast",
-      "published_at": "2026-11-24T16:39:19Z",
-      "view_count": 364276,
-      "duration_minutes": 129,
-      "url": "https://www.youtube.com/watch?v=XPLS5_T51no"
-    },
-    {
-      "video_id": "n9B7a2DCmNw",
-      "title": "The Worst Day Trader Ever 😭",
-      "channel_id": "UCMSYZVlQmyG8_2MkIKzg0kw",
-      "channel_title": "The Iced Coffee Hour",
-      "source_type": "Business podcast",
-      "published_at": "2026-11-22T20:00:08Z",
-      "view_count": 294254,
-      "duration_minutes": 1,
-      "url": "https://www.youtube.com/watch?v=n9B7a2DCmNw"
+      "published_at": "2026-11-27T16:41:49Z",
+      "view_count": 389625,
+      "duration_minutes": 137,
+      "url": "https://www.youtube.com/watch?v=JLMn0wouXUg"
     },
     {
       "video_id": "-ieJwYq4j-o",
@@ -414,20 +392,20 @@
       "channel_title": "Y Combinator",
       "source_type": "Business podcast",
       "published_at": "2026-11-24T15:00:08Z",
-      "view_count": 283409,
+      "view_count": 314197,
       "duration_minutes": 16,
       "url": "https://www.youtube.com/watch?v=-ieJwYq4j-o"
     },
     {
-      "video_id": "9kmyP_rskNo",
-      "title": "Jensen's return to Nvidia reflects peak idolatry",
-      "channel_id": "UC1E1SVcVyU3ntWMSQEp38Yw",
-      "channel_title": "The Prof G Pod – Scott Galloway",
+      "video_id": "n9B7a2DCmNw",
+      "title": "The Worst Day Trader Ever 😭",
+      "channel_id": "UCMSYZVlQmyG8_2MkIKzg0kw",
+      "channel_title": "The Iced Coffee Hour",
       "source_type": "Business podcast",
-      "published_at": "2026-11-23T16:36:54Z",
-      "view_count": 217787,
-      "duration_minutes": 3,
-      "url": "https://www.youtube.com/watch?v=9kmyP_rskNo"
+      "published_at": "2026-11-22T20:00:08Z",
+      "view_count": 314039,
+      "duration_minutes": 1,
+      "url": "https://www.youtube.com/watch?v=n9B7a2DCmNw"
     },
     {
       "video_id": "o6KIjtkRdOI",
@@ -436,9 +414,20 @@
       "channel_title": "All-In Podcast",
       "source_type": "Business podcast",
       "published_at": "2026-11-24T12:16:21Z",
-      "view_count": 212086,
+      "view_count": 226220,
       "duration_minutes": 53,
       "url": "https://www.youtube.com/watch?v=o6KIjtkRdOI"
+    },
+    {
+      "video_id": "9kmyP_rskNo",
+      "title": "Jensen's return to Nvidia reflects peak idolatry",
+      "channel_id": "UC1E1SVcVyU3ntWMSQEp38Yw",
+      "channel_title": "The Prof G Pod – Scott Galloway",
+      "source_type": "Business podcast",
+      "published_at": "2026-11-23T16:36:54Z",
+      "view_count": 218980,
+      "duration_minutes": 3,
+      "url": "https://www.youtube.com/watch?v=9kmyP_rskNo"
     },
     {
       "video_id": "yBZQ_GdpQOY",
@@ -447,7 +436,7 @@
       "channel_title": "My First Million",
       "source_type": "Business podcast",
       "published_at": "2026-11-26T18:58:42Z",
-      "view_count": 77647,
+      "view_count": 85507,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=yBZQ_GdpQOY"
     },
@@ -458,9 +447,20 @@
       "channel_title": "The Knowledge Project Podcast",
       "source_type": "Business podcast",
       "published_at": "2026-11-24T11:00:12Z",
-      "view_count": 75788,
+      "view_count": 83390,
       "duration_minutes": 70,
       "url": "https://www.youtube.com/watch?v=EsNvJrkgAr4"
+    },
+    {
+      "video_id": "IeNjttIZtzo",
+      "title": "The Price of Making Art on YouTube",
+      "channel_id": "UCamLstJyCa-t5gfZegxsFMw",
+      "channel_title": "Colin and Samir",
+      "source_type": "Business podcast",
+      "published_at": "2026-11-25T14:00:37Z",
+      "view_count": 77033,
+      "duration_minutes": 79,
+      "url": "https://www.youtube.com/watch?v=IeNjttIZtzo"
     }
   ]
 }
