@@ -1,7 +1,7 @@
 {
   "slug": "software-developer-tools",
   "title": "Software and developer tools",
-  "generated_at": "2026-11-29T17:13:44.858949Z",
+  "generated_at": "2026-11-30T21:42:46.242155Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,14 +11,14 @@
       "handle": "@GitHub",
       "source_type": "Official company",
       "channel_id": "UC7c3Kb6jYCRj4JOHHZTxKsQ",
-      "recent_video_count": 8
+      "recent_video_count": 7
     },
     {
       "name": "Google for Developers",
       "handle": "@GoogleDevelopers",
       "source_type": "Official company",
       "channel_id": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Microsoft Developer",
@@ -32,7 +32,7 @@
       "handle": "@awsdevelopers",
       "source_type": "Official company",
       "channel_id": "UCT-nPlVzJI-ccQXlxjSvJmw",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Google Cloud Tech",
@@ -67,14 +67,14 @@
       "handle": "@GitLab",
       "source_type": "Official company",
       "channel_id": "UCnMGQ8QHMAnVIsI3xJrihhg",
-      "recent_video_count": 8
+      "recent_video_count": 6
     },
     {
       "name": "JetBrains",
       "handle": "@JetBrainsTV",
       "source_type": "Official company",
       "channel_id": "UCGp4UBwpTNegd_4nCpuBcow",
-      "recent_video_count": 18
+      "recent_video_count": 15
     },
     {
       "name": "Fireship",
@@ -95,7 +95,7 @@
       "handle": "@TraversyMedia",
       "source_type": "Independent creator",
       "channel_id": "UC29ju8bIPH5as8OGnQzwJyA",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Web Dev Simplified",
@@ -125,7 +125,7 @@
       "handle": "@TechWorldwithNana",
       "source_type": "Independent creator",
       "channel_id": "UCdngmbVKX1Tgre699-XLlUA",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "Hussein Nasser",
@@ -146,7 +146,7 @@
       "handle": "@LaravelPHP",
       "source_type": "Official company",
       "channel_id": "UCfO2GiQwb-cwJTb1CuRSkwg",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "Programming with Mosh",
@@ -188,14 +188,14 @@
       "handle": "UC_mYaQAE6-71rjSN6CeCA-g",
       "source_type": "Additional curated source",
       "channel_id": "UC_mYaQAE6-71rjSN6CeCA-g",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "CS Dojo",
       "handle": "UCxX9wt5FWQUAAz4UrysqK9A",
       "source_type": "Additional curated source",
       "channel_id": "UCxX9wt5FWQUAAz4UrysqK9A",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Amigoscode",
@@ -286,7 +286,7 @@
       "handle": "UCSWj8mqQCcrcBlXPi4ThRDQ",
       "source_type": "Additional curated source",
       "channel_id": "UCSWj8mqQCcrcBlXPi4ThRDQ",
-      "recent_video_count": 12
+      "recent_video_count": 11
     },
     {
       "name": "Bret Fisher Docker and DevOps",
@@ -321,7 +321,7 @@
       "handle": "UCRPMAqdtSgd0Ipeef7iFsKw",
       "source_type": "Additional curated source",
       "channel_id": "UCRPMAqdtSgd0Ipeef7iFsKw",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "CodeOpinion",
@@ -359,7 +359,7 @@
       "recent_video_count": 1
     }
   ],
-  "candidate_count": 116,
+  "candidate_count": 107,
   "results": [
     {
       "video_id": "Jatwf_XOncE",
@@ -368,9 +368,20 @@
       "channel_title": "Fireship",
       "source_type": "Independent creator",
       "published_at": "2026-11-25T17:19:51Z",
-      "view_count": 2072432,
+      "view_count": 2310101,
       "duration_minutes": 6,
       "url": "https://www.youtube.com/watch?v=Jatwf_XOncE"
+    },
+    {
+      "video_id": "-AUgb2HLYcU",
+      "title": "software engineering in 2026",
+      "channel_id": "UC_mYaQAE6-71rjSN6CeCA-g",
+      "channel_title": "NeetCode",
+      "source_type": "Additional curated source",
+      "published_at": "2026-11-30T13:08:21Z",
+      "view_count": 178594,
+      "duration_minutes": 16,
+      "url": "https://www.youtube.com/watch?v=-AUgb2HLYcU"
     },
     {
       "video_id": "6Qk9X1qzcm4",
@@ -379,7 +390,7 @@
       "channel_title": "Traversy Media",
       "source_type": "Independent creator",
       "published_at": "2026-11-25T15:40:35Z",
-      "view_count": 122051,
+      "view_count": 129369,
       "duration_minutes": 11,
       "url": "https://www.youtube.com/watch?v=6Qk9X1qzcm4"
     },
@@ -390,20 +401,9 @@
       "channel_title": "JetBrains",
       "source_type": "Official company",
       "published_at": "2026-11-24T09:02:46Z",
-      "view_count": 85381,
+      "view_count": 95905,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=NOvx9jRmZME"
-    },
-    {
-      "video_id": "m7l0XlZI7tQ",
-      "title": "Claude and the Riemann Hypothesis Explained",
-      "channel_id": "UCSWj8mqQCcrcBlXPi4ThRDQ",
-      "channel_title": "KodeKloud",
-      "source_type": "Additional curated source",
-      "published_at": "2026-11-23T19:39:37Z",
-      "view_count": 79630,
-      "duration_minutes": 3,
-      "url": "https://www.youtube.com/watch?v=m7l0XlZI7tQ"
     },
     {
       "video_id": "ENK50B9R550",
@@ -412,20 +412,9 @@
       "channel_title": "Amigoscode",
       "source_type": "Additional curated source",
       "published_at": "2026-11-26T17:00:28Z",
-      "view_count": 75213,
+      "view_count": 92147,
       "duration_minutes": 12,
       "url": "https://www.youtube.com/watch?v=ENK50B9R550"
-    },
-    {
-      "video_id": "fpQcDQJQLhg",
-      "title": "Google Antigravity in action: Building an offline wildlife field guide",
-      "channel_id": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
-      "channel_title": "Google for Developers",
-      "source_type": "Official company",
-      "published_at": "2026-11-23T20:00:28Z",
-      "view_count": 74746,
-      "duration_minutes": 1,
-      "url": "https://www.youtube.com/watch?v=fpQcDQJQLhg"
     },
     {
       "video_id": "rCx4SCd4N-s",
@@ -434,31 +423,42 @@
       "channel_title": "freeCodeCamp.org",
       "source_type": "Research institution",
       "published_at": "2026-11-24T15:35:26Z",
-      "view_count": 72693,
+      "view_count": 77300,
       "duration_minutes": 283,
       "url": "https://www.youtube.com/watch?v=rCx4SCd4N-s"
     },
     {
-      "video_id": "FI-3eCbVN9s",
-      "title": "Not all, but many.",
+      "video_id": "Famn08zPTqY",
+      "title": "Claude Ship: AI That Takes Your PR to Merge",
+      "channel_id": "UCSWj8mqQCcrcBlXPi4ThRDQ",
+      "channel_title": "KodeKloud",
+      "source_type": "Additional curated source",
+      "published_at": "2026-11-24T18:47:35Z",
+      "view_count": 60434,
+      "duration_minutes": 3,
+      "url": "https://www.youtube.com/watch?v=Famn08zPTqY"
+    },
+    {
+      "video_id": "Ejdq4M7i1pw",
+      "title": "LinkedIn Engineering: Reading 20 TB of logs in under 2 seconds",
       "channel_id": "UCRPMAqdtSgd0Ipeef7iFsKw",
       "channel_title": "Gaurav Sen",
       "source_type": "Additional curated source",
-      "published_at": "2026-11-23T15:24:16Z",
-      "view_count": 62793,
-      "duration_minutes": 1,
-      "url": "https://www.youtube.com/watch?v=FI-3eCbVN9s"
+      "published_at": "2026-11-26T06:59:49Z",
+      "view_count": 59511,
+      "duration_minutes": 2,
+      "url": "https://www.youtube.com/watch?v=Ejdq4M7i1pw"
     },
     {
-      "video_id": "BKVDdL1InsA",
-      "title": "How Google engineers build AI agents in production (complete roadmap)",
-      "channel_id": "UCJS9pqu9BzkAMNTmzNMNhvg",
-      "channel_title": "Google Cloud Tech",
-      "source_type": "Official company",
-      "published_at": "2026-11-23T17:04:05Z",
-      "view_count": 62781,
-      "duration_minutes": 28,
-      "url": "https://www.youtube.com/watch?v=BKVDdL1InsA"
+      "video_id": "Jesl78tutnY",
+      "title": "Everything changed!",
+      "channel_id": "UCSJbGtTlrDami-tDGPUV9-w",
+      "channel_title": "Academind",
+      "source_type": "Additional curated source",
+      "published_at": "2026-11-25T17:00:03Z",
+      "view_count": 57964,
+      "duration_minutes": 21,
+      "url": "https://www.youtube.com/watch?v=Jesl78tutnY"
     },
     {
       "video_id": "ICLA157JrpM",
@@ -467,7 +467,7 @@
       "channel_title": "Christian Lempa",
       "source_type": "Additional curated source",
       "published_at": "2026-11-24T15:00:38Z",
-      "view_count": 52729,
+      "view_count": 56042,
       "duration_minutes": 26,
       "url": "https://www.youtube.com/watch?v=ICLA157JrpM"
     }

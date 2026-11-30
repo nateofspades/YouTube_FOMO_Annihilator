@@ -1,7 +1,7 @@
 {
   "slug": "emerging-businesses-startups",
   "title": "Emerging businesses and startups",
-  "generated_at": "2026-11-29T17:13:44.858949Z",
+  "generated_at": "2026-11-30T21:42:46.242155Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,7 +11,7 @@
       "handle": "@ycombinator",
       "source_type": "Accelerator",
       "channel_id": "UCcefcZRL2oaA_uBNeo5UOWg",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "TechCrunch",
@@ -46,7 +46,7 @@
       "handle": "@LennysPodcast",
       "source_type": "Independent creator",
       "channel_id": "UC6t1O76G0jYXOAoYCm153dA",
-      "recent_video_count": 8
+      "recent_video_count": 6
     },
     {
       "name": "20VC",
@@ -67,7 +67,7 @@
       "handle": "@mastersofscale_",
       "source_type": "Editorial/media",
       "channel_id": "UCiemDAS1bXMBTx3jIIOukFg",
-      "recent_video_count": 5
+      "recent_video_count": 6
     },
     {
       "name": "My First Million",
@@ -109,7 +109,7 @@
       "handle": "@Antlerglobal",
       "source_type": "Venture capital",
       "channel_id": "UCNZ4UuDLoboBZimPDKq-0PA",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Khosla Ventures",
@@ -144,28 +144,28 @@
       "handle": "@DavidSenra",
       "source_type": "Independent creator",
       "channel_id": "UCy2FPslt0LLPsIV0iukvHpQ",
-      "recent_video_count": 13
+      "recent_video_count": 15
     },
     {
       "name": "Starter Story",
       "handle": "UChhw6DlKKTQ9mYSpTfXUYqA",
       "source_type": "Additional curated source",
       "channel_id": "UChhw6DlKKTQ9mYSpTfXUYqA",
-      "recent_video_count": 8
+      "recent_video_count": 9
     },
     {
       "name": "Greg Isenberg",
       "handle": "UCPjNBjflYl0-HQtUvOx0Ibw",
       "source_type": "Additional curated source",
       "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "TBPN",
       "handle": "UC-DRzaGnL_vtBUpCFH5M0tg",
       "source_type": "Additional curated source",
       "channel_id": "UC-DRzaGnL_vtBUpCFH5M0tg",
-      "recent_video_count": 12
+      "recent_video_count": 11
     },
     {
       "name": "The Logan Bartlett Show",
@@ -186,7 +186,7 @@
       "handle": "UCNFGSWVOdVWEe9XJNnfTdyQ",
       "source_type": "Additional curated source",
       "channel_id": "UCNFGSWVOdVWEe9XJNnfTdyQ",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "CNBC Make It",
@@ -200,7 +200,7 @@
       "handle": "UCrM7B7SL_g1edFOnmj-SDKg",
       "source_type": "Additional curated source",
       "channel_id": "UCrM7B7SL_g1edFOnmj-SDKg",
-      "recent_video_count": 24
+      "recent_video_count": 21
     },
     {
       "name": "PitchBook",
@@ -228,7 +228,7 @@
       "handle": "UClebMzrpRNTWVfZXw2jfsSw",
       "source_type": "Additional curated source",
       "channel_id": "UClebMzrpRNTWVfZXw2jfsSw",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "500 Global",
@@ -350,7 +350,7 @@
       "recent_video_count": 7
     }
   ],
-  "candidate_count": 156,
+  "candidate_count": 153,
   "results": [
     {
       "video_id": "ZoklIEHm9K8",
@@ -359,7 +359,7 @@
       "channel_title": "Dan Martell",
       "source_type": "Additional curated source",
       "published_at": "2026-11-25T14:00:27Z",
-      "view_count": 448222,
+      "view_count": 522417,
       "duration_minutes": 26,
       "url": "https://www.youtube.com/watch?v=ZoklIEHm9K8"
     },
@@ -370,7 +370,7 @@
       "channel_title": "Slidebean",
       "source_type": "Official company",
       "published_at": "2026-11-25T02:01:19Z",
-      "view_count": 395044,
+      "view_count": 435297,
       "duration_minutes": 34,
       "url": "https://www.youtube.com/watch?v=Ki1QMLMkt0A"
     },
@@ -381,7 +381,7 @@
       "channel_title": "CNBC Make It",
       "source_type": "Additional curated source",
       "published_at": "2026-11-25T17:00:09Z",
-      "view_count": 330919,
+      "view_count": 389785,
       "duration_minutes": 8,
       "url": "https://www.youtube.com/watch?v=z9Cd0WqlFwQ"
     },
@@ -392,7 +392,7 @@
       "channel_title": "Y Combinator",
       "source_type": "Accelerator",
       "published_at": "2026-11-24T15:00:08Z",
-      "view_count": 314109,
+      "view_count": 346104,
       "duration_minutes": 16,
       "url": "https://www.youtube.com/watch?v=-ieJwYq4j-o"
     },
@@ -403,7 +403,7 @@
       "channel_title": "Bloomberg Tech",
       "source_type": "Additional curated source",
       "published_at": "2026-11-23T21:54:45Z",
-      "view_count": 129907,
+      "view_count": 129959,
       "duration_minutes": 0,
       "url": "https://www.youtube.com/watch?v=bHe4q7CfcIA"
     },
@@ -414,20 +414,20 @@
       "channel_title": "My First Million",
       "source_type": "Independent creator",
       "published_at": "2026-11-26T18:58:42Z",
-      "view_count": 85485,
+      "view_count": 93687,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=yBZQ_GdpQOY"
     },
     {
-      "video_id": "E_z1t_Iw9jM",
-      "title": "I Built 3 Apps to $100K/month",
-      "channel_id": "UChhw6DlKKTQ9mYSpTfXUYqA",
-      "channel_title": "Starter Story",
-      "source_type": "Additional curated source",
-      "published_at": "2026-11-25T18:00:26Z",
-      "view_count": 46003,
-      "duration_minutes": 11,
-      "url": "https://www.youtube.com/watch?v=E_z1t_Iw9jM"
+      "video_id": "izuAcwXLDso",
+      "title": "Coding is solved: Now what do we do? | Simon Willison",
+      "channel_id": "UC6t1O76G0jYXOAoYCm153dA",
+      "channel_title": "Lenny's Podcast",
+      "source_type": "Independent creator",
+      "published_at": "2026-11-29T13:30:28Z",
+      "view_count": 84536,
+      "duration_minutes": 74,
+      "url": "https://www.youtube.com/watch?v=izuAcwXLDso"
     },
     {
       "video_id": "APWnk3M9glw",
@@ -436,31 +436,31 @@
       "channel_title": "Codie Sanchez",
       "source_type": "Additional curated source",
       "published_at": "2026-11-28T16:23:34Z",
-      "view_count": 38983,
+      "view_count": 73333,
       "duration_minutes": 14,
       "url": "https://www.youtube.com/watch?v=APWnk3M9glw"
     },
     {
-      "video_id": "TXzJ4pGW59o",
-      "title": "Robots are the new apps (and you’re early)",
-      "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
-      "channel_title": "Greg Isenberg",
+      "video_id": "E_z1t_Iw9jM",
+      "title": "1 Playbook, 3 Apps, $120K/Month",
+      "channel_id": "UChhw6DlKKTQ9mYSpTfXUYqA",
+      "channel_title": "Starter Story",
       "source_type": "Additional curated source",
-      "published_at": "2026-11-23T18:45:05Z",
-      "view_count": 31951,
-      "duration_minutes": 49,
-      "url": "https://www.youtube.com/watch?v=TXzJ4pGW59o"
+      "published_at": "2026-11-25T18:00:26Z",
+      "view_count": 48736,
+      "duration_minutes": 11,
+      "url": "https://www.youtube.com/watch?v=E_z1t_Iw9jM"
     },
     {
-      "video_id": "O_dAi5KlVO0",
-      "title": "Reinventing American Banking with Palmer Luckey | Jacob Hirshman, Erebor",
+      "video_id": "pm3fH88zpMQ",
+      "title": "Taking On Apple & Building a Cult Following | Carl Pei, Nothing",
       "channel_id": "UCy2FPslt0LLPsIV0iukvHpQ",
       "channel_title": "David Senra",
       "source_type": "Independent creator",
-      "published_at": "2026-11-25T13:00:03Z",
-      "view_count": 29410,
-      "duration_minutes": 61,
-      "url": "https://www.youtube.com/watch?v=O_dAi5KlVO0"
+      "published_at": "2026-11-29T13:00:03Z",
+      "view_count": 43969,
+      "duration_minutes": 68,
+      "url": "https://www.youtube.com/watch?v=pm3fH88zpMQ"
     }
   ]
 }
