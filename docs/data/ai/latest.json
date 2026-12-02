@@ -1,7 +1,7 @@
 {
   "slug": "ai",
   "title": "AI news",
-  "generated_at": "2026-11-30T21:42:46.242155Z",
+  "generated_at": "2026-12-02T06:13:24.913286Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 2,
@@ -18,14 +18,14 @@
       "handle": "@mreflow",
       "source_type": "AI-focused channel",
       "channel_id": "UChpleBmo18P08aKCIgti38g",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "TheAIGRID",
       "handle": "@TheAiGrid",
       "source_type": "AI-focused channel",
       "channel_id": "UCbY9xX3_jW5c2fjlZVBI4cg",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "WorldofAI",
@@ -39,14 +39,14 @@
       "handle": "@AllAboutAI",
       "source_type": "AI-focused channel",
       "channel_id": "UCR9j1jqqB5Rse69wjUnbYwA",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "The AI Advantage",
       "handle": "@aiadvantage",
       "source_type": "AI-focused channel",
       "channel_id": "UCHhYXsLBEVVnbvsq57n1MTQ",
-      "recent_video_count": 5
+      "recent_video_count": 9
     },
     {
       "name": "Aitrepreneur",
@@ -74,7 +74,7 @@
       "handle": "@openai",
       "source_type": "AI-focused channel",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "recent_video_count": 14
+      "recent_video_count": 10
     },
     {
       "name": "Anthropic",
@@ -88,7 +88,7 @@
       "handle": "@HuggingFace",
       "source_type": "AI-focused channel",
       "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "Wes Roth",
@@ -102,7 +102,7 @@
       "handle": "UCKelCK4ZaO6HeEI1KQjqzWA",
       "source_type": "AI-focused channel",
       "channel_id": "UCKelCK4ZaO6HeEI1KQjqzWA",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "Nate B Jones",
@@ -116,21 +116,21 @@
       "handle": "UCIgnGlGkVRhd4qNFcEwLL4A",
       "source_type": "AI-focused channel",
       "channel_id": "UCIgnGlGkVRhd4qNFcEwLL4A",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "Skill Leap AI",
       "handle": "UCwSozl89jl2zUDzQ4jGJD3g",
       "source_type": "AI-focused channel",
       "channel_id": "UCwSozl89jl2zUDzQ4jGJD3g",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "Matthew Berman",
       "handle": "UCawZsQWqfGSbCI5yjkdVkTA",
       "source_type": "AI-focused channel",
       "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "recent_video_count": 8
+      "recent_video_count": 13
     },
     {
       "name": "Fireship",
@@ -165,42 +165,42 @@
       "handle": "UCZcR2SVWaGWNlMqPxvQS3vw",
       "source_type": "AI-focused channel",
       "channel_id": "UCZcR2SVWaGWNlMqPxvQS3vw",
-      "recent_video_count": 5
+      "recent_video_count": 3
     },
     {
       "name": "TechLinked",
       "handle": "UCeeFfhMcJa1kjtfZAGskOCA",
       "source_type": "AI-focused channel",
       "channel_id": "UCeeFfhMcJa1kjtfZAGskOCA",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "CNET",
       "handle": "UCOmcA3f_RrH6b9NmcNa4tdg",
       "source_type": "AI-focused channel",
       "channel_id": "UCOmcA3f_RrH6b9NmcNa4tdg",
-      "recent_video_count": 8
+      "recent_video_count": 10
     },
     {
       "name": "The Verge",
       "handle": "UCddiUEpeqJcYeBxX1IVBKvQ",
       "source_type": "AI-focused channel",
       "channel_id": "UCddiUEpeqJcYeBxX1IVBKvQ",
-      "recent_video_count": 10
+      "recent_video_count": 9
     },
     {
       "name": "Bloomberg Technology",
       "handle": "UCrM7B7SL_g1edFOnmj-SDKg",
       "source_type": "AI-focused channel",
       "channel_id": "UCrM7B7SL_g1edFOnmj-SDKg",
-      "recent_video_count": 21
+      "recent_video_count": 23
     },
     {
       "name": "CNBC Television",
       "handle": "UCrp_UI8XtuYfpiqluWLD7Lw",
       "source_type": "AI-focused channel",
       "channel_id": "UCrp_UI8XtuYfpiqluWLD7Lw",
-      "recent_video_count": 156
+      "recent_video_count": 159
     },
     {
       "name": "TechCrunch",
@@ -214,7 +214,7 @@
       "handle": "UCgy4Mf_tlZGqesYNqPNxjPw",
       "source_type": "AI-focused channel",
       "channel_id": "UCgy4Mf_tlZGqesYNqPNxjPw",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "IEEE Spectrum",
@@ -242,14 +242,14 @@
       "handle": "UCUzGQrN-lyyc0BWTYoJM_Sg",
       "source_type": "AI-focused channel",
       "channel_id": "UCUzGQrN-lyyc0BWTYoJM_Sg",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Dr Alan D. Thompson",
       "handle": "UC00DrQVoCf9Liv4D0KV0rGw",
       "source_type": "AI-focused channel",
       "channel_id": "UC00DrQVoCf9Liv4D0KV0rGw",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Yannic Kilcher",
@@ -270,21 +270,21 @@
       "handle": "UCcIXc5mJsHVYTZR1maL5l9w",
       "source_type": "AI-focused channel",
       "channel_id": "UCcIXc5mJsHVYTZR1maL5l9w",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "NVIDIA",
       "handle": "UCHuiy8bXnmK5nisYHUd1J5g",
       "source_type": "AI-focused channel",
       "channel_id": "UCHuiy8bXnmK5nisYHUd1J5g",
-      "recent_video_count": 10
+      "recent_video_count": 13
     },
     {
       "name": "Microsoft",
       "handle": "UCFtEEv80fQVKkD4h1PF-Xqw",
       "source_type": "AI-focused channel",
       "channel_id": "UCFtEEv80fQVKkD4h1PF-Xqw",
-      "recent_video_count": 0
+      "recent_video_count": 2
     },
     {
       "name": "Google",
@@ -350,7 +350,7 @@
       "recent_video_count": 4
     }
   ],
-  "candidate_count": 329,
+  "candidate_count": 345,
   "results": [
     {
       "video_id": "Jatwf_XOncE",
@@ -359,31 +359,20 @@
       "channel_title": "Fireship",
       "source_type": "AI-focused channel",
       "published_at": "2026-11-25T17:19:51Z",
-      "view_count": 2310101,
+      "view_count": 2497046,
       "duration_minutes": 6,
       "url": "https://www.youtube.com/watch?v=Jatwf_XOncE"
     },
     {
-      "video_id": "5dsUNJHZmxk",
-      "title": "‘Big Short’ investor Steve Eisman on Nvidia: This whole story has the whiff of corruption about it",
-      "channel_id": "UCrp_UI8XtuYfpiqluWLD7Lw",
-      "channel_title": "CNBC Television",
+      "video_id": "x8bz5FTpo-Q",
+      "title": "Is it finally over?",
+      "channel_id": "UCeeFfhMcJa1kjtfZAGskOCA",
+      "channel_title": "TechLinked",
       "source_type": "AI-focused channel",
-      "published_at": "2026-11-24T13:41:52Z",
-      "view_count": 1029530,
-      "duration_minutes": 8,
-      "url": "https://www.youtube.com/watch?v=5dsUNJHZmxk"
-    },
-    {
-      "video_id": "QiSvwja6nkA",
-      "title": "Quantum gravity, GTA 6 cracked, VP vs VNP, Claude gets dumb, GLM 5.4: AI NEWS",
-      "channel_id": "UCIgnGlGkVRhd4qNFcEwLL4A",
-      "channel_title": "AI Search",
-      "source_type": "AI-focused channel",
-      "published_at": "2026-11-29T03:30:05Z",
-      "view_count": 333421,
-      "duration_minutes": 34,
-      "url": "https://www.youtube.com/watch?v=QiSvwja6nkA"
+      "published_at": "2026-12-01T03:21:42Z",
+      "view_count": 545287,
+      "duration_minutes": 9,
+      "url": "https://www.youtube.com/watch?v=x8bz5FTpo-Q"
     },
     {
       "video_id": "buOTDWCIoQg",
@@ -392,9 +381,20 @@
       "channel_title": "TheAIGRID",
       "source_type": "AI-focused channel",
       "published_at": "2026-11-29T20:00:12Z",
-      "view_count": 299510,
+      "view_count": 373749,
       "duration_minutes": 39,
       "url": "https://www.youtube.com/watch?v=buOTDWCIoQg"
+    },
+    {
+      "video_id": "QiSvwja6nkA",
+      "title": "Quantum gravity, GTA 6 cracked, VP vs VNP, Claude gets dumb, GLM 5.4: AI NEWS",
+      "channel_id": "UCIgnGlGkVRhd4qNFcEwLL4A",
+      "channel_title": "AI Search",
+      "source_type": "AI-focused channel",
+      "published_at": "2026-11-29T03:30:05Z",
+      "view_count": 366627,
+      "duration_minutes": 34,
+      "url": "https://www.youtube.com/watch?v=QiSvwja6nkA"
     },
     {
       "video_id": "hW-DwhEY8FA",
@@ -403,7 +403,7 @@
       "channel_title": "Wes Roth",
       "source_type": "AI-focused channel",
       "published_at": "2026-11-30T05:31:54Z",
-      "view_count": 235219,
+      "view_count": 299092,
       "duration_minutes": 22,
       "url": "https://www.youtube.com/watch?v=hW-DwhEY8FA"
     },
@@ -414,42 +414,31 @@
       "channel_title": "Two Minute Papers",
       "source_type": "AI-focused channel",
       "published_at": "2026-11-27T08:42:30Z",
-      "view_count": 228389,
+      "view_count": 235382,
       "duration_minutes": 8,
       "url": "https://www.youtube.com/watch?v=u6UYsl-KEoc"
     },
     {
-      "video_id": "cYcYfM9Mvwo",
-      "title": "Why Cloudflare Became a Neolab — Michelle Chen, Cloudflare",
+      "video_id": "438fSpJ-FjE",
+      "title": "Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley",
       "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
       "channel_title": "AI Engineer",
       "source_type": "AI-focused channel",
-      "published_at": "2026-11-27T14:00:04Z",
-      "view_count": 148803,
-      "duration_minutes": 20,
-      "url": "https://www.youtube.com/watch?v=cYcYfM9Mvwo"
+      "published_at": "2026-11-29T14:00:07Z",
+      "view_count": 212245,
+      "duration_minutes": 27,
+      "url": "https://www.youtube.com/watch?v=438fSpJ-FjE"
     },
     {
-      "video_id": "MkeKXJzJo98",
-      "title": "Claude Just Solved Mathematics (and people are freaking out…)",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_title": "Matthew Berman",
+      "video_id": "IEnJLQ6KbR8",
+      "title": "Gemini 4 Helium, Google RSI CONFIRMED, Claude Opus & Haiku 5.6, Grok 5, Step 5! AI NEWS",
+      "channel_id": "UC2WmuBuFq6gL08QYG-JjXKw",
+      "channel_title": "WorldofAI",
       "source_type": "AI-focused channel",
-      "published_at": "2026-11-24T02:30:08Z",
-      "view_count": 147974,
-      "duration_minutes": 20,
-      "url": "https://www.youtube.com/watch?v=MkeKXJzJo98"
-    },
-    {
-      "video_id": "K8rdrWQRd20",
-      "title": "How AI is finding the hidden rules of the human brain",
-      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "channel_title": "Google DeepMind",
-      "source_type": "AI-focused channel",
-      "published_at": "2026-11-24T17:51:08Z",
-      "view_count": 115245,
-      "duration_minutes": 43,
-      "url": "https://www.youtube.com/watch?v=K8rdrWQRd20"
+      "published_at": "2026-11-30T07:05:06Z",
+      "view_count": 151787,
+      "duration_minutes": 33,
+      "url": "https://www.youtube.com/watch?v=IEnJLQ6KbR8"
     },
     {
       "video_id": "sVEcpLAVykg",
@@ -458,9 +447,20 @@
       "channel_title": "Hard Fork",
       "source_type": "AI-focused channel",
       "published_at": "2026-11-27T15:00:31Z",
-      "view_count": 111734,
+      "view_count": 121673,
       "duration_minutes": 42,
       "url": "https://www.youtube.com/watch?v=sVEcpLAVykg"
+    },
+    {
+      "video_id": "iA0ns69dZGM",
+      "title": "RANKING the BEST AI Models for Coding | TIER LIST",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_title": "Matthew Berman",
+      "source_type": "AI-focused channel",
+      "published_at": "2026-11-25T19:28:41Z",
+      "view_count": 81923,
+      "duration_minutes": 14,
+      "url": "https://www.youtube.com/watch?v=iA0ns69dZGM"
     }
   ]
 }

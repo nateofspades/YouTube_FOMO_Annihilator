@@ -1,7 +1,7 @@
 {
   "slug": "science-future-technology",
   "title": "Science and future technology",
-  "generated_at": "2026-11-30T21:42:46.242155Z",
+  "generated_at": "2026-12-02T06:13:24.913286Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -18,14 +18,14 @@
       "handle": "@veritasium",
       "source_type": "Independent creator",
       "channel_id": "UCHnyfMqiRRG1u-2MsSQLbXA",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "PBS Space Time",
       "handle": "@pbsspacetime",
       "source_type": "Editorial/media",
       "channel_id": "UC7_gcs09iThXybpVgjHZ_7g",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "SmarterEveryDay",
@@ -46,14 +46,14 @@
       "handle": "@PracticalEngineeringChannel",
       "source_type": "Independent creator",
       "channel_id": "UCMOqf8ab-42UUQIdVoKwjlQ",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Mark Rober",
       "handle": "@MarkRober",
       "source_type": "Independent creator",
       "channel_id": "UCY1kMZp36IQSyNx_9h4mpCg",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Hacksmith Industries",
@@ -81,28 +81,28 @@
       "handle": "@EuropeanSpaceAgency",
       "source_type": "Government",
       "channel_id": "UCIBaDdAbGlFDeS33shmlD0A",
-      "recent_video_count": 12
+      "recent_video_count": 10
     },
     {
       "name": "Cleo Abram",
       "handle": "@CleoAbram",
       "source_type": "Editorial/media",
       "channel_id": "UC415bOPUcGSamy543abLmRA",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "Undecided",
       "handle": "@UndecidedTechnology",
       "source_type": "Independent creator",
       "channel_id": "UCjtUS7-SZTi6pXjUbzGHQCg",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Everything Electric",
       "handle": "@fullychargedshow",
       "source_type": "Editorial/media",
       "channel_id": "UCzz4CoEgSgWNs9ZAvRMhW2A",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "IBM Research",
@@ -125,7 +125,7 @@
       "handle": "@AppliedScience",
       "source_type": "Independent creator",
       "channel_id": "UCivA7_KLKWo43tFcCkFvydw",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Periodic Videos",
@@ -139,7 +139,7 @@
       "handle": "@TwoBitDaVinci",
       "source_type": "Independent creator",
       "channel_id": "UCEgYhf84VjXDz-W7a9-rdCQ",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "Branch Education",
@@ -174,7 +174,7 @@
       "handle": "UCUHW94eEFW7hkUMVaZz4eDg",
       "source_type": "Additional curated source",
       "channel_id": "UCUHW94eEFW7hkUMVaZz4eDg",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "MinuteEarth",
@@ -286,7 +286,7 @@
       "handle": "UCYNbYGl89UUowy8oXkipC-Q",
       "source_type": "Additional curated source",
       "channel_id": "UCYNbYGl89UUowy8oXkipC-Q",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "Astrum",
@@ -300,21 +300,21 @@
       "handle": "UCqoAEDirJPjEUFcF2FklnBA",
       "source_type": "Additional curated source",
       "channel_id": "UCqoAEDirJPjEUFcF2FklnBA",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "Fraser Cain",
       "handle": "UCogrSQkBJn1KF0N9I4oM7eQ",
       "source_type": "Additional curated source",
       "channel_id": "UCogrSQkBJn1KF0N9I4oM7eQ",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "The Royal Institution",
       "handle": "UCYeF244yNGuFefuFKqxIAXw",
       "source_type": "Additional curated source",
       "channel_id": "UCYeF244yNGuFefuFKqxIAXw",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "New Scientist",
@@ -342,7 +342,7 @@
       "handle": "UCxzC4EngIsMrPmbm6Nxvb-A",
       "source_type": "Additional curated source",
       "channel_id": "UCxzC4EngIsMrPmbm6Nxvb-A",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "Primal Space",
@@ -359,7 +359,7 @@
       "recent_video_count": 1
     }
   ],
-  "candidate_count": 98,
+  "candidate_count": 103,
   "results": [
     {
       "video_id": "WbM7GP7QoEM",
@@ -368,7 +368,7 @@
       "channel_title": "Veritasium",
       "source_type": "Independent creator",
       "published_at": "2026-11-25T14:00:52Z",
-      "view_count": 10667222,
+      "view_count": 11436434,
       "duration_minutes": 28,
       "url": "https://www.youtube.com/watch?v=WbM7GP7QoEM"
     },
@@ -379,7 +379,7 @@
       "channel_title": "Cleo Abram",
       "source_type": "Editorial/media",
       "published_at": "2026-11-25T15:11:51Z",
-      "view_count": 3220666,
+      "view_count": 3432418,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=R4viO9hnz8U"
     },
@@ -390,20 +390,42 @@
       "channel_title": "Astrum",
       "source_type": "Additional curated source",
       "published_at": "2026-11-26T17:00:00Z",
-      "view_count": 1467316,
+      "view_count": 1543759,
       "duration_minutes": 29,
       "url": "https://www.youtube.com/watch?v=oe7ot4_DI1I"
     },
     {
-      "video_id": "UWvObtGg6Rk",
-      "title": "The Real Reason NVIDIA’s Board Folded",
+      "video_id": "FaxbxdI64UM",
+      "title": "We Can See Forces Now",
+      "channel_id": "UCEIwxahdLz7bap-VDs9h35A",
+      "channel_title": "Steve Mould",
+      "source_type": "Additional curated source",
+      "published_at": "2026-11-30T22:32:17Z",
+      "view_count": 1328474,
+      "duration_minutes": 14,
+      "url": "https://www.youtube.com/watch?v=FaxbxdI64UM"
+    },
+    {
+      "video_id": "0r6DrlY6Yqw",
+      "title": "Dot matrix printers could print in full color. Sort of.",
+      "channel_id": "UCy0tKL1T7wFoYcxCe0xjN6Q",
+      "channel_title": "Technology Connections",
+      "source_type": "Additional curated source",
+      "published_at": "2026-11-30T18:56:40Z",
+      "view_count": 1220409,
+      "duration_minutes": 23,
+      "url": "https://www.youtube.com/watch?v=0r6DrlY6Yqw"
+    },
+    {
+      "video_id": "qV-JDd4V41k",
+      "title": "Why Xbox is Dying",
       "channel_id": "UC4QZ_LsYcvcq7qOsOhpAX4A",
       "channel_title": "ColdFusion",
       "source_type": "Additional curated source",
-      "published_at": "2026-11-25T16:27:29Z",
-      "view_count": 1084571,
-      "duration_minutes": 19,
-      "url": "https://www.youtube.com/watch?v=UWvObtGg6Rk"
+      "published_at": "2026-11-28T12:38:43Z",
+      "view_count": 1119682,
+      "duration_minutes": 25,
+      "url": "https://www.youtube.com/watch?v=qV-JDd4V41k"
     },
     {
       "video_id": "pZc1O9sgAgA",
@@ -412,20 +434,20 @@
       "channel_title": "Hacksmith Industries",
       "source_type": "Official company",
       "published_at": "2026-11-27T21:02:42Z",
-      "view_count": 915146,
+      "view_count": 1041748,
       "duration_minutes": 40,
       "url": "https://www.youtube.com/watch?v=pZc1O9sgAgA"
     },
     {
-      "video_id": "eYiwmVJigbM",
-      "title": "The Diamond Market is Collapsing. Here's Why",
+      "video_id": "YrnFimwe84I",
+      "title": "Did AI Just Solve Quantum Gravity?",
       "channel_id": "UC1yNl2E66ZzKApQdRuTQ4tw",
       "channel_title": "Sabine Hossenfelder",
       "source_type": "Additional curated source",
-      "published_at": "2026-11-28T16:00:25Z",
-      "view_count": 858498,
+      "published_at": "2026-11-29T16:00:31Z",
+      "view_count": 937857,
       "duration_minutes": 6,
-      "url": "https://www.youtube.com/watch?v=eYiwmVJigbM"
+      "url": "https://www.youtube.com/watch?v=YrnFimwe84I"
     },
     {
       "video_id": "oZ8kdAFetU8",
@@ -434,42 +456,20 @@
       "channel_title": "Anton Petrov",
       "source_type": "Additional curated source",
       "published_at": "2026-11-26T22:00:05Z",
-      "view_count": 746798,
+      "view_count": 824214,
       "duration_minutes": 15,
       "url": "https://www.youtube.com/watch?v=oZ8kdAFetU8"
     },
     {
-      "video_id": "sQUILVdbo4Y",
-      "title": "We Mapped the Invisible Universe. Something Doesn’t Add Up.",
-      "channel_id": "UC7_gcs09iThXybpVgjHZ_7g",
-      "channel_title": "PBS Space Time",
-      "source_type": "Editorial/media",
-      "published_at": "2026-11-24T21:30:16Z",
-      "view_count": 678958,
-      "duration_minutes": 20,
-      "url": "https://www.youtube.com/watch?v=sQUILVdbo4Y"
-    },
-    {
-      "video_id": "IAVZ8p_igiU",
-      "title": "Geology’s Weirdest Conspiracy Theory",
-      "channel_id": "UCZYTClx2T1of7BRZ86-8fow",
-      "channel_title": "SciShow",
-      "source_type": "Additional curated source",
-      "published_at": "2026-11-27T18:00:08Z",
-      "view_count": 522882,
-      "duration_minutes": 15,
-      "url": "https://www.youtube.com/watch?v=IAVZ8p_igiU"
-    },
-    {
-      "video_id": "KAEAzH3Nqqs",
-      "title": "Neil’s Favorite Fun Facts: StarTalk Live! @ 92NY",
-      "channel_id": "UCqoAEDirJPjEUFcF2FklnBA",
-      "channel_title": "StarTalk",
-      "source_type": "Additional curated source",
-      "published_at": "2026-11-24T18:18:27Z",
-      "view_count": 472057,
-      "duration_minutes": 51,
-      "url": "https://www.youtube.com/watch?v=KAEAzH3Nqqs"
+      "video_id": "AbNJtcEoqL8",
+      "title": "Runaway Truck Ramps Are Weird",
+      "channel_id": "UCMOqf8ab-42UUQIdVoKwjlQ",
+      "channel_title": "Practical Engineering",
+      "source_type": "Independent creator",
+      "published_at": "2026-12-01T14:00:09Z",
+      "view_count": 666564,
+      "duration_minutes": 18,
+      "url": "https://www.youtube.com/watch?v=AbNJtcEoqL8"
     }
   ]
 }

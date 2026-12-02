@@ -1,7 +1,7 @@
 {
   "slug": "software-developer-tools",
   "title": "Software and developer tools",
-  "generated_at": "2026-11-30T21:42:46.242155Z",
+  "generated_at": "2026-12-02T06:13:24.913286Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,7 +11,7 @@
       "handle": "@GitHub",
       "source_type": "Official company",
       "channel_id": "UC7c3Kb6jYCRj4JOHHZTxKsQ",
-      "recent_video_count": 7
+      "recent_video_count": 8
     },
     {
       "name": "Google for Developers",
@@ -32,14 +32,14 @@
       "handle": "@awsdevelopers",
       "source_type": "Official company",
       "channel_id": "UCT-nPlVzJI-ccQXlxjSvJmw",
-      "recent_video_count": 0
+      "recent_video_count": 9
     },
     {
       "name": "Google Cloud Tech",
       "handle": "@googlecloudtech",
       "source_type": "Official company",
       "channel_id": "UCJS9pqu9BzkAMNTmzNMNhvg",
-      "recent_video_count": 9
+      "recent_video_count": 10
     },
     {
       "name": "Cloudflare",
@@ -60,21 +60,21 @@
       "handle": "@cncf",
       "source_type": "Research institution",
       "channel_id": "UCvqbFHwN-nwalWPjPUKpvTA",
-      "recent_video_count": 9
+      "recent_video_count": 21
     },
     {
       "name": "GitLab",
       "handle": "@GitLab",
       "source_type": "Official company",
       "channel_id": "UCnMGQ8QHMAnVIsI3xJrihhg",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "JetBrains",
       "handle": "@JetBrainsTV",
       "source_type": "Official company",
       "channel_id": "UCGp4UBwpTNegd_4nCpuBcow",
-      "recent_video_count": 15
+      "recent_video_count": 13
     },
     {
       "name": "Fireship",
@@ -102,7 +102,7 @@
       "handle": "@WebDevSimplified",
       "source_type": "Independent creator",
       "channel_id": "UCFbNIlppjAuEX4znoulh0Cw",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Theo",
@@ -125,7 +125,7 @@
       "handle": "@TechWorldwithNana",
       "source_type": "Independent creator",
       "channel_id": "UCdngmbVKX1Tgre699-XLlUA",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Hussein Nasser",
@@ -146,7 +146,7 @@
       "handle": "@LaravelPHP",
       "source_type": "Official company",
       "channel_id": "UCfO2GiQwb-cwJTb1CuRSkwg",
-      "recent_video_count": 2
+      "recent_video_count": 16
     },
     {
       "name": "Programming with Mosh",
@@ -160,7 +160,7 @@
       "handle": "UCW5YeuERMmlnqo4oq8vwUpg",
       "source_type": "Additional curated source",
       "channel_id": "UCW5YeuERMmlnqo4oq8vwUpg",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "Academind",
@@ -258,7 +258,7 @@
       "handle": "UCmXmlB4-HJytD7wek0Uo97A",
       "source_type": "Additional curated source",
       "channel_id": "UCmXmlB4-HJytD7wek0Uo97A",
-      "recent_video_count": 14
+      "recent_video_count": 13
     },
     {
       "name": "ArjanCodes",
@@ -286,7 +286,7 @@
       "handle": "UCSWj8mqQCcrcBlXPi4ThRDQ",
       "source_type": "Additional curated source",
       "channel_id": "UCSWj8mqQCcrcBlXPi4ThRDQ",
-      "recent_video_count": 11
+      "recent_video_count": 8
     },
     {
       "name": "Bret Fisher Docker and DevOps",
@@ -321,7 +321,7 @@
       "handle": "UCRPMAqdtSgd0Ipeef7iFsKw",
       "source_type": "Additional curated source",
       "channel_id": "UCRPMAqdtSgd0Ipeef7iFsKw",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "CodeOpinion",
@@ -359,7 +359,7 @@
       "recent_video_count": 1
     }
   ],
-  "candidate_count": 107,
+  "candidate_count": 137,
   "results": [
     {
       "video_id": "Jatwf_XOncE",
@@ -368,7 +368,7 @@
       "channel_title": "Fireship",
       "source_type": "Independent creator",
       "published_at": "2026-11-25T17:19:51Z",
-      "view_count": 2310101,
+      "view_count": 2497369,
       "duration_minutes": 6,
       "url": "https://www.youtube.com/watch?v=Jatwf_XOncE"
     },
@@ -379,7 +379,7 @@
       "channel_title": "NeetCode",
       "source_type": "Additional curated source",
       "published_at": "2026-11-30T13:08:21Z",
-      "view_count": 178594,
+      "view_count": 530199,
       "duration_minutes": 16,
       "url": "https://www.youtube.com/watch?v=-AUgb2HLYcU"
     },
@@ -390,20 +390,9 @@
       "channel_title": "Traversy Media",
       "source_type": "Independent creator",
       "published_at": "2026-11-25T15:40:35Z",
-      "view_count": 129369,
+      "view_count": 136792,
       "duration_minutes": 11,
       "url": "https://www.youtube.com/watch?v=6Qk9X1qzcm4"
-    },
-    {
-      "video_id": "NOvx9jRmZME",
-      "title": "The Dev Floor · Ep 1 (Part 2) – “The Issue With New Hires”",
-      "channel_id": "UCGp4UBwpTNegd_4nCpuBcow",
-      "channel_title": "JetBrains",
-      "source_type": "Official company",
-      "published_at": "2026-11-24T09:02:46Z",
-      "view_count": 95905,
-      "duration_minutes": 1,
-      "url": "https://www.youtube.com/watch?v=NOvx9jRmZME"
     },
     {
       "video_id": "ENK50B9R550",
@@ -412,31 +401,42 @@
       "channel_title": "Amigoscode",
       "source_type": "Additional curated source",
       "published_at": "2026-11-26T17:00:28Z",
-      "view_count": 92147,
+      "view_count": 103239,
       "duration_minutes": 12,
       "url": "https://www.youtube.com/watch?v=ENK50B9R550"
     },
     {
-      "video_id": "rCx4SCd4N-s",
-      "title": "Microsoft Azure AI Fundamentals (AI-901) Certification Course",
+      "video_id": "aFfeYlz90vw",
+      "title": "Cybersecurity for Back End Developers – Full Course",
       "channel_id": "UC8butISFwT-Wl7EV0hUK0BQ",
       "channel_title": "freeCodeCamp.org",
       "source_type": "Research institution",
-      "published_at": "2026-11-24T15:35:26Z",
-      "view_count": 77300,
-      "duration_minutes": 283,
-      "url": "https://www.youtube.com/watch?v=rCx4SCd4N-s"
+      "published_at": "2026-12-01T14:19:22Z",
+      "view_count": 70967,
+      "duration_minutes": 311,
+      "url": "https://www.youtube.com/watch?v=aFfeYlz90vw"
     },
     {
-      "video_id": "Famn08zPTqY",
-      "title": "Claude Ship: AI That Takes Your PR to Merge",
+      "video_id": "0Ofxm7p2aYc",
+      "title": "Interview: Why Is Cache Faster Than a Database?",
       "channel_id": "UCSWj8mqQCcrcBlXPi4ThRDQ",
       "channel_title": "KodeKloud",
       "source_type": "Additional curated source",
-      "published_at": "2026-11-24T18:47:35Z",
-      "view_count": 60434,
-      "duration_minutes": 3,
-      "url": "https://www.youtube.com/watch?v=Famn08zPTqY"
+      "published_at": "2026-11-27T11:40:33Z",
+      "view_count": 66336,
+      "duration_minutes": 2,
+      "url": "https://www.youtube.com/watch?v=0Ofxm7p2aYc"
+    },
+    {
+      "video_id": "IA6tr2Vq-3s",
+      "title": "7 agent orchestration patterns backed by research",
+      "channel_id": "UCxX9wt5FWQUAAz4UrysqK9A",
+      "channel_title": "CS Dojo",
+      "source_type": "Additional curated source",
+      "published_at": "2026-11-30T14:30:23Z",
+      "view_count": 64155,
+      "duration_minutes": 14,
+      "url": "https://www.youtube.com/watch?v=IA6tr2Vq-3s"
     },
     {
       "video_id": "Ejdq4M7i1pw",
@@ -445,7 +445,7 @@
       "channel_title": "Gaurav Sen",
       "source_type": "Additional curated source",
       "published_at": "2026-11-26T06:59:49Z",
-      "view_count": 59511,
+      "view_count": 63444,
       "duration_minutes": 2,
       "url": "https://www.youtube.com/watch?v=Ejdq4M7i1pw"
     },
@@ -456,20 +456,20 @@
       "channel_title": "Academind",
       "source_type": "Additional curated source",
       "published_at": "2026-11-25T17:00:03Z",
-      "view_count": 57964,
+      "view_count": 63114,
       "duration_minutes": 21,
       "url": "https://www.youtube.com/watch?v=Jesl78tutnY"
     },
     {
-      "video_id": "ICLA157JrpM",
-      "title": "Hermes: The AI Agent That Learns Your Workflow",
-      "channel_id": "UCZNhwA1B5YqiY1nLzmM0ZRg",
-      "channel_title": "Christian Lempa",
-      "source_type": "Additional curated source",
-      "published_at": "2026-11-24T15:00:38Z",
-      "view_count": 56042,
-      "duration_minutes": 26,
-      "url": "https://www.youtube.com/watch?v=ICLA157JrpM"
+      "video_id": "9znOFW6Bvg4",
+      "title": "The Laravel You Know, Written in Rust",
+      "channel_id": "UCfO2GiQwb-cwJTb1CuRSkwg",
+      "channel_title": "Laravel",
+      "source_type": "Official company",
+      "published_at": "2026-12-01T18:56:28Z",
+      "view_count": 62627,
+      "duration_minutes": 16,
+      "url": "https://www.youtube.com/watch?v=9znOFW6Bvg4"
     }
   ]
 }
