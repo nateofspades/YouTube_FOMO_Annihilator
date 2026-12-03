@@ -1,7 +1,7 @@
 {
   "slug": "business-podcasts",
   "title": "Business podcasts",
-  "generated_at": "2026-12-02T06:13:24.913286Z",
+  "generated_at": "2026-12-03T10:44:57.640648Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,14 +11,14 @@
       "handle": "@TheDiaryOfACEO",
       "source_type": "Business podcast",
       "channel_id": "UCGq-a57w-aPwyi3pW7XLiHw",
-      "recent_video_count": 6
+      "recent_video_count": 8
     },
     {
       "name": "My First Million",
       "handle": "@MyFirstMillionPod",
       "source_type": "Business podcast",
       "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
-      "recent_video_count": 8
+      "recent_video_count": 9
     },
     {
       "name": "Acquired",
@@ -32,7 +32,7 @@
       "handle": "@allin",
       "source_type": "Business podcast",
       "channel_id": "UCESLZhusAkFfsNsApnjF_Cg",
-      "recent_video_count": 5
+      "recent_video_count": 6
     },
     {
       "name": "Guy Raz / How I Built This",
@@ -53,14 +53,14 @@
       "handle": "@LennysPodcast",
       "source_type": "Business podcast",
       "channel_id": "UC6t1O76G0jYXOAoYCm153dA",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "Masters of Scale",
       "handle": "@MastersofScale_",
       "source_type": "Business podcast",
       "channel_id": "UCiemDAS1bXMBTx3jIIOukFg",
-      "recent_video_count": 5
+      "recent_video_count": 7
     },
     {
       "name": "Invest Like The Best",
@@ -88,7 +88,7 @@
       "handle": "@20VC",
       "source_type": "Business podcast",
       "channel_id": "UCf0PBRjhf0rF8fWBIxTuoWA",
-      "recent_video_count": 10
+      "recent_video_count": 8
     },
     {
       "name": "a16z",
@@ -102,21 +102,21 @@
       "handle": "@TheProfGPod",
       "source_type": "Business podcast",
       "channel_id": "UC1E1SVcVyU3ntWMSQEp38Yw",
-      "recent_video_count": 9
+      "recent_video_count": 8
     },
     {
       "name": "Pivot with Kara Swisher and Scott Galloway",
       "handle": "@pivot",
       "source_type": "Business podcast",
       "channel_id": "UCBHGZpDF2fsqPIPi0pNyuTg",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "Tim Ferriss",
       "handle": "@timferriss",
       "source_type": "Business podcast",
       "channel_id": "UCznv7Vf9nBdJYvBagFdAHWw",
-      "recent_video_count": 4
+      "recent_video_count": 2
     },
     {
       "name": "Young and Profiting",
@@ -130,7 +130,7 @@
       "handle": "@AlexHormozi",
       "source_type": "Business podcast",
       "channel_id": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "recent_video_count": 22
+      "recent_video_count": 21
     },
     {
       "name": "Startups for the Rest of Us",
@@ -158,7 +158,7 @@
       "handle": "UCGX7nGXpz-CmO_Arg-cgJ7A",
       "source_type": "Business podcast",
       "channel_id": "UCGX7nGXpz-CmO_Arg-cgJ7A",
-      "recent_video_count": 28
+      "recent_video_count": 31
     },
     {
       "name": "The Jordan Harbinger Show",
@@ -172,7 +172,7 @@
       "handle": "UCMSYZVlQmyG8_2MkIKzg0kw",
       "source_type": "Business podcast",
       "channel_id": "UCMSYZVlQmyG8_2MkIKzg0kw",
-      "recent_video_count": 8
+      "recent_video_count": 7
     },
     {
       "name": "The Money Mondays",
@@ -221,7 +221,7 @@
       "handle": "UCly3md3CbnTFJP83lVUEcjw",
       "source_type": "Business podcast",
       "channel_id": "UCly3md3CbnTFJP83lVUEcjw",
-      "recent_video_count": 8
+      "recent_video_count": 9
     },
     {
       "name": "Marketing Against the Grain",
@@ -235,14 +235,14 @@
       "handle": "UCTJmkA2-u7Kyblm5_P6tKdA",
       "source_type": "Business podcast",
       "channel_id": "UCTJmkA2-u7Kyblm5_P6tKdA",
-      "recent_video_count": 7
+      "recent_video_count": 15
     },
     {
       "name": "The Colin and Samir Show",
       "playlist_id": "PLi4pMG9s7WOnS3hwOBlrB1HHVI4D_NamE",
       "source_type": "Business podcast",
       "channel_id": "UCamLstJyCa-t5gfZegxsFMw",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Modern Wisdom",
@@ -284,21 +284,21 @@
       "playlist_id": "PLZgCX3KJ3XGCNSt9ynclginAZzAvgmzk3",
       "source_type": "Business podcast",
       "channel_id": "UCBRpqrzuuqE8TZcWw75JSdw",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "Masters in Business",
       "playlist_id": "PLe4PRejZgr0PzN7r8NikAnOqP70DHhoJ0",
       "source_type": "Business podcast",
       "channel_id": "UChF5O40UBqAc82I7-i5ig6A",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "The Startup Ideas Podcast",
       "playlist_id": "PLQHTakJAwGLMQxKVlKUVpC7aiYTZ2j2J9",
       "source_type": "Business podcast",
       "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "The Futur Podcast",
@@ -319,7 +319,7 @@
       "playlist_id": "PLx2VRNuTQZgbxunK7mZD3FY1IhKxCbs5b",
       "source_type": "Business podcast",
       "channel_id": "UChpWgrkJY_i7F6wwI_TOnrg",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "The SaaS Podcast",
@@ -340,39 +340,28 @@
       "playlist_id": "PLj561ehA3vjbTzFM3ToFMzjgk2eStZF4X",
       "source_type": "Business podcast",
       "channel_id": "UCzOAAJUiSO2uyu1xyxw__2Q",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "HBR IdeaCast",
       "playlist_id": "PLzAU8TPKsJub289QhDao56ioTr7044hBl",
       "source_type": "Business podcast",
       "channel_id": "UCWo4IA01TXzBeGJJKWHOG9g",
-      "recent_video_count": 1
+      "recent_video_count": 0
     }
   ],
-  "candidate_count": 188,
+  "candidate_count": 198,
   "results": [
     {
-      "video_id": "Uj81Qo15wBc",
-      "title": "The Hacker Who Hunts Predators: Do These 3 Things Before You Get Hacked! | Ryan \"0day\" Montgomery",
+      "video_id": "RYn8d5hmKgw",
+      "title": "He Turned Down $200 Million To Warn You: They Hid The 60-Page AI Report! | Nate Soares",
       "channel_id": "UCGq-a57w-aPwyi3pW7XLiHw",
       "channel_title": "The Diary Of A CEO",
       "source_type": "Business podcast",
-      "published_at": "2026-11-26T08:00:35Z",
-      "view_count": 5836336,
-      "duration_minutes": 105,
-      "url": "https://www.youtube.com/watch?v=Uj81Qo15wBc"
-    },
-    {
-      "video_id": "v9hRtlbUrrM",
-      "title": "‘Big Short’ Investor: This ALWAYS Happens Before The Market Bubble Pops (Buyer Beware)",
-      "channel_id": "UCMSYZVlQmyG8_2MkIKzg0kw",
-      "channel_title": "The Iced Coffee Hour",
-      "source_type": "Business podcast",
-      "published_at": "2026-11-29T17:00:23Z",
-      "view_count": 496586,
-      "duration_minutes": 75,
-      "url": "https://www.youtube.com/watch?v=v9hRtlbUrrM"
+      "published_at": "2026-11-30T08:00:29Z",
+      "view_count": 6200334,
+      "duration_minutes": 123,
+      "url": "https://www.youtube.com/watch?v=RYn8d5hmKgw"
     },
     {
       "video_id": "oUmxbNB6BH0",
@@ -381,9 +370,20 @@
       "channel_title": "Alex Hormozi",
       "source_type": "Business podcast",
       "published_at": "2026-11-29T15:36:48Z",
-      "view_count": 468484,
+      "view_count": 553411,
       "duration_minutes": 21,
       "url": "https://www.youtube.com/watch?v=oUmxbNB6BH0"
+    },
+    {
+      "video_id": "v9hRtlbUrrM",
+      "title": "‘Big Short’ Investor: This ALWAYS Happens Before The Market Bubble Pops (Buyer Beware)",
+      "channel_id": "UCMSYZVlQmyG8_2MkIKzg0kw",
+      "channel_title": "The Iced Coffee Hour",
+      "source_type": "Business podcast",
+      "published_at": "2026-11-29T17:00:23Z",
+      "view_count": 520096,
+      "duration_minutes": 75,
+      "url": "https://www.youtube.com/watch?v=v9hRtlbUrrM"
     },
     {
       "video_id": "k23KfkolkJY",
@@ -392,7 +392,7 @@
       "channel_title": "PBD Podcast",
       "source_type": "Business podcast",
       "published_at": "2026-11-27T18:46:26Z",
-      "view_count": 458697,
+      "view_count": 471582,
       "duration_minutes": 2,
       "url": "https://www.youtube.com/watch?v=k23KfkolkJY"
     },
@@ -403,20 +403,9 @@
       "channel_title": "All-In Podcast",
       "source_type": "Business podcast",
       "published_at": "2026-11-26T19:21:16Z",
-      "view_count": 241829,
+      "view_count": 256052,
       "duration_minutes": 122,
       "url": "https://www.youtube.com/watch?v=APTd0tHbtuU"
-    },
-    {
-      "video_id": "RZRfT7Q5nVE",
-      "title": "Jensen Huang Testifies Before Congress. Here’s What We’d Ask Him",
-      "channel_id": "UCBHGZpDF2fsqPIPi0pNyuTg",
-      "channel_title": "Pivot with Kara Swisher and Scott Galloway",
-      "source_type": "Business podcast",
-      "published_at": "2026-12-01T14:00:18Z",
-      "view_count": 167602,
-      "duration_minutes": 64,
-      "url": "https://www.youtube.com/watch?v=RZRfT7Q5nVE"
     },
     {
       "video_id": "2A-AT_gF_WM",
@@ -425,20 +414,20 @@
       "channel_title": "Lewis Howes",
       "source_type": "Business podcast",
       "published_at": "2026-11-30T14:30:16Z",
-      "view_count": 155743,
+      "view_count": 221056,
       "duration_minutes": 56,
       "url": "https://www.youtube.com/watch?v=2A-AT_gF_WM"
     },
     {
-      "video_id": "1rponSUD1L8",
-      "title": "Jensen Huang Returns, GTA VI & Hailey Bieber’s Rhode Rage - Rabbit Hole #7",
-      "channel_id": "UCIaH-gZIVC432YRjNVvnyCA",
-      "channel_title": "Chris Williamson",
+      "video_id": "RZRfT7Q5nVE",
+      "title": "Jensen Huang Testifies Before Congress. Here’s What We’d Ask Him",
+      "channel_id": "UCBHGZpDF2fsqPIPi0pNyuTg",
+      "channel_title": "Pivot with Kara Swisher and Scott Galloway",
       "source_type": "Business podcast",
-      "published_at": "2026-11-28T16:00:06Z",
-      "view_count": 121103,
-      "duration_minutes": 112,
-      "url": "https://www.youtube.com/watch?v=1rponSUD1L8"
+      "published_at": "2026-12-01T14:00:18Z",
+      "view_count": 219717,
+      "duration_minutes": 64,
+      "url": "https://www.youtube.com/watch?v=RZRfT7Q5nVE"
     },
     {
       "video_id": "RtzHi8CPCuo",
@@ -447,9 +436,20 @@
       "channel_title": "The Prof G Pod – Scott Galloway",
       "source_type": "Business podcast",
       "published_at": "2026-11-30T17:00:37Z",
-      "view_count": 119552,
+      "view_count": 129035,
       "duration_minutes": 29,
       "url": "https://www.youtube.com/watch?v=RtzHi8CPCuo"
+    },
+    {
+      "video_id": "1rponSUD1L8",
+      "title": "Jensen Huang Returns, GTA VI & Hailey Bieber’s Rhode Rage - Rabbit Hole #7",
+      "channel_id": "UCIaH-gZIVC432YRjNVvnyCA",
+      "channel_title": "Chris Williamson",
+      "source_type": "Business podcast",
+      "published_at": "2026-11-28T16:00:06Z",
+      "view_count": 127168,
+      "duration_minutes": 112,
+      "url": "https://www.youtube.com/watch?v=1rponSUD1L8"
     },
     {
       "video_id": "izuAcwXLDso",
@@ -458,7 +458,7 @@
       "channel_title": "Lenny's Podcast",
       "source_type": "Business podcast",
       "published_at": "2026-11-29T13:30:28Z",
-      "view_count": 105360,
+      "view_count": 115597,
       "duration_minutes": 74,
       "url": "https://www.youtube.com/watch?v=izuAcwXLDso"
     }

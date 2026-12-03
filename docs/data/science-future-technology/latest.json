@@ -1,7 +1,7 @@
 {
   "slug": "science-future-technology",
   "title": "Science and future technology",
-  "generated_at": "2026-12-02T06:13:24.913286Z",
+  "generated_at": "2026-12-03T10:44:57.640648Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -18,7 +18,7 @@
       "handle": "@veritasium",
       "source_type": "Independent creator",
       "channel_id": "UCHnyfMqiRRG1u-2MsSQLbXA",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "PBS Space Time",
@@ -67,14 +67,14 @@
       "handle": "@BostonDynamics",
       "source_type": "Official company",
       "channel_id": "UC7vVhkEfw4nOGp8TyDk7RcQ",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "NASA",
       "handle": "@NASA",
       "source_type": "Government",
       "channel_id": "UCLA_DiR1FfKNvjuUpBHmylQ",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "European Space Agency",
@@ -88,7 +88,7 @@
       "handle": "@CleoAbram",
       "source_type": "Editorial/media",
       "channel_id": "UC415bOPUcGSamy543abLmRA",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "Undecided",
@@ -181,7 +181,7 @@
       "handle": "UCeiYXex_fwgYDonaTcSIk6w",
       "source_type": "Additional curated source",
       "channel_id": "UCeiYXex_fwgYDonaTcSIk6w",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "NileRed",
@@ -244,14 +244,14 @@
       "handle": "UCS0N5baNlQWJCUrhCEo8WlA",
       "source_type": "Additional curated source",
       "channel_id": "UCS0N5baNlQWJCUrhCEo8WlA",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "New Mind",
       "handle": "UC5_Y-BKzq1uW_2rexWkUzlA",
       "source_type": "Additional curated source",
       "channel_id": "UC5_Y-BKzq1uW_2rexWkUzlA",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Asianometry",
@@ -265,7 +265,7 @@
       "handle": "UC4QZ_LsYcvcq7qOsOhpAX4A",
       "source_type": "Additional curated source",
       "channel_id": "UC4QZ_LsYcvcq7qOsOhpAX4A",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "Sabine Hossenfelder",
@@ -286,7 +286,7 @@
       "handle": "UCYNbYGl89UUowy8oXkipC-Q",
       "source_type": "Additional curated source",
       "channel_id": "UCYNbYGl89UUowy8oXkipC-Q",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "Astrum",
@@ -321,7 +321,7 @@
       "handle": "UCt5OA3LingpZBeEyPYmputQ",
       "source_type": "Additional curated source",
       "channel_id": "UCt5OA3LingpZBeEyPYmputQ",
-      "recent_video_count": 7
+      "recent_video_count": 8
     },
     {
       "name": "SpaceX",
@@ -342,7 +342,7 @@
       "handle": "UCxzC4EngIsMrPmbm6Nxvb-A",
       "source_type": "Additional curated source",
       "channel_id": "UCxzC4EngIsMrPmbm6Nxvb-A",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "Primal Space",
@@ -359,40 +359,18 @@
       "recent_video_count": 1
     }
   ],
-  "candidate_count": 103,
+  "candidate_count": 102,
   "results": [
     {
-      "video_id": "WbM7GP7QoEM",
-      "title": "Scientists Said This Wave Was Impossible",
-      "channel_id": "UCHnyfMqiRRG1u-2MsSQLbXA",
-      "channel_title": "Veritasium",
-      "source_type": "Independent creator",
-      "published_at": "2026-11-25T14:00:52Z",
-      "view_count": 11436434,
-      "duration_minutes": 28,
-      "url": "https://www.youtube.com/watch?v=WbM7GP7QoEM"
-    },
-    {
-      "video_id": "R4viO9hnz8U",
-      "title": "What’s In This Giant Hole?",
+      "video_id": "IiccMHqXxVo",
+      "title": "So You Just Cut A Deep Sea Internet Cable",
       "channel_id": "UC415bOPUcGSamy543abLmRA",
       "channel_title": "Cleo Abram",
       "source_type": "Editorial/media",
-      "published_at": "2026-11-25T15:11:51Z",
-      "view_count": 3432418,
-      "duration_minutes": 1,
-      "url": "https://www.youtube.com/watch?v=R4viO9hnz8U"
-    },
-    {
-      "video_id": "oe7ot4_DI1I",
-      "title": "Scientists Just Announced There Could Be Life on Venus",
-      "channel_id": "UC-9b7aDP6ZN0coj9-xFnrtw",
-      "channel_title": "Astrum",
-      "source_type": "Additional curated source",
-      "published_at": "2026-11-26T17:00:00Z",
-      "view_count": 1543759,
-      "duration_minutes": 29,
-      "url": "https://www.youtube.com/watch?v=oe7ot4_DI1I"
+      "published_at": "2026-11-30T13:56:18Z",
+      "view_count": 2240541,
+      "duration_minutes": 16,
+      "url": "https://www.youtube.com/watch?v=IiccMHqXxVo"
     },
     {
       "video_id": "FaxbxdI64UM",
@@ -401,9 +379,20 @@
       "channel_title": "Steve Mould",
       "source_type": "Additional curated source",
       "published_at": "2026-11-30T22:32:17Z",
-      "view_count": 1328474,
+      "view_count": 1694414,
       "duration_minutes": 14,
       "url": "https://www.youtube.com/watch?v=FaxbxdI64UM"
+    },
+    {
+      "video_id": "oe7ot4_DI1I",
+      "title": "Scientists Just Announced There Could Be Life on Venus",
+      "channel_id": "UC-9b7aDP6ZN0coj9-xFnrtw",
+      "channel_title": "Astrum",
+      "source_type": "Additional curated source",
+      "published_at": "2026-11-26T17:00:00Z",
+      "view_count": 1584724,
+      "duration_minutes": 29,
+      "url": "https://www.youtube.com/watch?v=oe7ot4_DI1I"
     },
     {
       "video_id": "0r6DrlY6Yqw",
@@ -412,9 +401,20 @@
       "channel_title": "Technology Connections",
       "source_type": "Additional curated source",
       "published_at": "2026-11-30T18:56:40Z",
-      "view_count": 1220409,
+      "view_count": 1485579,
       "duration_minutes": 23,
       "url": "https://www.youtube.com/watch?v=0r6DrlY6Yqw"
+    },
+    {
+      "video_id": "AbNJtcEoqL8",
+      "title": "Runaway Truck Ramps Are Weird",
+      "channel_id": "UCMOqf8ab-42UUQIdVoKwjlQ",
+      "channel_title": "Practical Engineering",
+      "source_type": "Independent creator",
+      "published_at": "2026-12-01T14:00:09Z",
+      "view_count": 1293128,
+      "duration_minutes": 18,
+      "url": "https://www.youtube.com/watch?v=AbNJtcEoqL8"
     },
     {
       "video_id": "qV-JDd4V41k",
@@ -423,7 +423,7 @@
       "channel_title": "ColdFusion",
       "source_type": "Additional curated source",
       "published_at": "2026-11-28T12:38:43Z",
-      "view_count": 1119682,
+      "view_count": 1164638,
       "duration_minutes": 25,
       "url": "https://www.youtube.com/watch?v=qV-JDd4V41k"
     },
@@ -434,7 +434,7 @@
       "channel_title": "Hacksmith Industries",
       "source_type": "Official company",
       "published_at": "2026-11-27T21:02:42Z",
-      "view_count": 1041748,
+      "view_count": 1119941,
       "duration_minutes": 40,
       "url": "https://www.youtube.com/watch?v=pZc1O9sgAgA"
     },
@@ -445,7 +445,7 @@
       "channel_title": "Sabine Hossenfelder",
       "source_type": "Additional curated source",
       "published_at": "2026-11-29T16:00:31Z",
-      "view_count": 937857,
+      "view_count": 972636,
       "duration_minutes": 6,
       "url": "https://www.youtube.com/watch?v=YrnFimwe84I"
     },
@@ -456,20 +456,20 @@
       "channel_title": "Anton Petrov",
       "source_type": "Additional curated source",
       "published_at": "2026-11-26T22:00:05Z",
-      "view_count": 824214,
+      "view_count": 867113,
       "duration_minutes": 15,
       "url": "https://www.youtube.com/watch?v=oZ8kdAFetU8"
     },
     {
-      "video_id": "AbNJtcEoqL8",
-      "title": "Runaway Truck Ramps Are Weird",
-      "channel_id": "UCMOqf8ab-42UUQIdVoKwjlQ",
-      "channel_title": "Practical Engineering",
+      "video_id": "EAuscabJPAk",
+      "title": "Why do astronauts on the International Space Station float?",
+      "channel_id": "UCHnyfMqiRRG1u-2MsSQLbXA",
+      "channel_title": "Veritasium",
       "source_type": "Independent creator",
-      "published_at": "2026-12-01T14:00:09Z",
-      "view_count": 666564,
-      "duration_minutes": 18,
-      "url": "https://www.youtube.com/watch?v=AbNJtcEoqL8"
+      "published_at": "2026-12-01T14:00:19Z",
+      "view_count": 680699,
+      "duration_minutes": 1,
+      "url": "https://www.youtube.com/watch?v=EAuscabJPAk"
     }
   ]
 }
