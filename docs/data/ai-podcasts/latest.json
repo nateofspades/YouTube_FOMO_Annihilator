@@ -1,7 +1,7 @@
 {
   "slug": "ai-podcasts",
   "title": "AI podcasts",
-  "generated_at": "2026-12-03T10:44:57.640648Z",
+  "generated_at": "2026-12-04T17:29:11.792072Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,14 +11,14 @@
       "handle": "UCJIfeSCssxSC_Dhc5s7woww",
       "source_type": "AI podcast",
       "channel_id": "UCJIfeSCssxSC_Dhc5s7woww",
-      "recent_video_count": 11
+      "recent_video_count": 15
     },
     {
       "name": "Dwarkesh Patel",
       "handle": "UCXl4i9dYBrFOabk0xGmbkRA",
       "source_type": "AI podcast",
       "channel_id": "UCXl4i9dYBrFOabk0xGmbkRA",
-      "recent_video_count": 11
+      "recent_video_count": 10
     },
     {
       "name": "Latent Space",
@@ -32,14 +32,14 @@
       "handle": "UCjNRVMBVI30Sak_p6HRWhIA",
       "source_type": "AI podcast",
       "channel_id": "UCjNRVMBVI30Sak_p6HRWhIA",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "No Priors",
       "handle": "UCSI7h9hydQ40K5MJHnCrQvw",
       "source_type": "AI podcast",
       "channel_id": "UCSI7h9hydQ40K5MJHnCrQvw",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "The TWIML AI Podcast",
@@ -53,7 +53,7 @@
       "handle": "UC9tpZnMLKv5vbZIGuIIPmNg",
       "source_type": "AI podcast",
       "channel_id": "UC9tpZnMLKv5vbZIGuIIPmNg",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "The AI Breakdown",
@@ -88,7 +88,7 @@
       "handle": "UCgx8lqX3QsHgH0bQq7-EHVg",
       "source_type": "AI podcast",
       "channel_id": "UCgx8lqX3QsHgH0bQq7-EHVg",
-      "recent_video_count": 4
+      "recent_video_count": 7
     },
     {
       "name": "AI Agents Podcast",
@@ -123,14 +123,14 @@
       "handle": "UC-o9u9QL4zXzBwjvT1gmzNg",
       "source_type": "AI podcast",
       "channel_id": "UC-o9u9QL4zXzBwjvT1gmzNg",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "AI For Humans",
       "handle": "UCghJTNTO9kcDeUFXMuSDGLQ",
       "source_type": "AI podcast",
       "channel_id": "UCghJTNTO9kcDeUFXMuSDGLQ",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Everyday AI",
@@ -144,7 +144,7 @@
       "handle": "UCG6qpjVnBTTT8wLGBygANOQ",
       "source_type": "AI podcast",
       "channel_id": "UCG6qpjVnBTTT8wLGBygANOQ",
-      "recent_video_count": 11
+      "recent_video_count": 12
     },
     {
       "name": "Interconnects",
@@ -158,14 +158,14 @@
       "handle": "UCPbwhExawYrn9xxI21TFfyw",
       "source_type": "AI podcast",
       "channel_id": "UCPbwhExawYrn9xxI21TFfyw",
-      "recent_video_count": 2
+      "recent_video_count": 4
     },
     {
       "name": "Big Technology Podcast",
       "handle": "UCaKiCexVhZ459j9sZ2e7XdQ",
       "source_type": "AI podcast",
       "channel_id": "UCaKiCexVhZ459j9sZ2e7XdQ",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "Data Skeptic",
@@ -186,7 +186,7 @@
       "handle": "UCRYY7IEbkHLH_ScJCu9eWDQ",
       "source_type": "AI podcast",
       "channel_id": "UCRYY7IEbkHLH_ScJCu9eWDQ",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "Software Engineering Daily",
@@ -214,7 +214,7 @@
       "handle": "UCXOtILmQEo3pL_1bJfUOFWw",
       "source_type": "AI podcast",
       "channel_id": "UCXOtILmQEo3pL_1bJfUOFWw",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "BG2Pod",
@@ -228,21 +228,21 @@
       "handle": "UC-DRzaGnL_vtBUpCFH5M0tg",
       "source_type": "AI podcast",
       "channel_id": "UC-DRzaGnL_vtBUpCFH5M0tg",
-      "recent_video_count": 10
+      "recent_video_count": 16
     },
     {
       "name": "Decoder with Nilay Patel",
       "handle": "UCYRwJnCWfBqFHEHrgc18FFw",
       "source_type": "AI podcast",
       "channel_id": "UCYRwJnCWfBqFHEHrgc18FFw",
-      "recent_video_count": 10
+      "recent_video_count": 13
     },
     {
       "name": "The Vergecast",
       "handle": "UCVHdvAX5-R8y5l9xp6nroBQ",
       "source_type": "AI podcast",
       "channel_id": "UCVHdvAX5-R8y5l9xp6nroBQ",
-      "recent_video_count": 4
+      "recent_video_count": 8
     },
     {
       "name": "AXRP",
@@ -256,7 +256,7 @@
       "handle": "UCXi7Hg2nSB40ujzM2CMtF-Q",
       "source_type": "AI podcast",
       "channel_id": "UCXi7Hg2nSB40ujzM2CMtF-Q",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "Gradient Dissent",
@@ -277,7 +277,7 @@
       "playlist_id": "PLnTmH22EvTFTtWJRPTNzosDIDblnSg0PD",
       "source_type": "AI podcast",
       "channel_id": "UCibEcNJENpWRshGjcfMndcw",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "The Changelog",
@@ -298,7 +298,7 @@
       "playlist_id": "PLISstAySqk7KNRW1vfsjTqJnm4lXXBgPe",
       "source_type": "AI podcast",
       "channel_id": "UCg3pI4p6OKSFrDVZcwRIx8A",
-      "recent_video_count": 2
+      "recent_video_count": 5
     },
     {
       "name": "The AI Fix",
@@ -319,14 +319,14 @@
       "playlist_id": "PLqYmG7hTraZBiUr6_Qf8YTS2Oqy3OGZEj",
       "source_type": "AI podcast",
       "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "a16z Show",
       "playlist_id": "PLM4u6XbiXf5rnUvH5NLdV_It2QLgbHBDZ",
       "source_type": "AI podcast",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "recent_video_count": 3
+      "recent_video_count": 5
     },
     {
       "name": "Training Data (Sequoia)",
@@ -340,10 +340,10 @@
       "playlist_id": "PL-BRtcBm4Yj4aKn72p4PjyqHh0ZQFdI1A",
       "source_type": "AI podcast",
       "channel_id": "UCafjal1QYJ3rb0Y9xZk1Ezg",
-      "recent_video_count": 1
+      "recent_video_count": 2
     }
   ],
-  "candidate_count": 129,
+  "candidate_count": 162,
   "results": [
     {
       "video_id": "TbKkN1cesTo",
@@ -352,7 +352,7 @@
       "channel_title": "Dwarkesh Patel",
       "source_type": "AI podcast",
       "published_at": "2026-11-27T18:33:23Z",
-      "view_count": 774896,
+      "view_count": 803048,
       "duration_minutes": 96,
       "url": "https://www.youtube.com/watch?v=TbKkN1cesTo"
     },
@@ -363,42 +363,20 @@
       "channel_title": "Lex Clips",
       "source_type": "AI podcast",
       "published_at": "2026-12-02T13:00:13Z",
-      "view_count": 139269,
+      "view_count": 257278,
       "duration_minutes": 15,
       "url": "https://www.youtube.com/watch?v=fVYfz92BHh4"
     },
     {
-      "video_id": "F-mPAkW9QoE",
-      "title": "OpenAI, Anthropic, and the Race to Build a Lasting Advantage",
-      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "channel_title": "a16z",
+      "video_id": "XIuZWuY_MB0",
+      "title": "AI, jobs and the future of the economy",
+      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "channel_title": "Google DeepMind",
       "source_type": "AI podcast",
-      "published_at": "2026-11-30T15:30:00Z",
-      "view_count": 24715,
-      "duration_minutes": 50,
-      "url": "https://www.youtube.com/watch?v=F-mPAkW9QoE"
-    },
-    {
-      "video_id": "VG7N0xfpuVA",
-      "title": "AI’s Threat to Encryption, Leopold’s New Letter, Black Friday Recap | Diet TBPN",
-      "channel_id": "UC-DRzaGnL_vtBUpCFH5M0tg",
-      "channel_title": "TBPN",
-      "source_type": "AI podcast",
-      "published_at": "2026-12-01T00:31:21Z",
-      "view_count": 23174,
-      "duration_minutes": 34,
-      "url": "https://www.youtube.com/watch?v=VG7N0xfpuVA"
-    },
-    {
-      "video_id": "lmdttXhY_YY",
-      "title": "Superintelligence by 2028? Inside the leaked AI hedge fund letter",
-      "channel_id": "UCgx8lqX3QsHgH0bQq7-EHVg",
-      "channel_title": "Machine Gods",
-      "source_type": "AI podcast",
-      "published_at": "2026-12-02T12:00:18Z",
-      "view_count": 21525,
-      "duration_minutes": 62,
-      "url": "https://www.youtube.com/watch?v=lmdttXhY_YY"
+      "published_at": "2026-12-03T18:09:58Z",
+      "view_count": 114620,
+      "duration_minutes": 51,
+      "url": "https://www.youtube.com/watch?v=XIuZWuY_MB0"
     },
     {
       "video_id": "dqSBfIuMjZk",
@@ -407,7 +385,7 @@
       "channel_title": "AI Agents Podcast",
       "source_type": "AI podcast",
       "published_at": "2026-11-30T14:57:23Z",
-      "view_count": 20772,
+      "view_count": 34909,
       "duration_minutes": 44,
       "url": "https://www.youtube.com/watch?v=dqSBfIuMjZk"
     },
@@ -418,9 +396,42 @@
       "channel_title": "The Pragmatic Engineer",
       "source_type": "AI podcast",
       "published_at": "2026-12-02T16:54:43Z",
-      "view_count": 11420,
+      "view_count": 31760,
       "duration_minutes": 95,
       "url": "https://www.youtube.com/watch?v=wFj0jbgSJmU"
+    },
+    {
+      "video_id": "lmdttXhY_YY",
+      "title": "Superintelligence by 2028? Inside the leaked AI hedge fund letter",
+      "channel_id": "UCgx8lqX3QsHgH0bQq7-EHVg",
+      "channel_title": "Machine Gods",
+      "source_type": "AI podcast",
+      "published_at": "2026-12-02T12:00:18Z",
+      "view_count": 28255,
+      "duration_minutes": 62,
+      "url": "https://www.youtube.com/watch?v=lmdttXhY_YY"
+    },
+    {
+      "video_id": "F-mPAkW9QoE",
+      "title": "OpenAI, Anthropic, and the Race to Build a Lasting Advantage",
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_title": "a16z",
+      "source_type": "AI podcast",
+      "published_at": "2026-11-30T15:30:00Z",
+      "view_count": 26108,
+      "duration_minutes": 50,
+      "url": "https://www.youtube.com/watch?v=F-mPAkW9QoE"
+    },
+    {
+      "video_id": "VG7N0xfpuVA",
+      "title": "AI’s Threat to Encryption, Leopold’s New Letter, Black Friday Recap | Diet TBPN",
+      "channel_id": "UC-DRzaGnL_vtBUpCFH5M0tg",
+      "channel_title": "TBPN",
+      "source_type": "AI podcast",
+      "published_at": "2026-12-01T00:31:21Z",
+      "view_count": 23727,
+      "duration_minutes": 34,
+      "url": "https://www.youtube.com/watch?v=VG7N0xfpuVA"
     },
     {
       "video_id": "7DID1W1d7Pc",
@@ -429,7 +440,7 @@
       "channel_title": "How I AI",
       "source_type": "AI podcast",
       "published_at": "2026-11-30T13:00:33Z",
-      "view_count": 10845,
+      "view_count": 12348,
       "duration_minutes": 32,
       "url": "https://www.youtube.com/watch?v=7DID1W1d7Pc"
     },
@@ -440,20 +451,9 @@
       "channel_title": "Latent Space",
       "source_type": "AI podcast",
       "published_at": "2026-11-29T20:20:59Z",
-      "view_count": 8287,
+      "view_count": 8567,
       "duration_minutes": 27,
       "url": "https://www.youtube.com/watch?v=FE8To1gW1Jw"
-    },
-    {
-      "video_id": "jEVuZeU9yoA",
-      "title": "AI is Too Big to Fail",
-      "channel_id": "UCKelCK4ZaO6HeEI1KQjqzWA",
-      "channel_title": "The AI Daily Brief: Artificial Intelligence News",
-      "source_type": "AI podcast",
-      "published_at": "2026-11-27T18:18:21Z",
-      "view_count": 7518,
-      "duration_minutes": 27,
-      "url": "https://www.youtube.com/watch?v=jEVuZeU9yoA"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "slug": "science-future-technology",
   "title": "Science and future technology",
-  "generated_at": "2026-12-03T10:44:57.640648Z",
+  "generated_at": "2026-12-04T17:29:11.792072Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -25,7 +25,7 @@
       "handle": "@pbsspacetime",
       "source_type": "Editorial/media",
       "channel_id": "UC7_gcs09iThXybpVgjHZ_7g",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "SmarterEveryDay",
@@ -53,7 +53,7 @@
       "handle": "@MarkRober",
       "source_type": "Independent creator",
       "channel_id": "UCY1kMZp36IQSyNx_9h4mpCg",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "Hacksmith Industries",
@@ -81,28 +81,28 @@
       "handle": "@EuropeanSpaceAgency",
       "source_type": "Government",
       "channel_id": "UCIBaDdAbGlFDeS33shmlD0A",
-      "recent_video_count": 10
+      "recent_video_count": 9
     },
     {
       "name": "Cleo Abram",
       "handle": "@CleoAbram",
       "source_type": "Editorial/media",
       "channel_id": "UC415bOPUcGSamy543abLmRA",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "Undecided",
       "handle": "@UndecidedTechnology",
       "source_type": "Independent creator",
       "channel_id": "UCjtUS7-SZTi6pXjUbzGHQCg",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "Everything Electric",
       "handle": "@fullychargedshow",
       "source_type": "Editorial/media",
       "channel_id": "UCzz4CoEgSgWNs9ZAvRMhW2A",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "IBM Research",
@@ -139,7 +139,7 @@
       "handle": "@TwoBitDaVinci",
       "source_type": "Independent creator",
       "channel_id": "UCEgYhf84VjXDz-W7a9-rdCQ",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "Branch Education",
@@ -195,7 +195,7 @@
       "handle": "UC1VLQPn9cYSqx8plbk9RxxQ",
       "source_type": "Additional curated source",
       "channel_id": "UC1VLQPn9cYSqx8plbk9RxxQ",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Steve Mould",
@@ -230,7 +230,7 @@
       "handle": "UCJ0-OtVpF0wOKEqT2Z1HEtA",
       "source_type": "Additional curated source",
       "channel_id": "UCJ0-OtVpF0wOKEqT2Z1HEtA",
-      "recent_video_count": 2
+      "recent_video_count": 0
     },
     {
       "name": "GreatScott!",
@@ -258,7 +258,7 @@
       "handle": "UC1LpsuAUaKoMzzJSEt5WImw",
       "source_type": "Additional curated source",
       "channel_id": "UC1LpsuAUaKoMzzJSEt5WImw",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "ColdFusion",
@@ -286,7 +286,7 @@
       "handle": "UCYNbYGl89UUowy8oXkipC-Q",
       "source_type": "Additional curated source",
       "channel_id": "UCYNbYGl89UUowy8oXkipC-Q",
-      "recent_video_count": 5
+      "recent_video_count": 6
     },
     {
       "name": "Astrum",
@@ -307,21 +307,21 @@
       "handle": "UCogrSQkBJn1KF0N9I4oM7eQ",
       "source_type": "Additional curated source",
       "channel_id": "UCogrSQkBJn1KF0N9I4oM7eQ",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "The Royal Institution",
       "handle": "UCYeF244yNGuFefuFKqxIAXw",
       "source_type": "Additional curated source",
       "channel_id": "UCYeF244yNGuFefuFKqxIAXw",
-      "recent_video_count": 5
+      "recent_video_count": 6
     },
     {
       "name": "New Scientist",
       "handle": "UCt5OA3LingpZBeEyPYmputQ",
       "source_type": "Additional curated source",
       "channel_id": "UCt5OA3LingpZBeEyPYmputQ",
-      "recent_video_count": 8
+      "recent_video_count": 7
     },
     {
       "name": "SpaceX",
@@ -342,7 +342,7 @@
       "handle": "UCxzC4EngIsMrPmbm6Nxvb-A",
       "source_type": "Additional curated source",
       "channel_id": "UCxzC4EngIsMrPmbm6Nxvb-A",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "Primal Space",
@@ -356,11 +356,22 @@
       "handle": "UCsooa4yRKGN_zEE8iknghZA",
       "source_type": "Additional curated source",
       "channel_id": "UCsooa4yRKGN_zEE8iknghZA",
-      "recent_video_count": 1
+      "recent_video_count": 2
     }
   ],
-  "candidate_count": 102,
+  "candidate_count": 105,
   "results": [
+    {
+      "video_id": "_Jm620Z6wyo",
+      "title": "This AI Company Is Ripping Us Off",
+      "channel_id": "UCsXVk37bltHxD1rDPwtNM8Q",
+      "channel_title": "Kurzgesagt – In a Nutshell",
+      "source_type": "Independent creator",
+      "published_at": "2026-12-03T15:00:01Z",
+      "view_count": 3692923,
+      "duration_minutes": 7,
+      "url": "https://www.youtube.com/watch?v=_Jm620Z6wyo"
+    },
     {
       "video_id": "IiccMHqXxVo",
       "title": "So You Just Cut A Deep Sea Internet Cable",
@@ -368,7 +379,7 @@
       "channel_title": "Cleo Abram",
       "source_type": "Editorial/media",
       "published_at": "2026-11-30T13:56:18Z",
-      "view_count": 2240541,
+      "view_count": 2530487,
       "duration_minutes": 16,
       "url": "https://www.youtube.com/watch?v=IiccMHqXxVo"
     },
@@ -379,20 +390,9 @@
       "channel_title": "Steve Mould",
       "source_type": "Additional curated source",
       "published_at": "2026-11-30T22:32:17Z",
-      "view_count": 1694414,
+      "view_count": 1883574,
       "duration_minutes": 14,
       "url": "https://www.youtube.com/watch?v=FaxbxdI64UM"
-    },
-    {
-      "video_id": "oe7ot4_DI1I",
-      "title": "Scientists Just Announced There Could Be Life on Venus",
-      "channel_id": "UC-9b7aDP6ZN0coj9-xFnrtw",
-      "channel_title": "Astrum",
-      "source_type": "Additional curated source",
-      "published_at": "2026-11-26T17:00:00Z",
-      "view_count": 1584724,
-      "duration_minutes": 29,
-      "url": "https://www.youtube.com/watch?v=oe7ot4_DI1I"
     },
     {
       "video_id": "0r6DrlY6Yqw",
@@ -401,7 +401,7 @@
       "channel_title": "Technology Connections",
       "source_type": "Additional curated source",
       "published_at": "2026-11-30T18:56:40Z",
-      "view_count": 1485579,
+      "view_count": 1609488,
       "duration_minutes": 23,
       "url": "https://www.youtube.com/watch?v=0r6DrlY6Yqw"
     },
@@ -412,7 +412,7 @@
       "channel_title": "Practical Engineering",
       "source_type": "Independent creator",
       "published_at": "2026-12-01T14:00:09Z",
-      "view_count": 1293128,
+      "view_count": 1608390,
       "duration_minutes": 18,
       "url": "https://www.youtube.com/watch?v=AbNJtcEoqL8"
     },
@@ -423,7 +423,7 @@
       "channel_title": "ColdFusion",
       "source_type": "Additional curated source",
       "published_at": "2026-11-28T12:38:43Z",
-      "view_count": 1164638,
+      "view_count": 1198364,
       "duration_minutes": 25,
       "url": "https://www.youtube.com/watch?v=qV-JDd4V41k"
     },
@@ -434,7 +434,7 @@
       "channel_title": "Hacksmith Industries",
       "source_type": "Official company",
       "published_at": "2026-11-27T21:02:42Z",
-      "view_count": 1119941,
+      "view_count": 1187622,
       "duration_minutes": 40,
       "url": "https://www.youtube.com/watch?v=pZc1O9sgAgA"
     },
@@ -445,20 +445,9 @@
       "channel_title": "Sabine Hossenfelder",
       "source_type": "Additional curated source",
       "published_at": "2026-11-29T16:00:31Z",
-      "view_count": 972636,
+      "view_count": 988167,
       "duration_minutes": 6,
       "url": "https://www.youtube.com/watch?v=YrnFimwe84I"
-    },
-    {
-      "video_id": "oZ8kdAFetU8",
-      "title": "Scientists Recreate Ball Lightning in the Lab, Here's What They Found",
-      "channel_id": "UCciQ8wFcVoIIMi-lfu8-cjQ",
-      "channel_title": "Anton Petrov",
-      "source_type": "Additional curated source",
-      "published_at": "2026-11-26T22:00:05Z",
-      "view_count": 867113,
-      "duration_minutes": 15,
-      "url": "https://www.youtube.com/watch?v=oZ8kdAFetU8"
     },
     {
       "video_id": "EAuscabJPAk",
@@ -467,9 +456,20 @@
       "channel_title": "Veritasium",
       "source_type": "Independent creator",
       "published_at": "2026-12-01T14:00:19Z",
-      "view_count": 680699,
+      "view_count": 766478,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=EAuscabJPAk"
+    },
+    {
+      "video_id": "IAVZ8p_igiU",
+      "title": "Geologists Blame Everything on Theia",
+      "channel_id": "UCZYTClx2T1of7BRZ86-8fow",
+      "channel_title": "SciShow",
+      "source_type": "Additional curated source",
+      "published_at": "2026-11-27T18:00:08Z",
+      "view_count": 662949,
+      "duration_minutes": 15,
+      "url": "https://www.youtube.com/watch?v=IAVZ8p_igiU"
     }
   ]
 }

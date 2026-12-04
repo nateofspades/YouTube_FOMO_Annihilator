@@ -1,7 +1,7 @@
 {
   "slug": "business-podcasts",
   "title": "Business podcasts",
-  "generated_at": "2026-12-03T10:44:57.640648Z",
+  "generated_at": "2026-12-04T17:29:11.792072Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,7 +11,7 @@
       "handle": "@TheDiaryOfACEO",
       "source_type": "Business podcast",
       "channel_id": "UCGq-a57w-aPwyi3pW7XLiHw",
-      "recent_video_count": 8
+      "recent_video_count": 7
     },
     {
       "name": "My First Million",
@@ -32,7 +32,7 @@
       "handle": "@allin",
       "source_type": "Business podcast",
       "channel_id": "UCESLZhusAkFfsNsApnjF_Cg",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "Guy Raz / How I Built This",
@@ -60,14 +60,14 @@
       "handle": "@MastersofScale_",
       "source_type": "Business podcast",
       "channel_id": "UCiemDAS1bXMBTx3jIIOukFg",
-      "recent_video_count": 7
+      "recent_video_count": 9
     },
     {
       "name": "Invest Like The Best",
       "handle": "@ILTB_Podcast",
       "source_type": "Business podcast",
       "channel_id": "UCpQBb0fToph3jrDulwz1iUQ",
-      "recent_video_count": 0
+      "recent_video_count": 2
     },
     {
       "name": "The Knowledge Project Podcast",
@@ -88,28 +88,28 @@
       "handle": "@20VC",
       "source_type": "Business podcast",
       "channel_id": "UCf0PBRjhf0rF8fWBIxTuoWA",
-      "recent_video_count": 8
+      "recent_video_count": 6
     },
     {
       "name": "a16z",
       "handle": "@a16z",
       "source_type": "Business podcast",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "recent_video_count": 2
+      "recent_video_count": 4
     },
     {
       "name": "The Prof G Pod – Scott Galloway",
       "handle": "@TheProfGPod",
       "source_type": "Business podcast",
       "channel_id": "UC1E1SVcVyU3ntWMSQEp38Yw",
-      "recent_video_count": 8
+      "recent_video_count": 9
     },
     {
       "name": "Pivot with Kara Swisher and Scott Galloway",
       "handle": "@pivot",
       "source_type": "Business podcast",
       "channel_id": "UCBHGZpDF2fsqPIPi0pNyuTg",
-      "recent_video_count": 5
+      "recent_video_count": 7
     },
     {
       "name": "Tim Ferriss",
@@ -144,7 +144,7 @@
       "handle": "@ycombinator",
       "source_type": "Business podcast",
       "channel_id": "UCcefcZRL2oaA_uBNeo5UOWg",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "The Logan Bartlett Show",
@@ -158,7 +158,7 @@
       "handle": "UCGX7nGXpz-CmO_Arg-cgJ7A",
       "source_type": "Business podcast",
       "channel_id": "UCGX7nGXpz-CmO_Arg-cgJ7A",
-      "recent_video_count": 31
+      "recent_video_count": 38
     },
     {
       "name": "The Jordan Harbinger Show",
@@ -172,7 +172,7 @@
       "handle": "UCMSYZVlQmyG8_2MkIKzg0kw",
       "source_type": "Business podcast",
       "channel_id": "UCMSYZVlQmyG8_2MkIKzg0kw",
-      "recent_video_count": 7
+      "recent_video_count": 10
     },
     {
       "name": "The Money Mondays",
@@ -221,21 +221,21 @@
       "handle": "UCly3md3CbnTFJP83lVUEcjw",
       "source_type": "Business podcast",
       "channel_id": "UCly3md3CbnTFJP83lVUEcjw",
-      "recent_video_count": 9
+      "recent_video_count": 13
     },
     {
       "name": "Marketing Against the Grain",
       "handle": "UCGtXqPiNV8YC0GMUzY-EUFg",
       "source_type": "Business podcast",
       "channel_id": "UCGtXqPiNV8YC0GMUzY-EUFg",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "Marketing School",
       "handle": "UCTJmkA2-u7Kyblm5_P6tKdA",
       "source_type": "Business podcast",
       "channel_id": "UCTJmkA2-u7Kyblm5_P6tKdA",
-      "recent_video_count": 15
+      "recent_video_count": 20
     },
     {
       "name": "The Colin and Samir Show",
@@ -249,21 +249,21 @@
       "playlist_id": "PLkL7BvJXiqSQu3i72hSrG4vUkDuaneHuB",
       "source_type": "Business podcast",
       "channel_id": "UCIaH-gZIVC432YRjNVvnyCA",
-      "recent_video_count": 5
+      "recent_video_count": 3
     },
     {
       "name": "The School of Greatness",
       "playlist_id": "PLMG5w22POeeykqONbfGi00m4AqxhnzmWc",
       "source_type": "Business podcast",
       "channel_id": "UCKsP3v2JeT2hWI_HzkxWiMA",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "Impact Theory",
       "playlist_id": "PL8qcvQ7Byc3N3CAcv4tVXeP5DoAG1zNek",
       "source_type": "Business podcast",
       "channel_id": "UCnYMOamNKLGVlJgRUbamveA",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Odd Lots",
@@ -291,7 +291,7 @@
       "playlist_id": "PLe4PRejZgr0PzN7r8NikAnOqP70DHhoJ0",
       "source_type": "Business podcast",
       "channel_id": "UChF5O40UBqAc82I7-i5ig6A",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "The Startup Ideas Podcast",
@@ -319,7 +319,7 @@
       "playlist_id": "PLx2VRNuTQZgbxunK7mZD3FY1IhKxCbs5b",
       "source_type": "Business podcast",
       "channel_id": "UChpWgrkJY_i7F6wwI_TOnrg",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "The SaaS Podcast",
@@ -350,7 +350,7 @@
       "recent_video_count": 0
     }
   ],
-  "candidate_count": 198,
+  "candidate_count": 228,
   "results": [
     {
       "video_id": "RYn8d5hmKgw",
@@ -359,7 +359,7 @@
       "channel_title": "The Diary Of A CEO",
       "source_type": "Business podcast",
       "published_at": "2026-11-30T08:00:29Z",
-      "view_count": 6200334,
+      "view_count": 6859496,
       "duration_minutes": 123,
       "url": "https://www.youtube.com/watch?v=RYn8d5hmKgw"
     },
@@ -370,9 +370,20 @@
       "channel_title": "Alex Hormozi",
       "source_type": "Business podcast",
       "published_at": "2026-11-29T15:36:48Z",
-      "view_count": 553411,
+      "view_count": 613862,
       "duration_minutes": 21,
       "url": "https://www.youtube.com/watch?v=oUmxbNB6BH0"
+    },
+    {
+      "video_id": "B_oKh4L78JA",
+      "title": "PBD Interviews an AI",
+      "channel_id": "UCGX7nGXpz-CmO_Arg-cgJ7A",
+      "channel_title": "PBD Podcast",
+      "source_type": "Business podcast",
+      "published_at": "2026-12-02T21:52:48Z",
+      "view_count": 538381,
+      "duration_minutes": 3,
+      "url": "https://www.youtube.com/watch?v=B_oKh4L78JA"
     },
     {
       "video_id": "v9hRtlbUrrM",
@@ -381,31 +392,9 @@
       "channel_title": "The Iced Coffee Hour",
       "source_type": "Business podcast",
       "published_at": "2026-11-29T17:00:23Z",
-      "view_count": 520096,
+      "view_count": 533550,
       "duration_minutes": 75,
       "url": "https://www.youtube.com/watch?v=v9hRtlbUrrM"
-    },
-    {
-      "video_id": "k23KfkolkJY",
-      "title": "Adam Reveals Why He's Been Missing...",
-      "channel_id": "UCGX7nGXpz-CmO_Arg-cgJ7A",
-      "channel_title": "PBD Podcast",
-      "source_type": "Business podcast",
-      "published_at": "2026-11-27T18:46:26Z",
-      "view_count": 471582,
-      "duration_minutes": 2,
-      "url": "https://www.youtube.com/watch?v=k23KfkolkJY"
-    },
-    {
-      "video_id": "APTd0tHbtuU",
-      "title": "Billionaires vs. Pros: The Besties Take On Phil Hellmuth, Alan Keating & Jason Koon in Live Poker!",
-      "channel_id": "UCESLZhusAkFfsNsApnjF_Cg",
-      "channel_title": "All-In Podcast",
-      "source_type": "Business podcast",
-      "published_at": "2026-11-26T19:21:16Z",
-      "view_count": 256052,
-      "duration_minutes": 122,
-      "url": "https://www.youtube.com/watch?v=APTd0tHbtuU"
     },
     {
       "video_id": "2A-AT_gF_WM",
@@ -414,7 +403,7 @@
       "channel_title": "Lewis Howes",
       "source_type": "Business podcast",
       "published_at": "2026-11-30T14:30:16Z",
-      "view_count": 221056,
+      "view_count": 270506,
       "duration_minutes": 56,
       "url": "https://www.youtube.com/watch?v=2A-AT_gF_WM"
     },
@@ -425,7 +414,7 @@
       "channel_title": "Pivot with Kara Swisher and Scott Galloway",
       "source_type": "Business podcast",
       "published_at": "2026-12-01T14:00:18Z",
-      "view_count": 219717,
+      "view_count": 242072,
       "duration_minutes": 64,
       "url": "https://www.youtube.com/watch?v=RZRfT7Q5nVE"
     },
@@ -436,7 +425,7 @@
       "channel_title": "The Prof G Pod – Scott Galloway",
       "source_type": "Business podcast",
       "published_at": "2026-11-30T17:00:37Z",
-      "view_count": 129035,
+      "view_count": 131844,
       "duration_minutes": 29,
       "url": "https://www.youtube.com/watch?v=RtzHi8CPCuo"
     },
@@ -447,9 +436,20 @@
       "channel_title": "Chris Williamson",
       "source_type": "Business podcast",
       "published_at": "2026-11-28T16:00:06Z",
-      "view_count": 127168,
+      "view_count": 130955,
       "duration_minutes": 112,
       "url": "https://www.youtube.com/watch?v=1rponSUD1L8"
+    },
+    {
+      "video_id": "MVUWsJIktdA",
+      "title": "Open Source + AI is Creating Millionaires",
+      "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
+      "channel_title": "Greg Isenberg",
+      "source_type": "Business podcast",
+      "published_at": "2026-11-30T18:05:33Z",
+      "view_count": 125612,
+      "duration_minutes": 38,
+      "url": "https://www.youtube.com/watch?v=MVUWsJIktdA"
     },
     {
       "video_id": "izuAcwXLDso",
@@ -458,7 +458,7 @@
       "channel_title": "Lenny's Podcast",
       "source_type": "Business podcast",
       "published_at": "2026-11-29T13:30:28Z",
-      "view_count": 115597,
+      "view_count": 125450,
       "duration_minutes": 74,
       "url": "https://www.youtube.com/watch?v=izuAcwXLDso"
     }

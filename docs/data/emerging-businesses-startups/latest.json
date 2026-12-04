@@ -1,7 +1,7 @@
 {
   "slug": "emerging-businesses-startups",
   "title": "Emerging businesses and startups",
-  "generated_at": "2026-12-03T10:44:57.640648Z",
+  "generated_at": "2026-12-04T17:29:11.792072Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,21 +11,21 @@
       "handle": "@ycombinator",
       "source_type": "Accelerator",
       "channel_id": "UCcefcZRL2oaA_uBNeo5UOWg",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "TechCrunch",
       "handle": "@TechCrunch",
       "source_type": "Editorial/media",
       "channel_id": "UCCjyq_K1Xwfg8Lndy7lKMpA",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "a16z",
       "handle": "@a16z",
       "source_type": "Venture capital",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "recent_video_count": 2
+      "recent_video_count": 4
     },
     {
       "name": "Sequoia Capital",
@@ -53,7 +53,7 @@
       "handle": "@20vc",
       "source_type": "Venture capital",
       "channel_id": "UCf0PBRjhf0rF8fWBIxTuoWA",
-      "recent_video_count": 8
+      "recent_video_count": 6
     },
     {
       "name": "Acquired",
@@ -67,7 +67,7 @@
       "handle": "@mastersofscale_",
       "source_type": "Editorial/media",
       "channel_id": "UCiemDAS1bXMBTx3jIIOukFg",
-      "recent_video_count": 7
+      "recent_video_count": 9
     },
     {
       "name": "My First Million",
@@ -95,7 +95,7 @@
       "handle": "@Slidebean",
       "source_type": "Official company",
       "channel_id": "UC4bq21IPPbpu0Qrsl7LW0sw",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Bessemer Venture Partners",
@@ -123,7 +123,7 @@
       "handle": "@nfxinsights",
       "source_type": "Venture capital",
       "channel_id": "UC2ZCl6UC4FYlvsUEtK4ZaOg",
-      "recent_video_count": 0
+      "recent_video_count": 10
     },
     {
       "name": "Product School",
@@ -144,28 +144,28 @@
       "handle": "@DavidSenra",
       "source_type": "Independent creator",
       "channel_id": "UCy2FPslt0LLPsIV0iukvHpQ",
-      "recent_video_count": 15
+      "recent_video_count": 13
     },
     {
       "name": "Starter Story",
       "handle": "UChhw6DlKKTQ9mYSpTfXUYqA",
       "source_type": "Additional curated source",
       "channel_id": "UChhw6DlKKTQ9mYSpTfXUYqA",
-      "recent_video_count": 9
+      "recent_video_count": 10
     },
     {
       "name": "Greg Isenberg",
       "handle": "UCPjNBjflYl0-HQtUvOx0Ibw",
       "source_type": "Additional curated source",
       "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
-      "recent_video_count": 1
+      "recent_video_count": 3
     },
     {
       "name": "TBPN",
       "handle": "UC-DRzaGnL_vtBUpCFH5M0tg",
       "source_type": "Additional curated source",
       "channel_id": "UC-DRzaGnL_vtBUpCFH5M0tg",
-      "recent_video_count": 10
+      "recent_video_count": 16
     },
     {
       "name": "The Logan Bartlett Show",
@@ -179,7 +179,7 @@
       "handle": "UChpWgrkJY_i7F6wwI_TOnrg",
       "source_type": "Additional curated source",
       "channel_id": "UChpWgrkJY_i7F6wwI_TOnrg",
-      "recent_video_count": 5
+      "recent_video_count": 6
     },
     {
       "name": "Entrepreneur",
@@ -200,7 +200,7 @@
       "handle": "UCrM7B7SL_g1edFOnmj-SDKg",
       "source_type": "Additional curated source",
       "channel_id": "UCrM7B7SL_g1edFOnmj-SDKg",
-      "recent_video_count": 25
+      "recent_video_count": 37
     },
     {
       "name": "PitchBook",
@@ -228,7 +228,7 @@
       "handle": "UClebMzrpRNTWVfZXw2jfsSw",
       "source_type": "Additional curated source",
       "channel_id": "UClebMzrpRNTWVfZXw2jfsSw",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "500 Global",
@@ -270,7 +270,7 @@
       "handle": "UCFMxDWNYefVV3XmCdCBCFjQ",
       "source_type": "Additional curated source",
       "channel_id": "UCFMxDWNYefVV3XmCdCBCFjQ",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Greylock",
@@ -326,7 +326,7 @@
       "handle": "UC12JO2IPlEViR-o6SLXKx1A",
       "source_type": "Additional curated source",
       "channel_id": "UC12JO2IPlEViR-o6SLXKx1A",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Arvid Kahl",
@@ -350,29 +350,18 @@
       "recent_video_count": 5
     }
   ],
-  "candidate_count": 153,
+  "candidate_count": 187,
   "results": [
     {
-      "video_id": "LIQXGtPzxBA",
-      "title": "It's Not Just You: Why Everything You Buy Sucks Now",
-      "channel_id": "UCH5_L3ytGbBziX0CLuYdQ1Q",
-      "channel_title": "CNBC Make It",
+      "video_id": "MVUWsJIktdA",
+      "title": "Open Source + AI is Creating Millionaires",
+      "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
+      "channel_title": "Greg Isenberg",
       "source_type": "Additional curated source",
-      "published_at": "2026-11-27T15:00:28Z",
-      "view_count": 414148,
-      "duration_minutes": 15,
-      "url": "https://www.youtube.com/watch?v=LIQXGtPzxBA"
-    },
-    {
-      "video_id": "CrEs2FukWyY",
-      "title": "yeah... I tested EVERY TV category ever made",
-      "channel_id": "UC4bq21IPPbpu0Qrsl7LW0sw",
-      "channel_title": "Slidebean",
-      "source_type": "Official company",
-      "published_at": "2026-11-27T10:00:23Z",
-      "view_count": 209534,
-      "duration_minutes": 35,
-      "url": "https://www.youtube.com/watch?v=CrEs2FukWyY"
+      "published_at": "2026-11-30T18:05:33Z",
+      "view_count": 125568,
+      "duration_minutes": 38,
+      "url": "https://www.youtube.com/watch?v=MVUWsJIktdA"
     },
     {
       "video_id": "izuAcwXLDso",
@@ -381,31 +370,9 @@
       "channel_title": "Lenny's Podcast",
       "source_type": "Independent creator",
       "published_at": "2026-11-29T13:30:28Z",
-      "view_count": 115481,
+      "view_count": 125450,
       "duration_minutes": 74,
       "url": "https://www.youtube.com/watch?v=izuAcwXLDso"
-    },
-    {
-      "video_id": "MVUWsJIktdA",
-      "title": "Open Source + AI is Creating Millionaires",
-      "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
-      "channel_title": "Greg Isenberg",
-      "source_type": "Additional curated source",
-      "published_at": "2026-11-30T18:05:33Z",
-      "view_count": 107013,
-      "duration_minutes": 38,
-      "url": "https://www.youtube.com/watch?v=MVUWsJIktdA"
-    },
-    {
-      "video_id": "yBZQ_GdpQOY",
-      "title": "How Elon Musk caught a company leaker",
-      "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
-      "channel_title": "My First Million",
-      "source_type": "Independent creator",
-      "published_at": "2026-11-26T18:58:42Z",
-      "view_count": 103882,
-      "duration_minutes": 1,
-      "url": "https://www.youtube.com/watch?v=yBZQ_GdpQOY"
     },
     {
       "video_id": "APWnk3M9glw",
@@ -414,7 +381,7 @@
       "channel_title": "Codie Sanchez",
       "source_type": "Additional curated source",
       "published_at": "2026-11-28T16:23:34Z",
-      "view_count": 101887,
+      "view_count": 107210,
       "duration_minutes": 14,
       "url": "https://www.youtube.com/watch?v=APWnk3M9glw"
     },
@@ -425,9 +392,20 @@
       "channel_title": "Y Combinator",
       "source_type": "Accelerator",
       "published_at": "2026-11-28T15:00:02Z",
-      "view_count": 101583,
+      "view_count": 104620,
       "duration_minutes": 14,
       "url": "https://www.youtube.com/watch?v=2e0fJekCBxk"
+    },
+    {
+      "video_id": "aeQhobXQbig",
+      "title": "if SpaceX and Tesla both died, this is what Elon would do.",
+      "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
+      "channel_title": "My First Million",
+      "source_type": "Independent creator",
+      "published_at": "2026-11-30T17:48:30Z",
+      "view_count": 85512,
+      "duration_minutes": 1,
+      "url": "https://www.youtube.com/watch?v=aeQhobXQbig"
     },
     {
       "video_id": "UWXW2E1Ub_c",
@@ -436,7 +414,7 @@
       "channel_title": "David Senra",
       "source_type": "Independent creator",
       "published_at": "2026-11-30T01:15:33Z",
-      "view_count": 73180,
+      "view_count": 78769,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=UWXW2E1Ub_c"
     },
@@ -447,7 +425,7 @@
       "channel_title": "Starter Story",
       "source_type": "Additional curated source",
       "published_at": "2026-11-29T18:00:36Z",
-      "view_count": 67674,
+      "view_count": 70936,
       "duration_minutes": 14,
       "url": "https://www.youtube.com/watch?v=6otF6mgxzNs"
     },
@@ -458,9 +436,31 @@
       "channel_title": "Dan Martell",
       "source_type": "Additional curated source",
       "published_at": "2026-12-02T13:00:16Z",
-      "view_count": 37007,
+      "view_count": 53711,
       "duration_minutes": 28,
       "url": "https://www.youtube.com/watch?v=71sy24VxYDA"
+    },
+    {
+      "video_id": "L4PNGmOav7U",
+      "title": "Sacks Questions Anthropic's Approach to AI Safety",
+      "channel_id": "UCrM7B7SL_g1edFOnmj-SDKg",
+      "channel_title": "Bloomberg Tech",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-01T19:01:56Z",
+      "view_count": 45126,
+      "duration_minutes": 16,
+      "url": "https://www.youtube.com/watch?v=L4PNGmOav7U"
+    },
+    {
+      "video_id": "F-mPAkW9QoE",
+      "title": "OpenAI, Anthropic, and the Race to Build a Lasting Advantage",
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_title": "a16z",
+      "source_type": "Venture capital",
+      "published_at": "2026-11-30T15:30:00Z",
+      "view_count": 26108,
+      "duration_minutes": 50,
+      "url": "https://www.youtube.com/watch?v=F-mPAkW9QoE"
     }
   ]
 }
