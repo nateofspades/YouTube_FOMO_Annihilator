@@ -1,7 +1,7 @@
 {
   "slug": "ai-podcasts",
   "title": "AI podcasts",
-  "generated_at": "2026-12-04T17:29:11.792072Z",
+  "generated_at": "2026-12-05T17:33:09.277282Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,35 +11,35 @@
       "handle": "UCJIfeSCssxSC_Dhc5s7woww",
       "source_type": "AI podcast",
       "channel_id": "UCJIfeSCssxSC_Dhc5s7woww",
-      "recent_video_count": 15
+      "recent_video_count": 20
     },
     {
       "name": "Dwarkesh Patel",
       "handle": "UCXl4i9dYBrFOabk0xGmbkRA",
       "source_type": "AI podcast",
       "channel_id": "UCXl4i9dYBrFOabk0xGmbkRA",
-      "recent_video_count": 10
+      "recent_video_count": 9
     },
     {
       "name": "Latent Space",
       "handle": "UCxBcwypKK-W3GHd_RZ9FZrQ",
       "source_type": "AI podcast",
       "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
-      "recent_video_count": 6
+      "recent_video_count": 7
     },
     {
       "name": "Cognitive Revolution",
       "handle": "UCjNRVMBVI30Sak_p6HRWhIA",
       "source_type": "AI podcast",
       "channel_id": "UCjNRVMBVI30Sak_p6HRWhIA",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "No Priors",
       "handle": "UCSI7h9hydQ40K5MJHnCrQvw",
       "source_type": "AI podcast",
       "channel_id": "UCSI7h9hydQ40K5MJHnCrQvw",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "The TWIML AI Podcast",
@@ -67,7 +67,7 @@
       "handle": "UCdHpbfqjELZmhqY3k0ELGcQ",
       "source_type": "AI podcast",
       "channel_id": "UCdHpbfqjELZmhqY3k0ELGcQ",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "The Gradient",
@@ -109,14 +109,14 @@
       "handle": "UCZcR2SVWaGWNlMqPxvQS3vw",
       "source_type": "AI podcast",
       "channel_id": "UCZcR2SVWaGWNlMqPxvQS3vw",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "Machine Learning Street Talk",
       "handle": "UCMLtBahI5DMrt0NPvDSoIRQ",
       "source_type": "AI podcast",
       "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "recent_video_count": 1
+      "recent_video_count": 4
     },
     {
       "name": "Eye on AI",
@@ -207,7 +207,7 @@
       "handle": "UCKPSmMfDsXTKrCZApukcJ7A",
       "source_type": "AI podcast",
       "channel_id": "UCKPSmMfDsXTKrCZApukcJ7A",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "ChinaTalk",
@@ -228,14 +228,14 @@
       "handle": "UC-DRzaGnL_vtBUpCFH5M0tg",
       "source_type": "AI podcast",
       "channel_id": "UC-DRzaGnL_vtBUpCFH5M0tg",
-      "recent_video_count": 16
+      "recent_video_count": 20
     },
     {
       "name": "Decoder with Nilay Patel",
       "handle": "UCYRwJnCWfBqFHEHrgc18FFw",
       "source_type": "AI podcast",
       "channel_id": "UCYRwJnCWfBqFHEHrgc18FFw",
-      "recent_video_count": 13
+      "recent_video_count": 15
     },
     {
       "name": "The Vergecast",
@@ -256,7 +256,7 @@
       "handle": "UCXi7Hg2nSB40ujzM2CMtF-Q",
       "source_type": "AI podcast",
       "channel_id": "UCXi7Hg2nSB40ujzM2CMtF-Q",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "Gradient Dissent",
@@ -298,7 +298,7 @@
       "playlist_id": "PLISstAySqk7KNRW1vfsjTqJnm4lXXBgPe",
       "source_type": "AI podcast",
       "channel_id": "UCg3pI4p6OKSFrDVZcwRIx8A",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "The AI Fix",
@@ -312,7 +312,7 @@
       "playlist_id": "PLuMcoKK9mKgHtW_o9h5sGO2vXrffKHwJL",
       "source_type": "AI podcast",
       "channel_id": "UCjIMtrzxYc0lblGhmOgC_CA",
-      "recent_video_count": 1
+      "recent_video_count": 3
     },
     {
       "name": "Google DeepMind: The Podcast",
@@ -343,19 +343,8 @@
       "recent_video_count": 2
     }
   ],
-  "candidate_count": 162,
+  "candidate_count": 177,
   "results": [
-    {
-      "video_id": "TbKkN1cesTo",
-      "title": "An honest conversation about what's happening in AI",
-      "channel_id": "UCXl4i9dYBrFOabk0xGmbkRA",
-      "channel_title": "Dwarkesh Patel",
-      "source_type": "AI podcast",
-      "published_at": "2026-11-27T18:33:23Z",
-      "view_count": 803048,
-      "duration_minutes": 96,
-      "url": "https://www.youtube.com/watch?v=TbKkN1cesTo"
-    },
     {
       "video_id": "fVYfz92BHh4",
       "title": "When will AI replace human programmers completely? | Daniel Kokotajlo and Lex Fridman",
@@ -363,7 +352,7 @@
       "channel_title": "Lex Clips",
       "source_type": "AI podcast",
       "published_at": "2026-12-02T13:00:13Z",
-      "view_count": 257278,
+      "view_count": 311202,
       "duration_minutes": 15,
       "url": "https://www.youtube.com/watch?v=fVYfz92BHh4"
     },
@@ -374,20 +363,20 @@
       "channel_title": "Google DeepMind",
       "source_type": "AI podcast",
       "published_at": "2026-12-03T18:09:58Z",
-      "view_count": 114620,
+      "view_count": 175891,
       "duration_minutes": 51,
       "url": "https://www.youtube.com/watch?v=XIuZWuY_MB0"
     },
     {
-      "video_id": "dqSBfIuMjZk",
-      "title": "AI Agents That Can Use Your Website | EP 148",
-      "channel_id": "UCIkU9Fe0OccRmqBMXRm1Q7A",
-      "channel_title": "AI Agents Podcast",
+      "video_id": "gN_3rAJqd2E",
+      "title": "AI Is Already Better Than the Median Economist",
+      "channel_id": "UCXl4i9dYBrFOabk0xGmbkRA",
+      "channel_title": "Dwarkesh Patel",
       "source_type": "AI podcast",
-      "published_at": "2026-11-30T14:57:23Z",
-      "view_count": 34909,
-      "duration_minutes": 44,
-      "url": "https://www.youtube.com/watch?v=dqSBfIuMjZk"
+      "published_at": "2026-11-28T20:59:27Z",
+      "view_count": 134964,
+      "duration_minutes": 2,
+      "url": "https://www.youtube.com/watch?v=gN_3rAJqd2E"
     },
     {
       "video_id": "wFj0jbgSJmU",
@@ -396,9 +385,20 @@
       "channel_title": "The Pragmatic Engineer",
       "source_type": "AI podcast",
       "published_at": "2026-12-02T16:54:43Z",
-      "view_count": 31760,
+      "view_count": 59734,
       "duration_minutes": 95,
       "url": "https://www.youtube.com/watch?v=wFj0jbgSJmU"
+    },
+    {
+      "video_id": "dqSBfIuMjZk",
+      "title": "AI Agents That Can Use Your Website | EP 148",
+      "channel_id": "UCIkU9Fe0OccRmqBMXRm1Q7A",
+      "channel_title": "AI Agents Podcast",
+      "source_type": "AI podcast",
+      "published_at": "2026-11-30T14:57:23Z",
+      "view_count": 34719,
+      "duration_minutes": 44,
+      "url": "https://www.youtube.com/watch?v=dqSBfIuMjZk"
     },
     {
       "video_id": "lmdttXhY_YY",
@@ -407,7 +407,7 @@
       "channel_title": "Machine Gods",
       "source_type": "AI podcast",
       "published_at": "2026-12-02T12:00:18Z",
-      "view_count": 28255,
+      "view_count": 30012,
       "duration_minutes": 62,
       "url": "https://www.youtube.com/watch?v=lmdttXhY_YY"
     },
@@ -418,7 +418,7 @@
       "channel_title": "a16z",
       "source_type": "AI podcast",
       "published_at": "2026-11-30T15:30:00Z",
-      "view_count": 26108,
+      "view_count": 27020,
       "duration_minutes": 50,
       "url": "https://www.youtube.com/watch?v=F-mPAkW9QoE"
     },
@@ -429,7 +429,7 @@
       "channel_title": "TBPN",
       "source_type": "AI podcast",
       "published_at": "2026-12-01T00:31:21Z",
-      "view_count": 23727,
+      "view_count": 23962,
       "duration_minutes": 34,
       "url": "https://www.youtube.com/watch?v=VG7N0xfpuVA"
     },
@@ -440,20 +440,20 @@
       "channel_title": "How I AI",
       "source_type": "AI podcast",
       "published_at": "2026-11-30T13:00:33Z",
-      "view_count": 12348,
+      "view_count": 13157,
       "duration_minutes": 32,
       "url": "https://www.youtube.com/watch?v=7DID1W1d7Pc"
     },
     {
-      "video_id": "FE8To1gW1Jw",
-      "title": "⚡️Qwenputer: A Computer Inside an LLM — Yohei Nakajima, Untapped Capital",
-      "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
-      "channel_title": "Latent Space",
+      "video_id": "1M9YWUU-Bjo",
+      "title": "AI Just Cracked Encryption. Don't Panic. (we're panicking)",
+      "channel_id": "UCghJTNTO9kcDeUFXMuSDGLQ",
+      "channel_title": "AI For Humans",
       "source_type": "AI podcast",
-      "published_at": "2026-11-29T20:20:59Z",
-      "view_count": 8567,
-      "duration_minutes": 27,
-      "url": "https://www.youtube.com/watch?v=FE8To1gW1Jw"
+      "published_at": "2026-12-04T14:45:08Z",
+      "view_count": 9554,
+      "duration_minutes": 53,
+      "url": "https://www.youtube.com/watch?v=1M9YWUU-Bjo"
     }
   ]
 }

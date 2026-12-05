@@ -1,7 +1,7 @@
 {
   "slug": "business-podcasts",
   "title": "Business podcasts",
-  "generated_at": "2026-12-04T17:29:11.792072Z",
+  "generated_at": "2026-12-05T17:33:09.277282Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,14 +11,14 @@
       "handle": "@TheDiaryOfACEO",
       "source_type": "Business podcast",
       "channel_id": "UCGq-a57w-aPwyi3pW7XLiHw",
-      "recent_video_count": 7
+      "recent_video_count": 6
     },
     {
       "name": "My First Million",
       "handle": "@MyFirstMillionPod",
       "source_type": "Business podcast",
       "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
-      "recent_video_count": 9
+      "recent_video_count": 8
     },
     {
       "name": "Acquired",
@@ -32,7 +32,7 @@
       "handle": "@allin",
       "source_type": "Business podcast",
       "channel_id": "UCESLZhusAkFfsNsApnjF_Cg",
-      "recent_video_count": 5
+      "recent_video_count": 7
     },
     {
       "name": "Guy Raz / How I Built This",
@@ -53,14 +53,14 @@
       "handle": "@LennysPodcast",
       "source_type": "Business podcast",
       "channel_id": "UC6t1O76G0jYXOAoYCm153dA",
-      "recent_video_count": 5
+      "recent_video_count": 6
     },
     {
       "name": "Masters of Scale",
       "handle": "@MastersofScale_",
       "source_type": "Business podcast",
       "channel_id": "UCiemDAS1bXMBTx3jIIOukFg",
-      "recent_video_count": 9
+      "recent_video_count": 10
     },
     {
       "name": "Invest Like The Best",
@@ -109,21 +109,21 @@
       "handle": "@pivot",
       "source_type": "Business podcast",
       "channel_id": "UCBHGZpDF2fsqPIPi0pNyuTg",
-      "recent_video_count": 7
+      "recent_video_count": 10
     },
     {
       "name": "Tim Ferriss",
       "handle": "@timferriss",
       "source_type": "Business podcast",
       "channel_id": "UCznv7Vf9nBdJYvBagFdAHWw",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "Young and Profiting",
       "handle": "@youngandprofiting",
       "source_type": "Business podcast",
       "channel_id": "UCtz8s6nPLvrVQ4YhOJz6DSg",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "Alex Hormozi / The Game",
@@ -158,7 +158,7 @@
       "handle": "UCGX7nGXpz-CmO_Arg-cgJ7A",
       "source_type": "Business podcast",
       "channel_id": "UCGX7nGXpz-CmO_Arg-cgJ7A",
-      "recent_video_count": 38
+      "recent_video_count": 39
     },
     {
       "name": "The Jordan Harbinger Show",
@@ -221,7 +221,7 @@
       "handle": "UCly3md3CbnTFJP83lVUEcjw",
       "source_type": "Business podcast",
       "channel_id": "UCly3md3CbnTFJP83lVUEcjw",
-      "recent_video_count": 13
+      "recent_video_count": 14
     },
     {
       "name": "Marketing Against the Grain",
@@ -235,7 +235,7 @@
       "handle": "UCTJmkA2-u7Kyblm5_P6tKdA",
       "source_type": "Business podcast",
       "channel_id": "UCTJmkA2-u7Kyblm5_P6tKdA",
-      "recent_video_count": 20
+      "recent_video_count": 22
     },
     {
       "name": "The Colin and Samir Show",
@@ -350,7 +350,7 @@
       "recent_video_count": 0
     }
   ],
-  "candidate_count": 228,
+  "candidate_count": 237,
   "results": [
     {
       "video_id": "RYn8d5hmKgw",
@@ -359,18 +359,18 @@
       "channel_title": "The Diary Of A CEO",
       "source_type": "Business podcast",
       "published_at": "2026-11-30T08:00:29Z",
-      "view_count": 6859496,
+      "view_count": 7437408,
       "duration_minutes": 123,
       "url": "https://www.youtube.com/watch?v=RYn8d5hmKgw"
     },
     {
       "video_id": "oUmxbNB6BH0",
-      "title": "Unfortunately, Business Really Is This Simple",
+      "title": "Give Me 21 Minutes and I'll Make You Disgustingly Good at Making Money",
       "channel_id": "UCUyDOdBWhC1MCxEjC46d-zw",
       "channel_title": "Alex Hormozi",
       "source_type": "Business podcast",
       "published_at": "2026-11-29T15:36:48Z",
-      "view_count": 613862,
+      "view_count": 650121,
       "duration_minutes": 21,
       "url": "https://www.youtube.com/watch?v=oUmxbNB6BH0"
     },
@@ -381,7 +381,7 @@
       "channel_title": "PBD Podcast",
       "source_type": "Business podcast",
       "published_at": "2026-12-02T21:52:48Z",
-      "view_count": 538381,
+      "view_count": 566964,
       "duration_minutes": 3,
       "url": "https://www.youtube.com/watch?v=B_oKh4L78JA"
     },
@@ -392,9 +392,31 @@
       "channel_title": "The Iced Coffee Hour",
       "source_type": "Business podcast",
       "published_at": "2026-11-29T17:00:23Z",
-      "view_count": 533550,
+      "view_count": 541244,
       "duration_minutes": 75,
       "url": "https://www.youtube.com/watch?v=v9hRtlbUrrM"
+    },
+    {
+      "video_id": "2kRAjHstUOY",
+      "title": "Will Jensen Huang Resign AGAIN? Kara and Scott Predict...",
+      "channel_id": "UCBHGZpDF2fsqPIPi0pNyuTg",
+      "channel_title": "Pivot with Kara Swisher and Scott Galloway",
+      "source_type": "Business podcast",
+      "published_at": "2026-12-04T14:00:26Z",
+      "view_count": 485923,
+      "duration_minutes": 70,
+      "url": "https://www.youtube.com/watch?v=2kRAjHstUOY"
+    },
+    {
+      "video_id": "JxMjFeuXS3w",
+      "title": "Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy",
+      "channel_id": "UCESLZhusAkFfsNsApnjF_Cg",
+      "channel_title": "All-In Podcast",
+      "source_type": "Business podcast",
+      "published_at": "2026-12-05T00:38:03Z",
+      "view_count": 340786,
+      "duration_minutes": 87,
+      "url": "https://www.youtube.com/watch?v=JxMjFeuXS3w"
     },
     {
       "video_id": "2A-AT_gF_WM",
@@ -403,42 +425,9 @@
       "channel_title": "Lewis Howes",
       "source_type": "Business podcast",
       "published_at": "2026-11-30T14:30:16Z",
-      "view_count": 270506,
+      "view_count": 314515,
       "duration_minutes": 56,
       "url": "https://www.youtube.com/watch?v=2A-AT_gF_WM"
-    },
-    {
-      "video_id": "RZRfT7Q5nVE",
-      "title": "Jensen Huang Testifies Before Congress. Here’s What We’d Ask Him",
-      "channel_id": "UCBHGZpDF2fsqPIPi0pNyuTg",
-      "channel_title": "Pivot with Kara Swisher and Scott Galloway",
-      "source_type": "Business podcast",
-      "published_at": "2026-12-01T14:00:18Z",
-      "view_count": 242072,
-      "duration_minutes": 64,
-      "url": "https://www.youtube.com/watch?v=RZRfT7Q5nVE"
-    },
-    {
-      "video_id": "RtzHi8CPCuo",
-      "title": "Stock Market Crash? Don’t Sell Big Tech Yet.",
-      "channel_id": "UC1E1SVcVyU3ntWMSQEp38Yw",
-      "channel_title": "The Prof G Pod – Scott Galloway",
-      "source_type": "Business podcast",
-      "published_at": "2026-11-30T17:00:37Z",
-      "view_count": 131844,
-      "duration_minutes": 29,
-      "url": "https://www.youtube.com/watch?v=RtzHi8CPCuo"
-    },
-    {
-      "video_id": "1rponSUD1L8",
-      "title": "Jensen Huang Returns, GTA VI & Hailey Bieber’s Rhode Rage - Rabbit Hole #7",
-      "channel_id": "UCIaH-gZIVC432YRjNVvnyCA",
-      "channel_title": "Chris Williamson",
-      "source_type": "Business podcast",
-      "published_at": "2026-11-28T16:00:06Z",
-      "view_count": 130955,
-      "duration_minutes": 112,
-      "url": "https://www.youtube.com/watch?v=1rponSUD1L8"
     },
     {
       "video_id": "MVUWsJIktdA",
@@ -447,9 +436,20 @@
       "channel_title": "Greg Isenberg",
       "source_type": "Business podcast",
       "published_at": "2026-11-30T18:05:33Z",
-      "view_count": 125612,
+      "view_count": 136244,
       "duration_minutes": 38,
       "url": "https://www.youtube.com/watch?v=MVUWsJIktdA"
+    },
+    {
+      "video_id": "RtzHi8CPCuo",
+      "title": "Stock Market Crash? Don’t Sell Big Tech Yet.",
+      "channel_id": "UC1E1SVcVyU3ntWMSQEp38Yw",
+      "channel_title": "The Prof G Pod – Scott Galloway",
+      "source_type": "Business podcast",
+      "published_at": "2026-11-30T17:00:37Z",
+      "view_count": 133377,
+      "duration_minutes": 29,
+      "url": "https://www.youtube.com/watch?v=RtzHi8CPCuo"
     },
     {
       "video_id": "izuAcwXLDso",
@@ -458,7 +458,7 @@
       "channel_title": "Lenny's Podcast",
       "source_type": "Business podcast",
       "published_at": "2026-11-29T13:30:28Z",
-      "view_count": 125450,
+      "view_count": 131202,
       "duration_minutes": 74,
       "url": "https://www.youtube.com/watch?v=izuAcwXLDso"
     }

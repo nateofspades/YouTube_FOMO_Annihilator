@@ -1,7 +1,7 @@
 {
   "slug": "science-future-technology",
   "title": "Science and future technology",
-  "generated_at": "2026-12-04T17:29:11.792072Z",
+  "generated_at": "2026-12-05T17:33:09.277282Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,7 +11,7 @@
       "handle": "@kurzgesagt",
       "source_type": "Independent creator",
       "channel_id": "UCsXVk37bltHxD1rDPwtNM8Q",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "Veritasium",
@@ -39,7 +39,7 @@
       "handle": "@RealEngineering",
       "source_type": "Independent creator",
       "channel_id": "UCR1IuLEqb6UEA_zQ81kwXfg",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Practical Engineering",
@@ -60,7 +60,7 @@
       "handle": "@hacksmith",
       "source_type": "Official company",
       "channel_id": "UCjgpFI5dU-D1-kh9H1muoxQ",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "Boston Dynamics",
@@ -139,7 +139,7 @@
       "handle": "@TwoBitDaVinci",
       "source_type": "Independent creator",
       "channel_id": "UCEgYhf84VjXDz-W7a9-rdCQ",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "Branch Education",
@@ -153,7 +153,7 @@
       "handle": "UC6nSFpj9HTCZ5t-N3Rm3-HA",
       "source_type": "Additional curated source",
       "channel_id": "UC6nSFpj9HTCZ5t-N3Rm3-HA",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "3Blue1Brown",
@@ -195,7 +195,7 @@
       "handle": "UC1VLQPn9cYSqx8plbk9RxxQ",
       "source_type": "Additional curated source",
       "channel_id": "UC1VLQPn9cYSqx8plbk9RxxQ",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Steve Mould",
@@ -230,7 +230,7 @@
       "handle": "UCJ0-OtVpF0wOKEqT2Z1HEtA",
       "source_type": "Additional curated source",
       "channel_id": "UCJ0-OtVpF0wOKEqT2Z1HEtA",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "GreatScott!",
@@ -244,7 +244,7 @@
       "handle": "UCS0N5baNlQWJCUrhCEo8WlA",
       "source_type": "Additional curated source",
       "channel_id": "UCS0N5baNlQWJCUrhCEo8WlA",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "New Mind",
@@ -265,7 +265,7 @@
       "handle": "UC4QZ_LsYcvcq7qOsOhpAX4A",
       "source_type": "Additional curated source",
       "channel_id": "UC4QZ_LsYcvcq7qOsOhpAX4A",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Sabine Hossenfelder",
@@ -321,7 +321,7 @@
       "handle": "UCt5OA3LingpZBeEyPYmputQ",
       "source_type": "Additional curated source",
       "channel_id": "UCt5OA3LingpZBeEyPYmputQ",
-      "recent_video_count": 7
+      "recent_video_count": 6
     },
     {
       "name": "SpaceX",
@@ -335,7 +335,7 @@
       "handle": "UC6uKrU_WqJ1R2HMTY3LIx5Q",
       "source_type": "Additional curated source",
       "channel_id": "UC6uKrU_WqJ1R2HMTY3LIx5Q",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Scott Manley",
@@ -359,7 +359,7 @@
       "recent_video_count": 2
     }
   ],
-  "candidate_count": 105,
+  "candidate_count": 104,
   "results": [
     {
       "video_id": "_Jm620Z6wyo",
@@ -368,7 +368,7 @@
       "channel_title": "Kurzgesagt – In a Nutshell",
       "source_type": "Independent creator",
       "published_at": "2026-12-03T15:00:01Z",
-      "view_count": 3692923,
+      "view_count": 5474555,
       "duration_minutes": 7,
       "url": "https://www.youtube.com/watch?v=_Jm620Z6wyo"
     },
@@ -379,7 +379,7 @@
       "channel_title": "Cleo Abram",
       "source_type": "Editorial/media",
       "published_at": "2026-11-30T13:56:18Z",
-      "view_count": 2530487,
+      "view_count": 2678852,
       "duration_minutes": 16,
       "url": "https://www.youtube.com/watch?v=IiccMHqXxVo"
     },
@@ -390,20 +390,9 @@
       "channel_title": "Steve Mould",
       "source_type": "Additional curated source",
       "published_at": "2026-11-30T22:32:17Z",
-      "view_count": 1883574,
+      "view_count": 2048748,
       "duration_minutes": 14,
       "url": "https://www.youtube.com/watch?v=FaxbxdI64UM"
-    },
-    {
-      "video_id": "0r6DrlY6Yqw",
-      "title": "Dot matrix printers could print in full color. Sort of.",
-      "channel_id": "UCy0tKL1T7wFoYcxCe0xjN6Q",
-      "channel_title": "Technology Connections",
-      "source_type": "Additional curated source",
-      "published_at": "2026-11-30T18:56:40Z",
-      "view_count": 1609488,
-      "duration_minutes": 23,
-      "url": "https://www.youtube.com/watch?v=0r6DrlY6Yqw"
     },
     {
       "video_id": "AbNJtcEoqL8",
@@ -412,31 +401,31 @@
       "channel_title": "Practical Engineering",
       "source_type": "Independent creator",
       "published_at": "2026-12-01T14:00:09Z",
-      "view_count": 1608390,
+      "view_count": 1766824,
       "duration_minutes": 18,
       "url": "https://www.youtube.com/watch?v=AbNJtcEoqL8"
     },
     {
-      "video_id": "qV-JDd4V41k",
-      "title": "Why Xbox is Dying",
+      "video_id": "0r6DrlY6Yqw",
+      "title": "Dot matrix printers could print in full color. Sort of.",
+      "channel_id": "UCy0tKL1T7wFoYcxCe0xjN6Q",
+      "channel_title": "Technology Connections",
+      "source_type": "Additional curated source",
+      "published_at": "2026-11-30T18:56:40Z",
+      "view_count": 1683716,
+      "duration_minutes": 23,
+      "url": "https://www.youtube.com/watch?v=0r6DrlY6Yqw"
+    },
+    {
+      "video_id": "HogW-SBsYE4",
+      "title": "Volkswagen is in Serious Crisis",
       "channel_id": "UC4QZ_LsYcvcq7qOsOhpAX4A",
       "channel_title": "ColdFusion",
       "source_type": "Additional curated source",
-      "published_at": "2026-11-28T12:38:43Z",
-      "view_count": 1198364,
-      "duration_minutes": 25,
-      "url": "https://www.youtube.com/watch?v=qV-JDd4V41k"
-    },
-    {
-      "video_id": "pZc1O9sgAgA",
-      "title": "Can your Cybertruck Do This? | Kickflipping Cybertruck",
-      "channel_id": "UCjgpFI5dU-D1-kh9H1muoxQ",
-      "channel_title": "Hacksmith Industries",
-      "source_type": "Official company",
-      "published_at": "2026-11-27T21:02:42Z",
-      "view_count": 1187622,
-      "duration_minutes": 40,
-      "url": "https://www.youtube.com/watch?v=pZc1O9sgAgA"
+      "published_at": "2026-11-30T13:56:53Z",
+      "view_count": 1245722,
+      "duration_minutes": 23,
+      "url": "https://www.youtube.com/watch?v=HogW-SBsYE4"
     },
     {
       "video_id": "YrnFimwe84I",
@@ -445,7 +434,7 @@
       "channel_title": "Sabine Hossenfelder",
       "source_type": "Additional curated source",
       "published_at": "2026-11-29T16:00:31Z",
-      "view_count": 988167,
+      "view_count": 996441,
       "duration_minutes": 6,
       "url": "https://www.youtube.com/watch?v=YrnFimwe84I"
     },
@@ -456,20 +445,31 @@
       "channel_title": "Veritasium",
       "source_type": "Independent creator",
       "published_at": "2026-12-01T14:00:19Z",
-      "view_count": 766478,
+      "view_count": 846578,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=EAuscabJPAk"
     },
     {
-      "video_id": "IAVZ8p_igiU",
-      "title": "Geologists Blame Everything on Theia",
-      "channel_id": "UCZYTClx2T1of7BRZ86-8fow",
-      "channel_title": "SciShow",
+      "video_id": "rXba_rlNCjo",
+      "title": "Why Green Mammals Don’t Exist",
+      "channel_id": "UCeiYXex_fwgYDonaTcSIk6w",
+      "channel_title": "MinuteEarth",
       "source_type": "Additional curated source",
-      "published_at": "2026-11-27T18:00:08Z",
-      "view_count": 662949,
-      "duration_minutes": 15,
-      "url": "https://www.youtube.com/watch?v=IAVZ8p_igiU"
+      "published_at": "2026-11-30T19:14:05Z",
+      "view_count": 781040,
+      "duration_minutes": 3,
+      "url": "https://www.youtube.com/watch?v=rXba_rlNCjo"
+    },
+    {
+      "video_id": "m69knyJKQbE",
+      "title": "Why have we never landed a spacecraft on Mercury?",
+      "channel_id": "UCqoAEDirJPjEUFcF2FklnBA",
+      "channel_title": "StarTalk",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-01T19:33:31Z",
+      "view_count": 714803,
+      "duration_minutes": 2,
+      "url": "https://www.youtube.com/watch?v=m69knyJKQbE"
     }
   ]
 }
