@@ -1,7 +1,7 @@
 {
   "slug": "emerging-businesses-startups",
   "title": "Emerging businesses and startups",
-  "generated_at": "2026-12-05T17:33:09.277282Z",
+  "generated_at": "2026-12-06T17:30:07.466338Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -25,7 +25,7 @@
       "handle": "@a16z",
       "source_type": "Venture capital",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "Sequoia Capital",
@@ -46,7 +46,7 @@
       "handle": "@LennysPodcast",
       "source_type": "Independent creator",
       "channel_id": "UC6t1O76G0jYXOAoYCm153dA",
-      "recent_video_count": 6
+      "recent_video_count": 7
     },
     {
       "name": "20VC",
@@ -74,7 +74,7 @@
       "handle": "@myfirstmillionpod",
       "source_type": "Independent creator",
       "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
-      "recent_video_count": 8
+      "recent_video_count": 9
     },
     {
       "name": "MicroConf",
@@ -144,7 +144,7 @@
       "handle": "@DavidSenra",
       "source_type": "Independent creator",
       "channel_id": "UCy2FPslt0LLPsIV0iukvHpQ",
-      "recent_video_count": 12
+      "recent_video_count": 11
     },
     {
       "name": "Starter Story",
@@ -158,7 +158,7 @@
       "handle": "UCPjNBjflYl0-HQtUvOx0Ibw",
       "source_type": "Additional curated source",
       "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
-      "recent_video_count": 6
+      "recent_video_count": 9
     },
     {
       "name": "TBPN",
@@ -193,7 +193,7 @@
       "handle": "UCH5_L3ytGbBziX0CLuYdQ1Q",
       "source_type": "Additional curated source",
       "channel_id": "UCH5_L3ytGbBziX0CLuYdQ1Q",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "Bloomberg Technology",
@@ -312,7 +312,7 @@
       "handle": "UCHoBKQDRkJcOY2BO47q5Ruw",
       "source_type": "Additional curated source",
       "channel_id": "UCHoBKQDRkJcOY2BO47q5Ruw",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "TK Kader",
@@ -347,11 +347,22 @@
       "handle": "UC5fI3kxC-ewZ6ZXEYgznM7g",
       "source_type": "Additional curated source",
       "channel_id": "UC5fI3kxC-ewZ6ZXEYgznM7g",
-      "recent_video_count": 4
+      "recent_video_count": 6
     }
   ],
-  "candidate_count": 197,
+  "candidate_count": 204,
   "results": [
+    {
+      "video_id": "7jWv2pUEPwU",
+      "title": "I Bought A $12K Home Near Hiroshima, Japan",
+      "channel_id": "UCH5_L3ytGbBziX0CLuYdQ1Q",
+      "channel_title": "CNBC Make It",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-05T15:00:36Z",
+      "view_count": 626034,
+      "duration_minutes": 10,
+      "url": "https://www.youtube.com/watch?v=7jWv2pUEPwU"
+    },
     {
       "video_id": "MVUWsJIktdA",
       "title": "Open Source + AI is Creating Millionaires",
@@ -359,31 +370,31 @@
       "channel_title": "Greg Isenberg",
       "source_type": "Additional curated source",
       "published_at": "2026-11-30T18:05:33Z",
-      "view_count": 136223,
+      "view_count": 148596,
       "duration_minutes": 38,
       "url": "https://www.youtube.com/watch?v=MVUWsJIktdA"
     },
     {
-      "video_id": "izuAcwXLDso",
-      "title": "Coding is solved: Now what do we do? | Simon Willison",
-      "channel_id": "UC6t1O76G0jYXOAoYCm153dA",
-      "channel_title": "Lenny's Podcast",
-      "source_type": "Independent creator",
-      "published_at": "2026-11-29T13:30:28Z",
-      "view_count": 131193,
-      "duration_minutes": 74,
-      "url": "https://www.youtube.com/watch?v=izuAcwXLDso"
+      "video_id": "7ZWqS8W6ehU",
+      "title": "How COPYING An App Made $130 Million",
+      "channel_id": "UC5fI3kxC-ewZ6ZXEYgznM7g",
+      "channel_title": "Codie Sanchez",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-04T18:00:05Z",
+      "view_count": 116702,
+      "duration_minutes": 1,
+      "url": "https://www.youtube.com/watch?v=7ZWqS8W6ehU"
     },
     {
-      "video_id": "aeQhobXQbig",
-      "title": "if SpaceX and Tesla both died, this is what Elon would do.",
+      "video_id": "HmUQKXMM6Nk",
+      "title": "The untold stories of Warren Buffett (revealed by his friend)",
       "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
       "channel_title": "My First Million",
       "source_type": "Independent creator",
-      "published_at": "2026-11-30T17:48:30Z",
-      "view_count": 94459,
-      "duration_minutes": 1,
-      "url": "https://www.youtube.com/watch?v=aeQhobXQbig"
+      "published_at": "2026-12-04T14:30:04Z",
+      "view_count": 104064,
+      "duration_minutes": 81,
+      "url": "https://www.youtube.com/watch?v=HmUQKXMM6Nk"
     },
     {
       "video_id": "UWXW2E1Ub_c",
@@ -392,20 +403,9 @@
       "channel_title": "David Senra",
       "source_type": "Independent creator",
       "published_at": "2026-11-30T01:15:33Z",
-      "view_count": 82837,
+      "view_count": 85869,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=UWXW2E1Ub_c"
-    },
-    {
-      "video_id": "WP1HpNAU86g",
-      "title": "How Ben Affleck Made $587 Million From AI",
-      "channel_id": "UC5fI3kxC-ewZ6ZXEYgznM7g",
-      "channel_title": "Codie Sanchez",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-03T18:00:25Z",
-      "view_count": 74077,
-      "duration_minutes": 1,
-      "url": "https://www.youtube.com/watch?v=WP1HpNAU86g"
     },
     {
       "video_id": "6otF6mgxzNs",
@@ -414,7 +414,7 @@
       "channel_title": "Starter Story",
       "source_type": "Additional curated source",
       "published_at": "2026-11-29T18:00:36Z",
-      "view_count": 73404,
+      "view_count": 77070,
       "duration_minutes": 14,
       "url": "https://www.youtube.com/watch?v=6otF6mgxzNs"
     },
@@ -425,7 +425,7 @@
       "channel_title": "Dan Martell",
       "source_type": "Additional curated source",
       "published_at": "2026-12-02T13:00:16Z",
-      "view_count": 58817,
+      "view_count": 62338,
       "duration_minutes": 28,
       "url": "https://www.youtube.com/watch?v=71sy24VxYDA"
     },
@@ -436,7 +436,7 @@
       "channel_title": "Y Combinator",
       "source_type": "Accelerator",
       "published_at": "2026-12-02T17:45:54Z",
-      "view_count": 56096,
+      "view_count": 60805,
       "duration_minutes": 49,
       "url": "https://www.youtube.com/watch?v=78uR65ljtUU"
     },
@@ -447,7 +447,7 @@
       "channel_title": "Bloomberg Tech",
       "source_type": "Additional curated source",
       "published_at": "2026-12-01T19:01:56Z",
-      "view_count": 46875,
+      "view_count": 48088,
       "duration_minutes": 16,
       "url": "https://www.youtube.com/watch?v=L4PNGmOav7U"
     },
@@ -458,7 +458,7 @@
       "channel_title": "a16z",
       "source_type": "Venture capital",
       "published_at": "2026-11-30T15:30:00Z",
-      "view_count": 27018,
+      "view_count": 27549,
       "duration_minutes": 50,
       "url": "https://www.youtube.com/watch?v=F-mPAkW9QoE"
     }

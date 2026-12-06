@@ -1,7 +1,7 @@
 {
   "slug": "science-future-technology",
   "title": "Science and future technology",
-  "generated_at": "2026-12-05T17:33:09.277282Z",
+  "generated_at": "2026-12-06T17:30:07.466338Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -74,7 +74,7 @@
       "handle": "@NASA",
       "source_type": "Government",
       "channel_id": "UCLA_DiR1FfKNvjuUpBHmylQ",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "European Space Agency",
@@ -88,7 +88,7 @@
       "handle": "@CleoAbram",
       "source_type": "Editorial/media",
       "channel_id": "UC415bOPUcGSamy543abLmRA",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "Undecided",
@@ -102,7 +102,7 @@
       "handle": "@fullychargedshow",
       "source_type": "Editorial/media",
       "channel_id": "UCzz4CoEgSgWNs9ZAvRMhW2A",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "IBM Research",
@@ -153,7 +153,7 @@
       "handle": "UC6nSFpj9HTCZ5t-N3Rm3-HA",
       "source_type": "Additional curated source",
       "channel_id": "UC6nSFpj9HTCZ5t-N3Rm3-HA",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "3Blue1Brown",
@@ -272,7 +272,7 @@
       "handle": "UC1yNl2E66ZzKApQdRuTQ4tw",
       "source_type": "Additional curated source",
       "channel_id": "UC1yNl2E66ZzKApQdRuTQ4tw",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "Anton Petrov",
@@ -307,7 +307,7 @@
       "handle": "UCogrSQkBJn1KF0N9I4oM7eQ",
       "source_type": "Additional curated source",
       "channel_id": "UCogrSQkBJn1KF0N9I4oM7eQ",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "The Royal Institution",
@@ -321,7 +321,7 @@
       "handle": "UCt5OA3LingpZBeEyPYmputQ",
       "source_type": "Additional curated source",
       "channel_id": "UCt5OA3LingpZBeEyPYmputQ",
-      "recent_video_count": 6
+      "recent_video_count": 7
     },
     {
       "name": "SpaceX",
@@ -359,7 +359,7 @@
       "recent_video_count": 2
     }
   ],
-  "candidate_count": 104,
+  "candidate_count": 103,
   "results": [
     {
       "video_id": "_Jm620Z6wyo",
@@ -368,7 +368,7 @@
       "channel_title": "Kurzgesagt – In a Nutshell",
       "source_type": "Independent creator",
       "published_at": "2026-12-03T15:00:01Z",
-      "view_count": 5474555,
+      "view_count": 6336651,
       "duration_minutes": 7,
       "url": "https://www.youtube.com/watch?v=_Jm620Z6wyo"
     },
@@ -379,7 +379,7 @@
       "channel_title": "Cleo Abram",
       "source_type": "Editorial/media",
       "published_at": "2026-11-30T13:56:18Z",
-      "view_count": 2678852,
+      "view_count": 2805687,
       "duration_minutes": 16,
       "url": "https://www.youtube.com/watch?v=IiccMHqXxVo"
     },
@@ -390,7 +390,7 @@
       "channel_title": "Steve Mould",
       "source_type": "Additional curated source",
       "published_at": "2026-11-30T22:32:17Z",
-      "view_count": 2048748,
+      "view_count": 2329216,
       "duration_minutes": 14,
       "url": "https://www.youtube.com/watch?v=FaxbxdI64UM"
     },
@@ -401,7 +401,7 @@
       "channel_title": "Practical Engineering",
       "source_type": "Independent creator",
       "published_at": "2026-12-01T14:00:09Z",
-      "view_count": 1766824,
+      "view_count": 1927534,
       "duration_minutes": 18,
       "url": "https://www.youtube.com/watch?v=AbNJtcEoqL8"
     },
@@ -412,7 +412,7 @@
       "channel_title": "Technology Connections",
       "source_type": "Additional curated source",
       "published_at": "2026-11-30T18:56:40Z",
-      "view_count": 1683716,
+      "view_count": 1744924,
       "duration_minutes": 23,
       "url": "https://www.youtube.com/watch?v=0r6DrlY6Yqw"
     },
@@ -423,31 +423,9 @@
       "channel_title": "ColdFusion",
       "source_type": "Additional curated source",
       "published_at": "2026-11-30T13:56:53Z",
-      "view_count": 1245722,
+      "view_count": 1304173,
       "duration_minutes": 23,
       "url": "https://www.youtube.com/watch?v=HogW-SBsYE4"
-    },
-    {
-      "video_id": "YrnFimwe84I",
-      "title": "Did AI Just Solve Quantum Gravity?",
-      "channel_id": "UC1yNl2E66ZzKApQdRuTQ4tw",
-      "channel_title": "Sabine Hossenfelder",
-      "source_type": "Additional curated source",
-      "published_at": "2026-11-29T16:00:31Z",
-      "view_count": 996441,
-      "duration_minutes": 6,
-      "url": "https://www.youtube.com/watch?v=YrnFimwe84I"
-    },
-    {
-      "video_id": "EAuscabJPAk",
-      "title": "Why do astronauts on the International Space Station float?",
-      "channel_id": "UCHnyfMqiRRG1u-2MsSQLbXA",
-      "channel_title": "Veritasium",
-      "source_type": "Independent creator",
-      "published_at": "2026-12-01T14:00:19Z",
-      "view_count": 846578,
-      "duration_minutes": 1,
-      "url": "https://www.youtube.com/watch?v=EAuscabJPAk"
     },
     {
       "video_id": "rXba_rlNCjo",
@@ -456,9 +434,31 @@
       "channel_title": "MinuteEarth",
       "source_type": "Additional curated source",
       "published_at": "2026-11-30T19:14:05Z",
-      "view_count": 781040,
+      "view_count": 956301,
       "duration_minutes": 3,
       "url": "https://www.youtube.com/watch?v=rXba_rlNCjo"
+    },
+    {
+      "video_id": "EAuscabJPAk",
+      "title": "Why do astronauts on the International Space Station float?",
+      "channel_id": "UCHnyfMqiRRG1u-2MsSQLbXA",
+      "channel_title": "Veritasium",
+      "source_type": "Independent creator",
+      "published_at": "2026-12-01T14:00:19Z",
+      "view_count": 902795,
+      "duration_minutes": 1,
+      "url": "https://www.youtube.com/watch?v=EAuscabJPAk"
+    },
+    {
+      "video_id": "y5uNG-0_HpA",
+      "title": "The mystery behind one of the world’s deadliest diseases - Cella Wright",
+      "channel_id": "UCsooa4yRKGN_zEE8iknghZA",
+      "channel_title": "TED-Ed",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-03T16:01:10Z",
+      "view_count": 896932,
+      "duration_minutes": 7,
+      "url": "https://www.youtube.com/watch?v=y5uNG-0_HpA"
     },
     {
       "video_id": "m69knyJKQbE",
@@ -467,7 +467,7 @@
       "channel_title": "StarTalk",
       "source_type": "Additional curated source",
       "published_at": "2026-12-01T19:33:31Z",
-      "view_count": 714803,
+      "view_count": 828141,
       "duration_minutes": 2,
       "url": "https://www.youtube.com/watch?v=m69knyJKQbE"
     }
