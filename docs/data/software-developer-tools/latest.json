@@ -1,7 +1,7 @@
 {
   "slug": "software-developer-tools",
   "title": "Software and developer tools",
-  "generated_at": "2026-12-06T17:30:07.466338Z",
+  "generated_at": "2026-12-07T22:11:21.812325Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -74,7 +74,7 @@
       "handle": "@JetBrainsTV",
       "source_type": "Official company",
       "channel_id": "UCGp4UBwpTNegd_4nCpuBcow",
-      "recent_video_count": 10
+      "recent_video_count": 12
     },
     {
       "name": "Fireship",
@@ -95,7 +95,7 @@
       "handle": "@TraversyMedia",
       "source_type": "Independent creator",
       "channel_id": "UC29ju8bIPH5as8OGnQzwJyA",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Web Dev Simplified",
@@ -125,7 +125,7 @@
       "handle": "@TechWorldwithNana",
       "source_type": "Independent creator",
       "channel_id": "UCdngmbVKX1Tgre699-XLlUA",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Hussein Nasser",
@@ -160,7 +160,7 @@
       "handle": "UCW5YeuERMmlnqo4oq8vwUpg",
       "source_type": "Additional curated source",
       "channel_id": "UCW5YeuERMmlnqo4oq8vwUpg",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "Academind",
@@ -195,7 +195,7 @@
       "handle": "UCxX9wt5FWQUAAz4UrysqK9A",
       "source_type": "Additional curated source",
       "channel_id": "UCxX9wt5FWQUAAz4UrysqK9A",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Amigoscode",
@@ -216,7 +216,7 @@
       "handle": "UCmEzz-dPBVrsy4ZluSsYHDg",
       "source_type": "Additional curated source",
       "channel_id": "UCmEzz-dPBVrsy4ZluSsYHDg",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Jack Herrington",
@@ -265,7 +265,7 @@
       "handle": "UCVhQ2NnY5Rskt6UjCUkJ_DA",
       "source_type": "Additional curated source",
       "channel_id": "UCVhQ2NnY5Rskt6UjCUkJ_DA",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "Corey Schafer",
@@ -356,10 +356,10 @@
       "handle": "UCNTVzV1InxHV-YR0fSajqPQ",
       "source_type": "Additional curated source",
       "channel_id": "UCNTVzV1InxHV-YR0fSajqPQ",
-      "recent_video_count": 1
+      "recent_video_count": 2
     }
   ],
-  "candidate_count": 163,
+  "candidate_count": 166,
   "results": [
     {
       "video_id": "_uakNjlJ718",
@@ -368,20 +368,9 @@
       "channel_title": "Fireship",
       "source_type": "Independent creator",
       "published_at": "2026-12-02T19:53:19Z",
-      "view_count": 1872589,
+      "view_count": 1928417,
       "duration_minutes": 5,
       "url": "https://www.youtube.com/watch?v=_uakNjlJ718"
-    },
-    {
-      "video_id": "-AUgb2HLYcU",
-      "title": "software engineering in 2026",
-      "channel_id": "UC_mYaQAE6-71rjSN6CeCA-g",
-      "channel_title": "NeetCode",
-      "source_type": "Additional curated source",
-      "published_at": "2026-11-30T13:08:21Z",
-      "view_count": 752010,
-      "duration_minutes": 16,
-      "url": "https://www.youtube.com/watch?v=-AUgb2HLYcU"
     },
     {
       "video_id": "2xupbb_ULxg",
@@ -390,7 +379,7 @@
       "channel_title": "Computerphile",
       "source_type": "Additional curated source",
       "published_at": "2026-12-03T13:09:31Z",
-      "view_count": 546752,
+      "view_count": 593751,
       "duration_minutes": 11,
       "url": "https://www.youtube.com/watch?v=2xupbb_ULxg"
     },
@@ -401,7 +390,7 @@
       "channel_title": "freeCodeCamp.org",
       "source_type": "Research institution",
       "published_at": "2026-12-03T13:42:36Z",
-      "view_count": 271674,
+      "view_count": 293359,
       "duration_minutes": 43,
       "url": "https://www.youtube.com/watch?v=5tigibIvyFo"
     },
@@ -412,7 +401,7 @@
       "channel_title": "Laravel",
       "source_type": "Official company",
       "published_at": "2026-12-01T18:56:28Z",
-      "view_count": 209090,
+      "view_count": 212890,
       "duration_minutes": 16,
       "url": "https://www.youtube.com/watch?v=9znOFW6Bvg4"
     },
@@ -423,20 +412,20 @@
       "channel_title": "Google for Developers",
       "source_type": "Official company",
       "published_at": "2026-12-03T17:13:55Z",
-      "view_count": 157014,
+      "view_count": 159646,
       "duration_minutes": 3,
       "url": "https://www.youtube.com/watch?v=aZBP6Ay8YX4"
     },
     {
-      "video_id": "IA6tr2Vq-3s",
-      "title": "7 agent orchestration patterns backed by research",
-      "channel_id": "UCxX9wt5FWQUAAz4UrysqK9A",
-      "channel_title": "CS Dojo",
+      "video_id": "J19Ye-l1oJ8",
+      "title": "what happened to coding?",
+      "channel_id": "UC_mYaQAE6-71rjSN6CeCA-g",
+      "channel_title": "NeetCode",
       "source_type": "Additional curated source",
-      "published_at": "2026-11-30T14:30:23Z",
-      "view_count": 128097,
-      "duration_minutes": 14,
-      "url": "https://www.youtube.com/watch?v=IA6tr2Vq-3s"
+      "published_at": "2026-12-07T14:30:33Z",
+      "view_count": 119879,
+      "duration_minutes": 16,
+      "url": "https://www.youtube.com/watch?v=J19Ye-l1oJ8"
     },
     {
       "video_id": "6-LdlFZfW9c",
@@ -445,7 +434,7 @@
       "channel_title": "AWS Developers",
       "source_type": "Official company",
       "published_at": "2026-12-01T18:50:23Z",
-      "view_count": 84228,
+      "view_count": 86341,
       "duration_minutes": 4,
       "url": "https://www.youtube.com/watch?v=6-LdlFZfW9c"
     },
@@ -456,20 +445,31 @@
       "channel_title": "Web Dev Simplified",
       "source_type": "Independent creator",
       "published_at": "2026-12-01T17:52:27Z",
-      "view_count": 72060,
+      "view_count": 79662,
       "duration_minutes": 36,
       "url": "https://www.youtube.com/watch?v=mUdAoSwJ8Uw"
     },
     {
-      "video_id": "sklpdYxZjdY",
-      "title": "Why Anthropic Switched From Python to Rust",
-      "channel_id": "UCSWj8mqQCcrcBlXPi4ThRDQ",
-      "channel_title": "KodeKloud",
+      "video_id": "nYNys8OVRGA",
+      "title": "The 3D CAD Revolution is here",
+      "channel_id": "UCyU5wkjgQYGRB0hIHMwm2Sg",
+      "channel_title": "Syntax",
       "source_type": "Additional curated source",
-      "published_at": "2026-11-30T12:36:09Z",
-      "view_count": 61038,
-      "duration_minutes": 3,
-      "url": "https://www.youtube.com/watch?v=sklpdYxZjdY"
+      "published_at": "2026-12-04T13:00:11Z",
+      "view_count": 77472,
+      "duration_minutes": 12,
+      "url": "https://www.youtube.com/watch?v=nYNys8OVRGA"
+    },
+    {
+      "video_id": "BRfArTPbVJA",
+      "title": "JetBrains Air in 4 Minutes: Run, Automate and Govern Coding Agents",
+      "channel_id": "UCGp4UBwpTNegd_4nCpuBcow",
+      "channel_title": "JetBrains",
+      "source_type": "Official company",
+      "published_at": "2026-12-01T11:09:37Z",
+      "view_count": 47230,
+      "duration_minutes": 4,
+      "url": "https://www.youtube.com/watch?v=BRfArTPbVJA"
     }
   ]
 }
