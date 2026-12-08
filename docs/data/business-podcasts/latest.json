@@ -1,7 +1,7 @@
 {
   "slug": "business-podcasts",
   "title": "Business podcasts",
-  "generated_at": "2026-12-07T22:11:21.812325Z",
+  "generated_at": "2026-12-08T20:57:48.496079Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,7 +11,7 @@
       "handle": "@TheDiaryOfACEO",
       "source_type": "Business podcast",
       "channel_id": "UCGq-a57w-aPwyi3pW7XLiHw",
-      "recent_video_count": 7
+      "recent_video_count": 6
     },
     {
       "name": "My First Million",
@@ -32,7 +32,7 @@
       "handle": "@allin",
       "source_type": "Business podcast",
       "channel_id": "UCESLZhusAkFfsNsApnjF_Cg",
-      "recent_video_count": 9
+      "recent_video_count": 8
     },
     {
       "name": "Guy Raz / How I Built This",
@@ -53,14 +53,14 @@
       "handle": "@LennysPodcast",
       "source_type": "Business podcast",
       "channel_id": "UC6t1O76G0jYXOAoYCm153dA",
-      "recent_video_count": 7
+      "recent_video_count": 5
     },
     {
       "name": "Masters of Scale",
       "handle": "@MastersofScale_",
       "source_type": "Business podcast",
       "channel_id": "UCiemDAS1bXMBTx3jIIOukFg",
-      "recent_video_count": 9
+      "recent_video_count": 8
     },
     {
       "name": "Invest Like The Best",
@@ -81,7 +81,7 @@
       "handle": "@startups",
       "source_type": "Business podcast",
       "channel_id": "UCkkhmBWfS7pILYIk0izkc3A",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "20VC with Harry Stebbings",
@@ -95,7 +95,7 @@
       "handle": "@a16z",
       "source_type": "Business podcast",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "recent_video_count": 6
+      "recent_video_count": 7
     },
     {
       "name": "The Prof G Pod – Scott Galloway",
@@ -109,14 +109,14 @@
       "handle": "@pivot",
       "source_type": "Business podcast",
       "channel_id": "UCBHGZpDF2fsqPIPi0pNyuTg",
-      "recent_video_count": 10
+      "recent_video_count": 9
     },
     {
       "name": "Tim Ferriss",
       "handle": "@timferriss",
       "source_type": "Business podcast",
       "channel_id": "UCznv7Vf9nBdJYvBagFdAHWw",
-      "recent_video_count": 5
+      "recent_video_count": 6
     },
     {
       "name": "Young and Profiting",
@@ -165,14 +165,14 @@
       "handle": "UCGLcx_fFZ3GlLXO5anHSm9w",
       "source_type": "Business podcast",
       "channel_id": "UCGLcx_fFZ3GlLXO5anHSm9w",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "The Iced Coffee Hour",
       "handle": "UCMSYZVlQmyG8_2MkIKzg0kw",
       "source_type": "Business podcast",
       "channel_id": "UCMSYZVlQmyG8_2MkIKzg0kw",
-      "recent_video_count": 11
+      "recent_video_count": 10
     },
     {
       "name": "The Money Mondays",
@@ -193,14 +193,14 @@
       "handle": "UCncFI0XEvTu7k4er6BgVN9g",
       "source_type": "Business podcast",
       "channel_id": "UCncFI0XEvTu7k4er6BgVN9g",
-      "recent_video_count": 10
+      "recent_video_count": 12
     },
     {
       "name": "Smart Passive Income",
       "handle": "UCcVgQ0ziCT3cIYSfs6uaHQg",
       "source_type": "Business podcast",
       "channel_id": "UCcVgQ0ziCT3cIYSfs6uaHQg",
-      "recent_video_count": 8
+      "recent_video_count": 7
     },
     {
       "name": "Entrepreneurs on Fire",
@@ -228,7 +228,7 @@
       "handle": "UCGtXqPiNV8YC0GMUzY-EUFg",
       "source_type": "Business podcast",
       "channel_id": "UCGtXqPiNV8YC0GMUzY-EUFg",
-      "recent_video_count": 5
+      "recent_video_count": 6
     },
     {
       "name": "Marketing School",
@@ -242,7 +242,7 @@
       "playlist_id": "PLi4pMG9s7WOnS3hwOBlrB1HHVI4D_NamE",
       "source_type": "Business podcast",
       "channel_id": "UCamLstJyCa-t5gfZegxsFMw",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Modern Wisdom",
@@ -298,7 +298,7 @@
       "playlist_id": "PLQHTakJAwGLMQxKVlKUVpC7aiYTZ2j2J9",
       "source_type": "Business podcast",
       "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "The Futur Podcast",
@@ -350,7 +350,7 @@
       "recent_video_count": 0
     }
   ],
-  "candidate_count": 256,
+  "candidate_count": 257,
   "results": [
     {
       "video_id": "H09zz0PMOIQ",
@@ -359,7 +359,7 @@
       "channel_title": "The Diary Of A CEO",
       "source_type": "Business podcast",
       "published_at": "2026-12-03T08:00:11Z",
-      "view_count": 4391246,
+      "view_count": 4819215,
       "duration_minutes": 118,
       "url": "https://www.youtube.com/watch?v=H09zz0PMOIQ"
     },
@@ -370,7 +370,7 @@
       "channel_title": "All-In Podcast",
       "source_type": "Business podcast",
       "published_at": "2026-12-05T00:38:03Z",
-      "view_count": 749396,
+      "view_count": 795097,
       "duration_minutes": 87,
       "url": "https://www.youtube.com/watch?v=JxMjFeuXS3w"
     },
@@ -381,7 +381,7 @@
       "channel_title": "Pivot with Kara Swisher and Scott Galloway",
       "source_type": "Business podcast",
       "published_at": "2026-12-04T14:00:26Z",
-      "view_count": 660050,
+      "view_count": 673358,
       "duration_minutes": 70,
       "url": "https://www.youtube.com/watch?v=2kRAjHstUOY"
     },
@@ -392,18 +392,18 @@
       "channel_title": "PBD Podcast",
       "source_type": "Business podcast",
       "published_at": "2026-12-02T21:52:48Z",
-      "view_count": 614761,
+      "view_count": 634059,
       "duration_minutes": 3,
       "url": "https://www.youtube.com/watch?v=B_oKh4L78JA"
     },
     {
       "video_id": "oXqDllZfe5g",
-      "title": "Sam Altman on Why The Future is Getting Harder to Predict",
+      "title": "OpenAI CEO on Where AI Takes Us Next",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
       "channel_title": "a16z",
       "source_type": "Business podcast",
       "published_at": "2026-12-06T16:13:59Z",
-      "view_count": 380336,
+      "view_count": 528338,
       "duration_minutes": 47,
       "url": "https://www.youtube.com/watch?v=oXqDllZfe5g"
     },
@@ -414,9 +414,31 @@
       "channel_title": "The Iced Coffee Hour",
       "source_type": "Business podcast",
       "published_at": "2026-12-03T20:00:24Z",
-      "view_count": 346270,
+      "view_count": 372302,
       "duration_minutes": 0,
       "url": "https://www.youtube.com/watch?v=ivPpTuECKB4"
+    },
+    {
+      "video_id": "Lrew77330hc",
+      "title": "Every Business Lesson That Made Me a Centi-Millionaire",
+      "channel_id": "UCUyDOdBWhC1MCxEjC46d-zw",
+      "channel_title": "Alex Hormozi",
+      "source_type": "Business podcast",
+      "published_at": "2026-12-06T20:00:23Z",
+      "view_count": 181755,
+      "duration_minutes": 45,
+      "url": "https://www.youtube.com/watch?v=Lrew77330hc"
+    },
+    {
+      "video_id": "nsHR8mtFp2c",
+      "title": "How the Try Guys Survived their Biggest Scandal",
+      "channel_id": "UCamLstJyCa-t5gfZegxsFMw",
+      "channel_title": "Colin and Samir",
+      "source_type": "Business podcast",
+      "published_at": "2026-12-07T14:00:22Z",
+      "view_count": 172900,
+      "duration_minutes": 107,
+      "url": "https://www.youtube.com/watch?v=nsHR8mtFp2c"
     },
     {
       "video_id": "snbEeXmKUTs",
@@ -425,7 +447,7 @@
       "channel_title": "The Prof G Pod – Scott Galloway",
       "source_type": "Business podcast",
       "published_at": "2026-12-03T21:00:28Z",
-      "view_count": 161352,
+      "view_count": 166398,
       "duration_minutes": 49,
       "url": "https://www.youtube.com/watch?v=snbEeXmKUTs"
     },
@@ -436,31 +458,9 @@
       "channel_title": "Tom Bilyeu",
       "source_type": "Business podcast",
       "published_at": "2026-12-03T14:00:19Z",
-      "view_count": 146830,
+      "view_count": 156630,
       "duration_minutes": 93,
       "url": "https://www.youtube.com/watch?v=PZI6svf4adI"
-    },
-    {
-      "video_id": "HmUQKXMM6Nk",
-      "title": "I copied Buffett's life for 27 years. Here's what I learned",
-      "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
-      "channel_title": "My First Million",
-      "source_type": "Business podcast",
-      "published_at": "2026-12-04T14:30:04Z",
-      "view_count": 137754,
-      "duration_minutes": 81,
-      "url": "https://www.youtube.com/watch?v=HmUQKXMM6Nk"
-    },
-    {
-      "video_id": "Lrew77330hc",
-      "title": "Give Me 45 Minutes, and I'll Make You Dangerous at Business",
-      "channel_id": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "channel_title": "Alex Hormozi",
-      "source_type": "Business podcast",
-      "published_at": "2026-12-06T20:00:23Z",
-      "view_count": 134480,
-      "duration_minutes": 45,
-      "url": "https://www.youtube.com/watch?v=Lrew77330hc"
     }
   ]
 }

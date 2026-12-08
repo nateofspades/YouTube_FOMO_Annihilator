@@ -1,7 +1,7 @@
 {
   "slug": "science-future-technology",
   "title": "Science and future technology",
-  "generated_at": "2026-12-07T22:11:21.812325Z",
+  "generated_at": "2026-12-08T20:57:48.496079Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,21 +11,21 @@
       "handle": "@kurzgesagt",
       "source_type": "Independent creator",
       "channel_id": "UCsXVk37bltHxD1rDPwtNM8Q",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "Veritasium",
       "handle": "@veritasium",
       "source_type": "Independent creator",
       "channel_id": "UCHnyfMqiRRG1u-2MsSQLbXA",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "PBS Space Time",
       "handle": "@pbsspacetime",
       "source_type": "Editorial/media",
       "channel_id": "UC7_gcs09iThXybpVgjHZ_7g",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "SmarterEveryDay",
@@ -39,14 +39,14 @@
       "handle": "@RealEngineering",
       "source_type": "Independent creator",
       "channel_id": "UCR1IuLEqb6UEA_zQ81kwXfg",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "Practical Engineering",
       "handle": "@PracticalEngineeringChannel",
       "source_type": "Independent creator",
       "channel_id": "UCMOqf8ab-42UUQIdVoKwjlQ",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Mark Rober",
@@ -60,7 +60,7 @@
       "handle": "@hacksmith",
       "source_type": "Official company",
       "channel_id": "UCjgpFI5dU-D1-kh9H1muoxQ",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Boston Dynamics",
@@ -74,21 +74,21 @@
       "handle": "@NASA",
       "source_type": "Government",
       "channel_id": "UCLA_DiR1FfKNvjuUpBHmylQ",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "European Space Agency",
       "handle": "@EuropeanSpaceAgency",
       "source_type": "Government",
       "channel_id": "UCIBaDdAbGlFDeS33shmlD0A",
-      "recent_video_count": 9
+      "recent_video_count": 8
     },
     {
       "name": "Cleo Abram",
       "handle": "@CleoAbram",
       "source_type": "Editorial/media",
       "channel_id": "UC415bOPUcGSamy543abLmRA",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "Undecided",
@@ -174,7 +174,7 @@
       "handle": "UCUHW94eEFW7hkUMVaZz4eDg",
       "source_type": "Additional curated source",
       "channel_id": "UCUHW94eEFW7hkUMVaZz4eDg",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "MinuteEarth",
@@ -202,7 +202,7 @@
       "handle": "UCEIwxahdLz7bap-VDs9h35A",
       "source_type": "Additional curated source",
       "channel_id": "UCEIwxahdLz7bap-VDs9h35A",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Technology Connections",
@@ -272,7 +272,7 @@
       "handle": "UC1yNl2E66ZzKApQdRuTQ4tw",
       "source_type": "Additional curated source",
       "channel_id": "UC1yNl2E66ZzKApQdRuTQ4tw",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "Anton Petrov",
@@ -286,21 +286,21 @@
       "handle": "UCYNbYGl89UUowy8oXkipC-Q",
       "source_type": "Additional curated source",
       "channel_id": "UCYNbYGl89UUowy8oXkipC-Q",
-      "recent_video_count": 6
+      "recent_video_count": 7
     },
     {
       "name": "Astrum",
       "handle": "UC-9b7aDP6ZN0coj9-xFnrtw",
       "source_type": "Additional curated source",
       "channel_id": "UC-9b7aDP6ZN0coj9-xFnrtw",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "StarTalk",
       "handle": "UCqoAEDirJPjEUFcF2FklnBA",
       "source_type": "Additional curated source",
       "channel_id": "UCqoAEDirJPjEUFcF2FklnBA",
-      "recent_video_count": 4
+      "recent_video_count": 2
     },
     {
       "name": "Fraser Cain",
@@ -314,14 +314,14 @@
       "handle": "UCYeF244yNGuFefuFKqxIAXw",
       "source_type": "Additional curated source",
       "channel_id": "UCYeF244yNGuFefuFKqxIAXw",
-      "recent_video_count": 7
+      "recent_video_count": 8
     },
     {
       "name": "New Scientist",
       "handle": "UCt5OA3LingpZBeEyPYmputQ",
       "source_type": "Additional curated source",
       "channel_id": "UCt5OA3LingpZBeEyPYmputQ",
-      "recent_video_count": 6
+      "recent_video_count": 8
     },
     {
       "name": "SpaceX",
@@ -342,7 +342,7 @@
       "handle": "UCxzC4EngIsMrPmbm6Nxvb-A",
       "source_type": "Additional curated source",
       "channel_id": "UCxzC4EngIsMrPmbm6Nxvb-A",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "Primal Space",
@@ -359,7 +359,7 @@
       "recent_video_count": 2
     }
   ],
-  "candidate_count": 103,
+  "candidate_count": 97,
   "results": [
     {
       "video_id": "_Jm620Z6wyo",
@@ -368,31 +368,20 @@
       "channel_title": "Kurzgesagt – In a Nutshell",
       "source_type": "Independent creator",
       "published_at": "2026-12-03T15:00:01Z",
-      "view_count": 6990002,
+      "view_count": 7605103,
       "duration_minutes": 6,
       "url": "https://www.youtube.com/watch?v=_Jm620Z6wyo"
     },
     {
-      "video_id": "FaxbxdI64UM",
-      "title": "We Can See Forces Now",
-      "channel_id": "UCEIwxahdLz7bap-VDs9h35A",
-      "channel_title": "Steve Mould",
-      "source_type": "Additional curated source",
-      "published_at": "2026-11-30T22:32:17Z",
-      "view_count": 2606703,
-      "duration_minutes": 14,
-      "url": "https://www.youtube.com/watch?v=FaxbxdI64UM"
-    },
-    {
-      "video_id": "AbNJtcEoqL8",
-      "title": "Runaway Truck Ramps Are Weird",
-      "channel_id": "UCMOqf8ab-42UUQIdVoKwjlQ",
-      "channel_title": "Practical Engineering",
+      "video_id": "A_5xGnBny0k",
+      "title": "Stealth is so much weirder than I thought...",
+      "channel_id": "UCHnyfMqiRRG1u-2MsSQLbXA",
+      "channel_title": "Veritasium",
       "source_type": "Independent creator",
-      "published_at": "2026-12-01T14:00:09Z",
-      "view_count": 2079748,
-      "duration_minutes": 18,
-      "url": "https://www.youtube.com/watch?v=AbNJtcEoqL8"
+      "published_at": "2026-12-07T16:43:48Z",
+      "view_count": 3547427,
+      "duration_minutes": 37,
+      "url": "https://www.youtube.com/watch?v=A_5xGnBny0k"
     },
     {
       "video_id": "-V_CUW6mZTQ",
@@ -401,31 +390,9 @@
       "channel_title": "ElectroBOOM",
       "source_type": "Additional curated source",
       "published_at": "2026-12-05T16:00:18Z",
-      "view_count": 1337745,
+      "view_count": 1535185,
       "duration_minutes": 15,
       "url": "https://www.youtube.com/watch?v=-V_CUW6mZTQ"
-    },
-    {
-      "video_id": "m098QCfId0w",
-      "title": "How Is Jonathan SO OLD?!",
-      "channel_id": "UC415bOPUcGSamy543abLmRA",
-      "channel_title": "Cleo Abram",
-      "source_type": "Editorial/media",
-      "published_at": "2026-12-01T15:10:01Z",
-      "view_count": 1333500,
-      "duration_minutes": 1,
-      "url": "https://www.youtube.com/watch?v=m098QCfId0w"
-    },
-    {
-      "video_id": "y5uNG-0_HpA",
-      "title": "The mystery behind one of the world’s deadliest diseases - Cella Wright",
-      "channel_id": "UCsooa4yRKGN_zEE8iknghZA",
-      "channel_title": "TED-Ed",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-03T16:01:10Z",
-      "view_count": 1025231,
-      "duration_minutes": 7,
-      "url": "https://www.youtube.com/watch?v=y5uNG-0_HpA"
     },
     {
       "video_id": "Lbnb_HZP9io",
@@ -434,7 +401,7 @@
       "channel_title": "NASA",
       "source_type": "Government",
       "published_at": "2026-12-03T20:59:53Z",
-      "view_count": 989646,
+      "view_count": 1153653,
       "duration_minutes": 63,
       "url": "https://www.youtube.com/watch?v=Lbnb_HZP9io"
     },
@@ -445,31 +412,64 @@
       "channel_title": "Real Engineering",
       "source_type": "Independent creator",
       "published_at": "2026-12-05T16:00:06Z",
-      "view_count": 988617,
+      "view_count": 1108593,
       "duration_minutes": 24,
       "url": "https://www.youtube.com/watch?v=_wpj-7r_Exs"
     },
     {
-      "video_id": "EAuscabJPAk",
-      "title": "Why do astronauts on the International Space Station float?",
-      "channel_id": "UCHnyfMqiRRG1u-2MsSQLbXA",
-      "channel_title": "Veritasium",
-      "source_type": "Independent creator",
-      "published_at": "2026-12-01T14:00:19Z",
-      "view_count": 938995,
-      "duration_minutes": 1,
-      "url": "https://www.youtube.com/watch?v=EAuscabJPAk"
+      "video_id": "y5uNG-0_HpA",
+      "title": "The mystery behind one of the world’s deadliest diseases - Cella Wright",
+      "channel_id": "UCsooa4yRKGN_zEE8iknghZA",
+      "channel_title": "TED-Ed",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-03T16:01:10Z",
+      "view_count": 1091226,
+      "duration_minutes": 7,
+      "url": "https://www.youtube.com/watch?v=y5uNG-0_HpA"
     },
     {
-      "video_id": "m69knyJKQbE",
-      "title": "Why have we never landed a spacecraft on Mercury?",
-      "channel_id": "UCqoAEDirJPjEUFcF2FklnBA",
-      "channel_title": "StarTalk",
+      "video_id": "d2jE022Zg6M",
+      "title": "How Old Are You On Each Planet?",
+      "channel_id": "UC415bOPUcGSamy543abLmRA",
+      "channel_title": "Cleo Abram",
+      "source_type": "Editorial/media",
+      "published_at": "2026-12-05T15:28:29Z",
+      "view_count": 1028874,
+      "duration_minutes": 1,
+      "url": "https://www.youtube.com/watch?v=d2jE022Zg6M"
+    },
+    {
+      "video_id": "JqVtNEQJQaY",
+      "title": "I Played Tug-of-War with a Shark... for Science",
+      "channel_id": "UCY1kMZp36IQSyNx_9h4mpCg",
+      "channel_title": "Mark Rober",
+      "source_type": "Independent creator",
+      "published_at": "2026-12-04T17:07:10Z",
+      "view_count": 812035,
+      "duration_minutes": 1,
+      "url": "https://www.youtube.com/watch?v=JqVtNEQJQaY"
+    },
+    {
+      "video_id": "ke460IeOaFg",
+      "title": "Gaia’s new map of our galaxy and its neighbours",
+      "channel_id": "UCIBaDdAbGlFDeS33shmlD0A",
+      "channel_title": "European Space Agency, ESA",
+      "source_type": "Government",
+      "published_at": "2026-12-02T09:00:25Z",
+      "view_count": 789447,
+      "duration_minutes": 4,
+      "url": "https://www.youtube.com/watch?v=ke460IeOaFg"
+    },
+    {
+      "video_id": "5PEISeitI50",
+      "title": "Gravity Was Just Used to Transmit a Message in Australia",
+      "channel_id": "UCciQ8wFcVoIIMi-lfu8-cjQ",
+      "channel_title": "Anton Petrov",
       "source_type": "Additional curated source",
-      "published_at": "2026-12-01T19:33:31Z",
-      "view_count": 914666,
-      "duration_minutes": 2,
-      "url": "https://www.youtube.com/watch?v=m69knyJKQbE"
+      "published_at": "2026-12-01T22:00:03Z",
+      "view_count": 570368,
+      "duration_minutes": 18,
+      "url": "https://www.youtube.com/watch?v=5PEISeitI50"
     }
   ]
 }

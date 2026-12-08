@@ -1,7 +1,7 @@
 {
   "slug": "emerging-businesses-startups",
   "title": "Emerging businesses and startups",
-  "generated_at": "2026-12-07T22:11:21.812325Z",
+  "generated_at": "2026-12-08T20:57:48.496079Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -25,7 +25,7 @@
       "handle": "@a16z",
       "source_type": "Venture capital",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "recent_video_count": 6
+      "recent_video_count": 7
     },
     {
       "name": "Sequoia Capital",
@@ -46,7 +46,7 @@
       "handle": "@LennysPodcast",
       "source_type": "Independent creator",
       "channel_id": "UC6t1O76G0jYXOAoYCm153dA",
-      "recent_video_count": 7
+      "recent_video_count": 5
     },
     {
       "name": "20VC",
@@ -67,7 +67,7 @@
       "handle": "@mastersofscale_",
       "source_type": "Editorial/media",
       "channel_id": "UCiemDAS1bXMBTx3jIIOukFg",
-      "recent_video_count": 9
+      "recent_video_count": 8
     },
     {
       "name": "My First Million",
@@ -144,7 +144,7 @@
       "handle": "@DavidSenra",
       "source_type": "Independent creator",
       "channel_id": "UCy2FPslt0LLPsIV0iukvHpQ",
-      "recent_video_count": 11
+      "recent_video_count": 7
     },
     {
       "name": "Starter Story",
@@ -158,14 +158,14 @@
       "handle": "UCPjNBjflYl0-HQtUvOx0Ibw",
       "source_type": "Additional curated source",
       "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
-      "recent_video_count": 10
+      "recent_video_count": 12
     },
     {
       "name": "TBPN",
       "handle": "UC-DRzaGnL_vtBUpCFH5M0tg",
       "source_type": "Additional curated source",
       "channel_id": "UC-DRzaGnL_vtBUpCFH5M0tg",
-      "recent_video_count": 20
+      "recent_video_count": 21
     },
     {
       "name": "The Logan Bartlett Show",
@@ -186,7 +186,7 @@
       "handle": "UCNFGSWVOdVWEe9XJNnfTdyQ",
       "source_type": "Additional curated source",
       "channel_id": "UCNFGSWVOdVWEe9XJNnfTdyQ",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "CNBC Make It",
@@ -228,7 +228,7 @@
       "handle": "UClebMzrpRNTWVfZXw2jfsSw",
       "source_type": "Additional curated source",
       "channel_id": "UClebMzrpRNTWVfZXw2jfsSw",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "500 Global",
@@ -249,7 +249,7 @@
       "handle": "UCwBTFE_6Bsb_EtmXlW2aTlg",
       "source_type": "Additional curated source",
       "channel_id": "UCwBTFE_6Bsb_EtmXlW2aTlg",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "General Catalyst",
@@ -350,7 +350,7 @@
       "recent_video_count": 7
     }
   ],
-  "candidate_count": 216,
+  "candidate_count": 214,
   "results": [
     {
       "video_id": "7jWv2pUEPwU",
@@ -359,18 +359,18 @@
       "channel_title": "CNBC Make It",
       "source_type": "Additional curated source",
       "published_at": "2026-12-05T15:00:36Z",
-      "view_count": 932407,
+      "view_count": 1068620,
       "duration_minutes": 10,
       "url": "https://www.youtube.com/watch?v=7jWv2pUEPwU"
     },
     {
       "video_id": "oXqDllZfe5g",
-      "title": "Sam Altman on Why The Future is Getting Harder to Predict",
+      "title": "OpenAI CEO on Where AI Takes Us Next",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
       "channel_title": "a16z",
       "source_type": "Venture capital",
       "published_at": "2026-12-06T16:13:59Z",
-      "view_count": 379430,
+      "view_count": 527693,
       "duration_minutes": 47,
       "url": "https://www.youtube.com/watch?v=oXqDllZfe5g"
     },
@@ -381,18 +381,18 @@
       "channel_title": "Codie Sanchez",
       "source_type": "Additional curated source",
       "published_at": "2026-12-04T18:00:05Z",
-      "view_count": 146674,
+      "view_count": 170918,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=7ZWqS8W6ehU"
     },
     {
       "video_id": "HmUQKXMM6Nk",
-      "title": "I copied Buffett's life for 27 years. Here's what I learned",
+      "title": "I copied Buffett's life for 27 years (here's what made me rich & happy)",
       "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
       "channel_title": "My First Million",
       "source_type": "Independent creator",
       "published_at": "2026-12-04T14:30:04Z",
-      "view_count": 137669,
+      "view_count": 156287,
       "duration_minutes": 81,
       "url": "https://www.youtube.com/watch?v=HmUQKXMM6Nk"
     },
@@ -403,9 +403,20 @@
       "channel_title": "Greg Isenberg",
       "source_type": "Additional curated source",
       "published_at": "2026-12-03T16:00:03Z",
-      "view_count": 90507,
+      "view_count": 94904,
       "duration_minutes": 47,
       "url": "https://www.youtube.com/watch?v=fEq_UxAnMVg"
+    },
+    {
+      "video_id": "8v0KLsoBuxA",
+      "title": "The brilliant scam of Lossless Audio",
+      "channel_id": "UC4bq21IPPbpu0Qrsl7LW0sw",
+      "channel_title": "Slidebean",
+      "source_type": "Official company",
+      "published_at": "2026-12-07T12:45:15Z",
+      "view_count": 89247,
+      "duration_minutes": 28,
+      "url": "https://www.youtube.com/watch?v=8v0KLsoBuxA"
     },
     {
       "video_id": "78uR65ljtUU",
@@ -414,7 +425,7 @@
       "channel_title": "Y Combinator",
       "source_type": "Accelerator",
       "published_at": "2026-12-02T17:45:54Z",
-      "view_count": 67089,
+      "view_count": 70983,
       "duration_minutes": 49,
       "url": "https://www.youtube.com/watch?v=78uR65ljtUU"
     },
@@ -425,7 +436,7 @@
       "channel_title": "Dan Martell",
       "source_type": "Additional curated source",
       "published_at": "2026-12-02T13:00:16Z",
-      "view_count": 66900,
+      "view_count": 70140,
       "duration_minutes": 28,
       "url": "https://www.youtube.com/watch?v=71sy24VxYDA"
     },
@@ -436,20 +447,9 @@
       "channel_title": "David Senra",
       "source_type": "Independent creator",
       "published_at": "2026-12-02T13:00:12Z",
-      "view_count": 63636,
+      "view_count": 67885,
       "duration_minutes": 60,
       "url": "https://www.youtube.com/watch?v=nhFOmdl9X60"
-    },
-    {
-      "video_id": "L4PNGmOav7U",
-      "title": "Sacks Questions Anthropic's Approach to AI Safety",
-      "channel_id": "UCrM7B7SL_g1edFOnmj-SDKg",
-      "channel_title": "Bloomberg Tech",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-01T19:01:56Z",
-      "view_count": 49341,
-      "duration_minutes": 16,
-      "url": "https://www.youtube.com/watch?v=L4PNGmOav7U"
     },
     {
       "video_id": "_QlLLz8TbzQ",
@@ -458,7 +458,7 @@
       "channel_title": "Starter Story",
       "source_type": "Additional curated source",
       "published_at": "2026-12-06T18:00:30Z",
-      "view_count": 46147,
+      "view_count": 62670,
       "duration_minutes": 24,
       "url": "https://www.youtube.com/watch?v=_QlLLz8TbzQ"
     }
