@@ -1,7 +1,7 @@
 {
   "slug": "software-developer-tools",
   "title": "Software and developer tools",
-  "generated_at": "2026-12-08T20:57:48.496079Z",
+  "generated_at": "2026-12-09T23:44:17.591156Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -18,7 +18,7 @@
       "handle": "@GoogleDevelopers",
       "source_type": "Official company",
       "channel_id": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "Microsoft Developer",
@@ -32,21 +32,21 @@
       "handle": "@awsdevelopers",
       "source_type": "Official company",
       "channel_id": "UCT-nPlVzJI-ccQXlxjSvJmw",
-      "recent_video_count": 5
+      "recent_video_count": 2
     },
     {
       "name": "Google Cloud Tech",
       "handle": "@googlecloudtech",
       "source_type": "Official company",
       "channel_id": "UCJS9pqu9BzkAMNTmzNMNhvg",
-      "recent_video_count": 9
+      "recent_video_count": 12
     },
     {
       "name": "Cloudflare",
       "handle": "UCgv3xMy6kECn0boYP9d2o-g",
       "source_type": "Official company",
       "channel_id": "UCgv3xMy6kECn0boYP9d2o-g",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Docker",
@@ -60,7 +60,7 @@
       "handle": "@cncf",
       "source_type": "Research institution",
       "channel_id": "UCvqbFHwN-nwalWPjPUKpvTA",
-      "recent_video_count": 29
+      "recent_video_count": 6
     },
     {
       "name": "GitLab",
@@ -88,14 +88,14 @@
       "handle": "@freecodecamp",
       "source_type": "Research institution",
       "channel_id": "UC8butISFwT-Wl7EV0hUK0BQ",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "Traversy Media",
       "handle": "@TraversyMedia",
       "source_type": "Independent creator",
       "channel_id": "UC29ju8bIPH5as8OGnQzwJyA",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "Web Dev Simplified",
@@ -146,7 +146,7 @@
       "handle": "@LaravelPHP",
       "source_type": "Official company",
       "channel_id": "UCfO2GiQwb-cwJTb1CuRSkwg",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "Programming with Mosh",
@@ -160,7 +160,7 @@
       "handle": "UCW5YeuERMmlnqo4oq8vwUpg",
       "source_type": "Additional curated source",
       "channel_id": "UCW5YeuERMmlnqo4oq8vwUpg",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Academind",
@@ -174,7 +174,7 @@
       "handle": "UCJZv4d5rbIKd4QHMPkcABCw",
       "source_type": "Additional curated source",
       "channel_id": "UCJZv4d5rbIKd4QHMPkcABCw",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "The Coding Train",
@@ -265,7 +265,7 @@
       "handle": "UCVhQ2NnY5Rskt6UjCUkJ_DA",
       "source_type": "Additional curated source",
       "channel_id": "UCVhQ2NnY5Rskt6UjCUkJ_DA",
-      "recent_video_count": 6
+      "recent_video_count": 7
     },
     {
       "name": "Corey Schafer",
@@ -286,7 +286,7 @@
       "handle": "UCSWj8mqQCcrcBlXPi4ThRDQ",
       "source_type": "Additional curated source",
       "channel_id": "UCSWj8mqQCcrcBlXPi4ThRDQ",
-      "recent_video_count": 9
+      "recent_video_count": 11
     },
     {
       "name": "Bret Fisher Docker and DevOps",
@@ -321,14 +321,14 @@
       "handle": "UCRPMAqdtSgd0Ipeef7iFsKw",
       "source_type": "Additional curated source",
       "channel_id": "UCRPMAqdtSgd0Ipeef7iFsKw",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "CodeOpinion",
       "handle": "UC3RKA4vunFAfrfxiJhPEplw",
       "source_type": "Additional curated source",
       "channel_id": "UC3RKA4vunFAfrfxiJhPEplw",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "Computerphile",
@@ -359,18 +359,18 @@
       "recent_video_count": 2
     }
   ],
-  "candidate_count": 123,
+  "candidate_count": 104,
   "results": [
     {
-      "video_id": "_uakNjlJ718",
-      "title": "Did AI just crack the 49 year old math that secures the internet?",
+      "video_id": "jB7dhzsucMs",
+      "title": "I tried Amazon's new open-weight model... can it beat China?",
       "channel_id": "UCsBjURrPoezykLs9EqgamOA",
       "channel_title": "Fireship",
       "source_type": "Independent creator",
-      "published_at": "2026-12-02T19:53:19Z",
-      "view_count": 1946554,
-      "duration_minutes": 5,
-      "url": "https://www.youtube.com/watch?v=_uakNjlJ718"
+      "published_at": "2026-12-04T16:48:06Z",
+      "view_count": 1354745,
+      "duration_minutes": 6,
+      "url": "https://www.youtube.com/watch?v=jB7dhzsucMs"
     },
     {
       "video_id": "2xupbb_ULxg",
@@ -379,7 +379,7 @@
       "channel_title": "Computerphile",
       "source_type": "Additional curated source",
       "published_at": "2026-12-03T13:09:31Z",
-      "view_count": 620266,
+      "view_count": 646046,
       "duration_minutes": 11,
       "url": "https://www.youtube.com/watch?v=2xupbb_ULxg"
     },
@@ -390,7 +390,7 @@
       "channel_title": "freeCodeCamp.org",
       "source_type": "Research institution",
       "published_at": "2026-12-03T13:42:36Z",
-      "view_count": 305507,
+      "view_count": 317283,
       "duration_minutes": 43,
       "url": "https://www.youtube.com/watch?v=5tigibIvyFo"
     },
@@ -401,7 +401,7 @@
       "channel_title": "NeetCode",
       "source_type": "Additional curated source",
       "published_at": "2026-12-07T14:30:33Z",
-      "view_count": 185394,
+      "view_count": 207106,
       "duration_minutes": 16,
       "url": "https://www.youtube.com/watch?v=J19Ye-l1oJ8"
     },
@@ -412,20 +412,9 @@
       "channel_title": "Google for Developers",
       "source_type": "Official company",
       "published_at": "2026-12-03T17:13:55Z",
-      "view_count": 161434,
+      "view_count": 163055,
       "duration_minutes": 3,
       "url": "https://www.youtube.com/watch?v=aZBP6Ay8YX4"
-    },
-    {
-      "video_id": "nYNys8OVRGA",
-      "title": "The 3D CAD Revolution is here",
-      "channel_id": "UCyU5wkjgQYGRB0hIHMwm2Sg",
-      "channel_title": "Syntax",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-04T13:00:11Z",
-      "view_count": 91676,
-      "duration_minutes": 12,
-      "url": "https://www.youtube.com/watch?v=nYNys8OVRGA"
     },
     {
       "video_id": "mTIDtdR4ap4",
@@ -434,20 +423,20 @@
       "channel_title": "KodeKloud",
       "source_type": "Additional curated source",
       "published_at": "2026-12-07T12:54:05Z",
-      "view_count": 81703,
+      "view_count": 106117,
       "duration_minutes": 3,
       "url": "https://www.youtube.com/watch?v=mTIDtdR4ap4"
     },
     {
-      "video_id": "RwSXwlyuIpI",
-      "title": "5 Software Design Concepts Every (Vibe) Coder Needs to Know",
-      "channel_id": "UCVhQ2NnY5Rskt6UjCUkJ_DA",
-      "channel_title": "ArjanCodes",
+      "video_id": "nYNys8OVRGA",
+      "title": "The 3D CAD Revolution is here",
+      "channel_id": "UCyU5wkjgQYGRB0hIHMwm2Sg",
+      "channel_title": "Syntax",
       "source_type": "Additional curated source",
-      "published_at": "2026-12-04T16:00:11Z",
-      "view_count": 47997,
-      "duration_minutes": 15,
-      "url": "https://www.youtube.com/watch?v=RwSXwlyuIpI"
+      "published_at": "2026-12-04T13:00:11Z",
+      "view_count": 103742,
+      "duration_minutes": 12,
+      "url": "https://www.youtube.com/watch?v=nYNys8OVRGA"
     },
     {
       "video_id": "NIKtJEBvVUg",
@@ -456,9 +445,20 @@
       "channel_title": "Amigoscode",
       "source_type": "Additional curated source",
       "published_at": "2026-12-07T15:00:35Z",
-      "view_count": 45618,
+      "view_count": 60261,
       "duration_minutes": 14,
       "url": "https://www.youtube.com/watch?v=NIKtJEBvVUg"
+    },
+    {
+      "video_id": "RwSXwlyuIpI",
+      "title": "5 Software Design Concepts Every (Vibe) Coder Needs to Know",
+      "channel_id": "UCVhQ2NnY5Rskt6UjCUkJ_DA",
+      "channel_title": "ArjanCodes",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-04T16:00:11Z",
+      "view_count": 51547,
+      "duration_minutes": 15,
+      "url": "https://www.youtube.com/watch?v=RwSXwlyuIpI"
     },
     {
       "video_id": "0eLu2t8OrtY",
@@ -467,7 +467,7 @@
       "channel_title": "Traversy Media",
       "source_type": "Independent creator",
       "published_at": "2026-12-07T15:43:26Z",
-      "view_count": 27700,
+      "view_count": 37937,
       "duration_minutes": 34,
       "url": "https://www.youtube.com/watch?v=0eLu2t8OrtY"
     }

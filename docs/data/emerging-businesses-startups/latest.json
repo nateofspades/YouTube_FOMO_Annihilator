@@ -1,7 +1,7 @@
 {
   "slug": "emerging-businesses-startups",
   "title": "Emerging businesses and startups",
-  "generated_at": "2026-12-08T20:57:48.496079Z",
+  "generated_at": "2026-12-09T23:44:17.591156Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -25,7 +25,7 @@
       "handle": "@a16z",
       "source_type": "Venture capital",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "recent_video_count": 7
+      "recent_video_count": 9
     },
     {
       "name": "Sequoia Capital",
@@ -46,7 +46,7 @@
       "handle": "@LennysPodcast",
       "source_type": "Independent creator",
       "channel_id": "UC6t1O76G0jYXOAoYCm153dA",
-      "recent_video_count": 5
+      "recent_video_count": 7
     },
     {
       "name": "20VC",
@@ -67,14 +67,14 @@
       "handle": "@mastersofscale_",
       "source_type": "Editorial/media",
       "channel_id": "UCiemDAS1bXMBTx3jIIOukFg",
-      "recent_video_count": 8
+      "recent_video_count": 9
     },
     {
       "name": "My First Million",
       "handle": "@myfirstmillionpod",
       "source_type": "Independent creator",
       "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
-      "recent_video_count": 8
+      "recent_video_count": 10
     },
     {
       "name": "MicroConf",
@@ -130,7 +130,7 @@
       "handle": "UC6hlQ0x6kPbAGjYkoz53cvA",
       "source_type": "Official company",
       "channel_id": "UC6hlQ0x6kPbAGjYkoz53cvA",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "Startup Grind",
@@ -158,14 +158,14 @@
       "handle": "UCPjNBjflYl0-HQtUvOx0Ibw",
       "source_type": "Additional curated source",
       "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
-      "recent_video_count": 12
+      "recent_video_count": 17
     },
     {
       "name": "TBPN",
       "handle": "UC-DRzaGnL_vtBUpCFH5M0tg",
       "source_type": "Additional curated source",
       "channel_id": "UC-DRzaGnL_vtBUpCFH5M0tg",
-      "recent_video_count": 21
+      "recent_video_count": 22
     },
     {
       "name": "The Logan Bartlett Show",
@@ -193,14 +193,14 @@
       "handle": "UCH5_L3ytGbBziX0CLuYdQ1Q",
       "source_type": "Additional curated source",
       "channel_id": "UCH5_L3ytGbBziX0CLuYdQ1Q",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "Bloomberg Technology",
       "handle": "UCrM7B7SL_g1edFOnmj-SDKg",
       "source_type": "Additional curated source",
       "channel_id": "UCrM7B7SL_g1edFOnmj-SDKg",
-      "recent_video_count": 50
+      "recent_video_count": 49
     },
     {
       "name": "PitchBook",
@@ -228,14 +228,14 @@
       "handle": "UClebMzrpRNTWVfZXw2jfsSw",
       "source_type": "Additional curated source",
       "channel_id": "UClebMzrpRNTWVfZXw2jfsSw",
-      "recent_video_count": 2
+      "recent_video_count": 4
     },
     {
       "name": "500 Global",
       "handle": "UCsFOY-wGT9IOC4Okrq6UBfA",
       "source_type": "Additional curated source",
       "channel_id": "UCsFOY-wGT9IOC4Okrq6UBfA",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "First Round Capital",
@@ -249,7 +249,7 @@
       "handle": "UCwBTFE_6Bsb_EtmXlW2aTlg",
       "source_type": "Additional curated source",
       "channel_id": "UCwBTFE_6Bsb_EtmXlW2aTlg",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "General Catalyst",
@@ -277,14 +277,14 @@
       "handle": "UCZ7x7yDBbEFCGztD8BYvRhA",
       "source_type": "Additional curated source",
       "channel_id": "UCZ7x7yDBbEFCGztD8BYvRhA",
-      "recent_video_count": 0
+      "recent_video_count": 2
     },
     {
       "name": "Insight Partners",
       "handle": "UC7xNlG4PokgWJe8hd2kS-Kg",
       "source_type": "Additional curated source",
       "channel_id": "UC7xNlG4PokgWJe8hd2kS-Kg",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Product Hunt",
@@ -340,7 +340,7 @@
       "handle": "UCA-mWX9CvCTVFWRMb9bKc9w",
       "source_type": "Additional curated source",
       "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-      "recent_video_count": 15
+      "recent_video_count": 14
     },
     {
       "name": "Codie Sanchez",
@@ -350,7 +350,7 @@
       "recent_video_count": 7
     }
   ],
-  "candidate_count": 214,
+  "candidate_count": 230,
   "results": [
     {
       "video_id": "7jWv2pUEPwU",
@@ -359,7 +359,7 @@
       "channel_title": "CNBC Make It",
       "source_type": "Additional curated source",
       "published_at": "2026-12-05T15:00:36Z",
-      "view_count": 1068620,
+      "view_count": 1162542,
       "duration_minutes": 10,
       "url": "https://www.youtube.com/watch?v=7jWv2pUEPwU"
     },
@@ -370,42 +370,31 @@
       "channel_title": "a16z",
       "source_type": "Venture capital",
       "published_at": "2026-12-06T16:13:59Z",
-      "view_count": 527693,
+      "view_count": 641013,
       "duration_minutes": 47,
       "url": "https://www.youtube.com/watch?v=oXqDllZfe5g"
     },
     {
-      "video_id": "7ZWqS8W6ehU",
-      "title": "How COPYING An App Made $130 Million",
-      "channel_id": "UC5fI3kxC-ewZ6ZXEYgznM7g",
-      "channel_title": "Codie Sanchez",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-04T18:00:05Z",
-      "view_count": 170918,
-      "duration_minutes": 1,
-      "url": "https://www.youtube.com/watch?v=7ZWqS8W6ehU"
-    },
-    {
-      "video_id": "HmUQKXMM6Nk",
-      "title": "I copied Buffett's life for 27 years (here's what made me rich & happy)",
+      "video_id": "9LOdZHkd2IY",
+      "title": "The Side of Warren Buffett You Never Heard Of",
       "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
       "channel_title": "My First Million",
       "source_type": "Independent creator",
-      "published_at": "2026-12-04T14:30:04Z",
-      "view_count": 156287,
-      "duration_minutes": 81,
-      "url": "https://www.youtube.com/watch?v=HmUQKXMM6Nk"
+      "published_at": "2026-12-08T00:48:54Z",
+      "view_count": 328877,
+      "duration_minutes": 1,
+      "url": "https://www.youtube.com/watch?v=9LOdZHkd2IY"
     },
     {
-      "video_id": "fEq_UxAnMVg",
-      "title": "Voice AI is getting too good",
-      "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
-      "channel_title": "Greg Isenberg",
+      "video_id": "_k3mY2g0cEs",
+      "title": "Everything I Learned from Being Around the Top 0.01%",
+      "channel_id": "UC5fI3kxC-ewZ6ZXEYgznM7g",
+      "channel_title": "Codie Sanchez",
       "source_type": "Additional curated source",
-      "published_at": "2026-12-03T16:00:03Z",
-      "view_count": 94904,
-      "duration_minutes": 47,
-      "url": "https://www.youtube.com/watch?v=fEq_UxAnMVg"
+      "published_at": "2026-12-06T16:15:03Z",
+      "view_count": 209452,
+      "duration_minutes": 23,
+      "url": "https://www.youtube.com/watch?v=_k3mY2g0cEs"
     },
     {
       "video_id": "8v0KLsoBuxA",
@@ -414,42 +403,42 @@
       "channel_title": "Slidebean",
       "source_type": "Official company",
       "published_at": "2026-12-07T12:45:15Z",
-      "view_count": 89247,
+      "view_count": 118612,
       "duration_minutes": 28,
       "url": "https://www.youtube.com/watch?v=8v0KLsoBuxA"
     },
     {
-      "video_id": "78uR65ljtUU",
-      "title": "He Helped Build Grok. Now He’s Betting Against the Labs.",
+      "video_id": "l_gWvQ-BBCw",
+      "title": "DOJ Says Chinese CEO Diverted Nvidia Chips to China",
+      "channel_id": "UCrM7B7SL_g1edFOnmj-SDKg",
+      "channel_title": "Bloomberg Tech",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-08T17:00:09Z",
+      "view_count": 110837,
+      "duration_minutes": 6,
+      "url": "https://www.youtube.com/watch?v=l_gWvQ-BBCw"
+    },
+    {
+      "video_id": "fEq_UxAnMVg",
+      "title": "Voice AI is getting too good",
+      "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
+      "channel_title": "Greg Isenberg",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-03T16:00:03Z",
+      "view_count": 98623,
+      "duration_minutes": 47,
+      "url": "https://www.youtube.com/watch?v=fEq_UxAnMVg"
+    },
+    {
+      "video_id": "JPt21ArQ8Ec",
+      "title": "Robotics Hype vs. Reality | YC Paper Club",
       "channel_id": "UCcefcZRL2oaA_uBNeo5UOWg",
       "channel_title": "Y Combinator",
       "source_type": "Accelerator",
-      "published_at": "2026-12-02T17:45:54Z",
-      "view_count": 70983,
-      "duration_minutes": 49,
-      "url": "https://www.youtube.com/watch?v=78uR65ljtUU"
-    },
-    {
-      "video_id": "71sy24VxYDA",
-      "title": "If you only watch one business video, make it this one",
-      "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-      "channel_title": "Dan Martell",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-02T13:00:16Z",
-      "view_count": 70140,
-      "duration_minutes": 28,
-      "url": "https://www.youtube.com/watch?v=71sy24VxYDA"
-    },
-    {
-      "video_id": "nhFOmdl9X60",
-      "title": "Building a $10B AI Startup In Less Than A Year | Noah Shinn, Instinct",
-      "channel_id": "UCy2FPslt0LLPsIV0iukvHpQ",
-      "channel_title": "David Senra",
-      "source_type": "Independent creator",
-      "published_at": "2026-12-02T13:00:12Z",
-      "view_count": 67885,
-      "duration_minutes": 60,
-      "url": "https://www.youtube.com/watch?v=nhFOmdl9X60"
+      "published_at": "2026-12-07T15:00:29Z",
+      "view_count": 97733,
+      "duration_minutes": 64,
+      "url": "https://www.youtube.com/watch?v=JPt21ArQ8Ec"
     },
     {
       "video_id": "_QlLLz8TbzQ",
@@ -458,9 +447,20 @@
       "channel_title": "Starter Story",
       "source_type": "Additional curated source",
       "published_at": "2026-12-06T18:00:30Z",
-      "view_count": 62670,
+      "view_count": 77549,
       "duration_minutes": 24,
       "url": "https://www.youtube.com/watch?v=_QlLLz8TbzQ"
+    },
+    {
+      "video_id": "PJl4T1vZ-nI",
+      "title": "Why No Good Engineer Wants to Work at Meta | The Elon Musk No One Gets to See | Steve Jurvetson",
+      "channel_id": "UCf0PBRjhf0rF8fWBIxTuoWA",
+      "channel_title": "20VC with Harry Stebbings",
+      "source_type": "Venture capital",
+      "published_at": "2026-12-07T14:59:21Z",
+      "view_count": 62989,
+      "duration_minutes": 91,
+      "url": "https://www.youtube.com/watch?v=PJl4T1vZ-nI"
     }
   ]
 }

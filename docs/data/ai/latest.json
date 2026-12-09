@@ -1,7 +1,7 @@
 {
   "slug": "ai",
   "title": "AI news",
-  "generated_at": "2026-12-08T20:57:48.496079Z",
+  "generated_at": "2026-12-09T23:44:17.591156Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 2,
@@ -18,14 +18,14 @@
       "handle": "@mreflow",
       "source_type": "AI-focused channel",
       "channel_id": "UChpleBmo18P08aKCIgti38g",
-      "recent_video_count": 4
+      "recent_video_count": 6
     },
     {
       "name": "TheAIGRID",
       "handle": "@TheAiGrid",
       "source_type": "AI-focused channel",
       "channel_id": "UCbY9xX3_jW5c2fjlZVBI4cg",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "WorldofAI",
@@ -46,7 +46,7 @@
       "handle": "@aiadvantage",
       "source_type": "AI-focused channel",
       "channel_id": "UCHhYXsLBEVVnbvsq57n1MTQ",
-      "recent_video_count": 14
+      "recent_video_count": 8
     },
     {
       "name": "Aitrepreneur",
@@ -60,7 +60,7 @@
       "handle": "@TwoMinutePapers",
       "source_type": "AI-focused channel",
       "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "Google DeepMind",
@@ -74,7 +74,7 @@
       "handle": "@openai",
       "source_type": "AI-focused channel",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "recent_video_count": 41
+      "recent_video_count": 32
     },
     {
       "name": "Anthropic",
@@ -95,14 +95,14 @@
       "handle": "UCqcbQf6yw5KzRoDDcZ_wBSw",
       "source_type": "AI-focused channel",
       "channel_id": "UCqcbQf6yw5KzRoDDcZ_wBSw",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "The AI Daily Brief",
       "handle": "UCKelCK4ZaO6HeEI1KQjqzWA",
       "source_type": "AI-focused channel",
       "channel_id": "UCKelCK4ZaO6HeEI1KQjqzWA",
-      "recent_video_count": 7
+      "recent_video_count": 6
     },
     {
       "name": "Nate B Jones",
@@ -116,7 +116,7 @@
       "handle": "UCIgnGlGkVRhd4qNFcEwLL4A",
       "source_type": "AI-focused channel",
       "channel_id": "UCIgnGlGkVRhd4qNFcEwLL4A",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Skill Leap AI",
@@ -144,7 +144,7 @@
       "handle": "UCKWaEZ-_VweaEx1j62do_vQ",
       "source_type": "AI-focused channel",
       "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
-      "recent_video_count": 8
+      "recent_video_count": 7
     },
     {
       "name": "Theo - t3.gg",
@@ -172,7 +172,7 @@
       "handle": "UCeeFfhMcJa1kjtfZAGskOCA",
       "source_type": "AI-focused channel",
       "channel_id": "UCeeFfhMcJa1kjtfZAGskOCA",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "CNET",
@@ -193,14 +193,14 @@
       "handle": "UCrM7B7SL_g1edFOnmj-SDKg",
       "source_type": "AI-focused channel",
       "channel_id": "UCrM7B7SL_g1edFOnmj-SDKg",
-      "recent_video_count": 50
+      "recent_video_count": 49
     },
     {
       "name": "CNBC Television",
       "handle": "UCrp_UI8XtuYfpiqluWLD7Lw",
       "source_type": "AI-focused channel",
       "channel_id": "UCrp_UI8XtuYfpiqluWLD7Lw",
-      "recent_video_count": 228
+      "recent_video_count": 218
     },
     {
       "name": "TechCrunch",
@@ -221,7 +221,7 @@
       "handle": "UCFQDtftsHGzSh1-TReNT4lA",
       "source_type": "AI-focused channel",
       "channel_id": "UCFQDtftsHGzSh1-TReNT4lA",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "The Rundown AI",
@@ -242,14 +242,14 @@
       "handle": "UCUzGQrN-lyyc0BWTYoJM_Sg",
       "source_type": "AI-focused channel",
       "channel_id": "UCUzGQrN-lyyc0BWTYoJM_Sg",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Dr Alan D. Thompson",
       "handle": "UC00DrQVoCf9Liv4D0KV0rGw",
       "source_type": "AI-focused channel",
       "channel_id": "UC00DrQVoCf9Liv4D0KV0rGw",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Yannic Kilcher",
@@ -277,7 +277,7 @@
       "handle": "UCHuiy8bXnmK5nisYHUd1J5g",
       "source_type": "AI-focused channel",
       "channel_id": "UCHuiy8bXnmK5nisYHUd1J5g",
-      "recent_video_count": 14
+      "recent_video_count": 15
     },
     {
       "name": "Microsoft",
@@ -312,7 +312,7 @@
       "handle": "UCYqxnCFtaC4-iC_bwt2bRLg",
       "source_type": "AI-focused channel",
       "channel_id": "UCYqxnCFtaC4-iC_bwt2bRLg",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "Stability AI",
@@ -333,7 +333,7 @@
       "handle": "UCLKPca3kwwd-B59HNr-_lvA",
       "source_type": "AI-focused channel",
       "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
-      "recent_video_count": 19
+      "recent_video_count": 20
     },
     {
       "name": "David Shapiro",
@@ -350,29 +350,18 @@
       "recent_video_count": 6
     }
   ],
-  "candidate_count": 537,
+  "candidate_count": 512,
   "results": [
     {
-      "video_id": "RqZM1E16sDc",
-      "title": "NVIDIA GTC Washington, D.C. 2026: Spotlight Sessions | Live",
-      "channel_id": "UCHuiy8bXnmK5nisYHUd1J5g",
-      "channel_title": "NVIDIA",
-      "source_type": "AI-focused channel",
-      "published_at": "2026-12-01T22:30:34Z",
-      "view_count": 22842291,
-      "duration_minutes": 203,
-      "url": "https://www.youtube.com/watch?v=RqZM1E16sDc"
-    },
-    {
-      "video_id": "_uakNjlJ718",
-      "title": "Did AI just crack the 49 year old math that secures the internet?",
+      "video_id": "jB7dhzsucMs",
+      "title": "I tried Amazon's new open-weight model... can it beat China?",
       "channel_id": "UCsBjURrPoezykLs9EqgamOA",
       "channel_title": "Fireship",
       "source_type": "AI-focused channel",
-      "published_at": "2026-12-02T19:53:19Z",
-      "view_count": 1946554,
-      "duration_minutes": 5,
-      "url": "https://www.youtube.com/watch?v=_uakNjlJ718"
+      "published_at": "2026-12-04T16:48:06Z",
+      "view_count": 1354745,
+      "duration_minutes": 6,
+      "url": "https://www.youtube.com/watch?v=jB7dhzsucMs"
     },
     {
       "video_id": "ra2AqnezNcY",
@@ -381,7 +370,7 @@
       "channel_title": "CNET",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-03T21:11:27Z",
-      "view_count": 1038071,
+      "view_count": 1050210,
       "duration_minutes": 20,
       "url": "https://www.youtube.com/watch?v=ra2AqnezNcY"
     },
@@ -392,7 +381,7 @@
       "channel_title": "OpenAI",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-04T02:50:04Z",
-      "view_count": 746504,
+      "view_count": 751540,
       "duration_minutes": 3,
       "url": "https://www.youtube.com/watch?v=87DwPZhcdTQ"
     },
@@ -403,7 +392,7 @@
       "channel_title": "TechLinked",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-05T01:57:32Z",
-      "view_count": 510414,
+      "view_count": 520947,
       "duration_minutes": 11,
       "url": "https://www.youtube.com/watch?v=LNDYaNO69EU"
     },
@@ -414,7 +403,7 @@
       "channel_title": "IBM Technology",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-03T12:00:38Z",
-      "view_count": 458811,
+      "view_count": 513481,
       "duration_minutes": 12,
       "url": "https://www.youtube.com/watch?v=q90cWKfItQU"
     },
@@ -425,7 +414,7 @@
       "channel_title": "CNBC Television",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-03T13:40:25Z",
-      "view_count": 409070,
+      "view_count": 413843,
       "duration_minutes": 7,
       "url": "https://www.youtube.com/watch?v=Sdwtz6RMoao"
     },
@@ -436,31 +425,42 @@
       "channel_title": "Google DeepMind",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-03T18:09:58Z",
-      "view_count": 360156,
+      "view_count": 407785,
       "duration_minutes": 51,
       "url": "https://www.youtube.com/watch?v=XIuZWuY_MB0"
     },
     {
-      "video_id": "aeN8TrR-kdw",
-      "title": "New AI breakthrough changes everything (Plato’s Key)",
-      "channel_id": "UCIgnGlGkVRhd4qNFcEwLL4A",
-      "channel_title": "AI Search",
+      "video_id": "u-T9f3k7xoI",
+      "title": "AI JUST broke reality...",
+      "channel_id": "UCqcbQf6yw5KzRoDDcZ_wBSw",
+      "channel_title": "Wes Roth",
       "source_type": "AI-focused channel",
-      "published_at": "2026-12-02T03:16:36Z",
-      "view_count": 298275,
-      "duration_minutes": 18,
-      "url": "https://www.youtube.com/watch?v=aeN8TrR-kdw"
+      "published_at": "2026-12-09T01:22:46Z",
+      "view_count": 337519,
+      "duration_minutes": 19,
+      "url": "https://www.youtube.com/watch?v=u-T9f3k7xoI"
     },
     {
-      "video_id": "rQktQuQajV0",
-      "title": "Claude’s New Discovery Is Not What You Think",
+      "video_id": "9cAkSBXcPUk",
+      "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
       "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
       "channel_title": "Two Minute Papers",
       "source_type": "AI-focused channel",
-      "published_at": "2026-12-03T09:52:34Z",
-      "view_count": 237328,
-      "duration_minutes": 9,
-      "url": "https://www.youtube.com/watch?v=rQktQuQajV0"
+      "published_at": "2026-12-08T14:23:44Z",
+      "view_count": 324423,
+      "duration_minutes": 5,
+      "url": "https://www.youtube.com/watch?v=9cAkSBXcPUk"
+    },
+    {
+      "video_id": "QuMcMALeG8I",
+      "title": "Cryptography crisis, exotic spheres, Minimax M4, Qwen4 35B, Gemini 4 Live: AI NEWS",
+      "channel_id": "UCIgnGlGkVRhd4qNFcEwLL4A",
+      "channel_title": "AI Search",
+      "source_type": "AI-focused channel",
+      "published_at": "2026-12-06T03:32:10Z",
+      "view_count": 248552,
+      "duration_minutes": 38,
+      "url": "https://www.youtube.com/watch?v=QuMcMALeG8I"
     }
   ]
 }
