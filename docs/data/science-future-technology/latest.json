@@ -1,7 +1,7 @@
 {
   "slug": "science-future-technology",
   "title": "Science and future technology",
-  "generated_at": "2026-12-09T23:44:17.591156Z",
+  "generated_at": "2026-12-11T02:04:28.020622Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,7 +11,7 @@
       "handle": "@kurzgesagt",
       "source_type": "Independent creator",
       "channel_id": "UCsXVk37bltHxD1rDPwtNM8Q",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "Veritasium",
@@ -53,14 +53,14 @@
       "handle": "@MarkRober",
       "source_type": "Independent creator",
       "channel_id": "UCY1kMZp36IQSyNx_9h4mpCg",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "Hacksmith Industries",
       "handle": "@hacksmith",
       "source_type": "Official company",
       "channel_id": "UCjgpFI5dU-D1-kh9H1muoxQ",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "Boston Dynamics",
@@ -74,28 +74,28 @@
       "handle": "@NASA",
       "source_type": "Government",
       "channel_id": "UCLA_DiR1FfKNvjuUpBHmylQ",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "European Space Agency",
       "handle": "@EuropeanSpaceAgency",
       "source_type": "Government",
       "channel_id": "UCIBaDdAbGlFDeS33shmlD0A",
-      "recent_video_count": 4
+      "recent_video_count": 7
     },
     {
       "name": "Cleo Abram",
       "handle": "@CleoAbram",
       "source_type": "Editorial/media",
       "channel_id": "UC415bOPUcGSamy543abLmRA",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "Undecided",
       "handle": "@UndecidedTechnology",
       "source_type": "Independent creator",
       "channel_id": "UCjtUS7-SZTi6pXjUbzGHQCg",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Everything Electric",
@@ -139,7 +139,7 @@
       "handle": "@TwoBitDaVinci",
       "source_type": "Independent creator",
       "channel_id": "UCEgYhf84VjXDz-W7a9-rdCQ",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Branch Education",
@@ -160,7 +160,7 @@
       "handle": "UCYO_jab_esuFRV4b17AJtAw",
       "source_type": "Additional curated source",
       "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "SciShow",
@@ -202,7 +202,7 @@
       "handle": "UCEIwxahdLz7bap-VDs9h35A",
       "source_type": "Additional curated source",
       "channel_id": "UCEIwxahdLz7bap-VDs9h35A",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Technology Connections",
@@ -230,7 +230,7 @@
       "handle": "UCJ0-OtVpF0wOKEqT2Z1HEtA",
       "source_type": "Additional curated source",
       "channel_id": "UCJ0-OtVpF0wOKEqT2Z1HEtA",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "GreatScott!",
@@ -286,7 +286,7 @@
       "handle": "UCYNbYGl89UUowy8oXkipC-Q",
       "source_type": "Additional curated source",
       "channel_id": "UCYNbYGl89UUowy8oXkipC-Q",
-      "recent_video_count": 7
+      "recent_video_count": 6
     },
     {
       "name": "Astrum",
@@ -300,14 +300,14 @@
       "handle": "UCqoAEDirJPjEUFcF2FklnBA",
       "source_type": "Additional curated source",
       "channel_id": "UCqoAEDirJPjEUFcF2FklnBA",
-      "recent_video_count": 2
+      "recent_video_count": 4
     },
     {
       "name": "Fraser Cain",
       "handle": "UCogrSQkBJn1KF0N9I4oM7eQ",
       "source_type": "Additional curated source",
       "channel_id": "UCogrSQkBJn1KF0N9I4oM7eQ",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "The Royal Institution",
@@ -321,7 +321,7 @@
       "handle": "UCt5OA3LingpZBeEyPYmputQ",
       "source_type": "Additional curated source",
       "channel_id": "UCt5OA3LingpZBeEyPYmputQ",
-      "recent_video_count": 7
+      "recent_video_count": 8
     },
     {
       "name": "SpaceX",
@@ -359,19 +359,8 @@
       "recent_video_count": 2
     }
   ],
-  "candidate_count": 93,
+  "candidate_count": 97,
   "results": [
-    {
-      "video_id": "_Jm620Z6wyo",
-      "title": "This AI Company Has No Shame",
-      "channel_id": "UCsXVk37bltHxD1rDPwtNM8Q",
-      "channel_title": "Kurzgesagt – In a Nutshell",
-      "source_type": "Independent creator",
-      "published_at": "2026-12-03T15:00:01Z",
-      "view_count": 8497179,
-      "duration_minutes": 6,
-      "url": "https://www.youtube.com/watch?v=_Jm620Z6wyo"
-    },
     {
       "video_id": "A_5xGnBny0k",
       "title": "Stealth is so much weirder than I thought...",
@@ -379,7 +368,7 @@
       "channel_title": "Veritasium",
       "source_type": "Independent creator",
       "published_at": "2026-12-07T16:43:48Z",
-      "view_count": 6043232,
+      "view_count": 7234430,
       "duration_minutes": 37,
       "url": "https://www.youtube.com/watch?v=A_5xGnBny0k"
     },
@@ -390,53 +379,9 @@
       "channel_title": "ElectroBOOM",
       "source_type": "Additional curated source",
       "published_at": "2026-12-05T16:00:18Z",
-      "view_count": 1680436,
+      "view_count": 1776493,
       "duration_minutes": 15,
       "url": "https://www.youtube.com/watch?v=-V_CUW6mZTQ"
-    },
-    {
-      "video_id": "Lbnb_HZP9io",
-      "title": "The Europa Concept (Full Documentary)",
-      "channel_id": "UCLA_DiR1FfKNvjuUpBHmylQ",
-      "channel_title": "NASA",
-      "source_type": "Government",
-      "published_at": "2026-12-03T20:59:53Z",
-      "view_count": 1272992,
-      "duration_minutes": 63,
-      "url": "https://www.youtube.com/watch?v=Lbnb_HZP9io"
-    },
-    {
-      "video_id": "_wpj-7r_Exs",
-      "title": "A New Way to Achieve Nuclear Fusion: Pacific Fusion",
-      "channel_id": "UCR1IuLEqb6UEA_zQ81kwXfg",
-      "channel_title": "Real Engineering",
-      "source_type": "Independent creator",
-      "published_at": "2026-12-05T16:00:06Z",
-      "view_count": 1191037,
-      "duration_minutes": 24,
-      "url": "https://www.youtube.com/watch?v=_wpj-7r_Exs"
-    },
-    {
-      "video_id": "y5uNG-0_HpA",
-      "title": "The mystery behind one of the world’s deadliest diseases - Cella Wright",
-      "channel_id": "UCsooa4yRKGN_zEE8iknghZA",
-      "channel_title": "TED-Ed",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-03T16:01:10Z",
-      "view_count": 1155163,
-      "duration_minutes": 7,
-      "url": "https://www.youtube.com/watch?v=y5uNG-0_HpA"
-    },
-    {
-      "video_id": "d2jE022Zg6M",
-      "title": "How Old Are You On Each Planet?",
-      "channel_id": "UC415bOPUcGSamy543abLmRA",
-      "channel_title": "Cleo Abram",
-      "source_type": "Editorial/media",
-      "published_at": "2026-12-05T15:28:29Z",
-      "view_count": 1126230,
-      "duration_minutes": 1,
-      "url": "https://www.youtube.com/watch?v=d2jE022Zg6M"
     },
     {
       "video_id": "yn0CqeYfmTM",
@@ -445,7 +390,7 @@
       "channel_title": "Sabine Hossenfelder",
       "source_type": "Additional curated source",
       "published_at": "2026-12-08T16:00:22Z",
-      "view_count": 1101298,
+      "view_count": 1456515,
       "duration_minutes": 7,
       "url": "https://www.youtube.com/watch?v=yn0CqeYfmTM"
     },
@@ -456,9 +401,53 @@
       "channel_title": "Everything Electric CARS",
       "source_type": "Editorial/media",
       "published_at": "2026-12-08T17:00:00Z",
-      "view_count": 1011362,
+      "view_count": 1362115,
       "duration_minutes": 52,
       "url": "https://www.youtube.com/watch?v=G1hi8wvhDjk"
+    },
+    {
+      "video_id": "_wpj-7r_Exs",
+      "title": "A New Way to Achieve Nuclear Fusion: Pacific Fusion",
+      "channel_id": "UCR1IuLEqb6UEA_zQ81kwXfg",
+      "channel_title": "Real Engineering",
+      "source_type": "Independent creator",
+      "published_at": "2026-12-05T16:00:06Z",
+      "view_count": 1241547,
+      "duration_minutes": 24,
+      "url": "https://www.youtube.com/watch?v=_wpj-7r_Exs"
+    },
+    {
+      "video_id": "ejuC3R4LAsE",
+      "title": "The Metric System Won, America Just Hasn’t Admitted It",
+      "channel_id": "UCqoAEDirJPjEUFcF2FklnBA",
+      "channel_title": "StarTalk",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-08T23:04:10Z",
+      "view_count": 1232163,
+      "duration_minutes": 29,
+      "url": "https://www.youtube.com/watch?v=ejuC3R4LAsE"
+    },
+    {
+      "video_id": "d2jE022Zg6M",
+      "title": "How Old Are You On Each Planet?",
+      "channel_id": "UC415bOPUcGSamy543abLmRA",
+      "channel_title": "Cleo Abram",
+      "source_type": "Editorial/media",
+      "published_at": "2026-12-05T15:28:29Z",
+      "view_count": 1222375,
+      "duration_minutes": 1,
+      "url": "https://www.youtube.com/watch?v=d2jE022Zg6M"
+    },
+    {
+      "video_id": "_ak28Nr7JAU",
+      "title": "Could You Have Two Hearts?",
+      "channel_id": "UCsXVk37bltHxD1rDPwtNM8Q",
+      "channel_title": "Kurzgesagt – In a Nutshell",
+      "source_type": "Independent creator",
+      "published_at": "2026-12-07T15:00:03Z",
+      "view_count": 1072084,
+      "duration_minutes": 1,
+      "url": "https://www.youtube.com/watch?v=_ak28Nr7JAU"
     },
     {
       "video_id": "JqVtNEQJQaY",
@@ -467,9 +456,20 @@
       "channel_title": "Mark Rober",
       "source_type": "Independent creator",
       "published_at": "2026-12-04T17:07:10Z",
-      "view_count": 883291,
+      "view_count": 950970,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=JqVtNEQJQaY"
+    },
+    {
+      "video_id": "sdqmf-ZuWJ4",
+      "title": "First Images from NASA's Nancy Grace Roman Space Telescope (Official NASA Broadcast)",
+      "channel_id": "UCLA_DiR1FfKNvjuUpBHmylQ",
+      "channel_title": "NASA",
+      "source_type": "Government",
+      "published_at": "2026-12-07T21:20:28Z",
+      "view_count": 848194,
+      "duration_minutes": 48,
+      "url": "https://www.youtube.com/watch?v=sdqmf-ZuWJ4"
     }
   ]
 }

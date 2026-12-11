@@ -1,7 +1,7 @@
 {
   "slug": "ai-agents-and-automation",
   "title": "AI agents and automation",
-  "generated_at": "2026-12-09T23:44:17.591156Z",
+  "generated_at": "2026-12-11T02:04:28.020622Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,7 +11,7 @@
       "handle": "@allaboutai",
       "source_type": "AI agent and automation",
       "channel_id": "UCR9j1jqqB5Rse69wjUnbYwA",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Alex Finn",
@@ -25,7 +25,7 @@
       "handle": "@matthew_berman",
       "source_type": "AI agent and automation",
       "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "recent_video_count": 10
+      "recent_video_count": 9
     },
     {
       "name": "Cole Medin",
@@ -46,7 +46,7 @@
       "handle": "@NateHerk",
       "source_type": "AI agent and automation",
       "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
-      "recent_video_count": 14
+      "recent_video_count": 12
     },
     {
       "name": "Krish Naik",
@@ -88,7 +88,7 @@
       "handle": "@TechWithTim",
       "source_type": "AI agent and automation",
       "channel_id": "UC4JX40jDee_tINbkjycV4Sg",
-      "recent_video_count": 12
+      "recent_video_count": 11
     },
     {
       "name": "NetworkChuck",
@@ -102,35 +102,35 @@
       "handle": "@GregIsenberg",
       "source_type": "AI agent and automation",
       "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
-      "recent_video_count": 17
+      "recent_video_count": 18
     },
     {
       "name": "How I AI",
       "handle": "@howiaipodcast",
       "source_type": "AI agent and automation",
       "channel_id": "UCRYY7IEbkHLH_ScJCu9eWDQ",
-      "recent_video_count": 7
+      "recent_video_count": 8
     },
     {
       "name": "IBM Technology",
       "handle": "@IBMTechnology",
       "source_type": "AI agent and automation",
       "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
-      "recent_video_count": 7
+      "recent_video_count": 8
     },
     {
       "name": "Weights & Biases",
       "handle": "@WeightsBiases",
       "source_type": "AI agent and automation",
       "channel_id": "UCAoex7Afqs1bWf5Xy8xaSfQ",
-      "recent_video_count": 9
+      "recent_video_count": 7
     },
     {
       "name": "Hugging Face",
       "handle": "@huggingface",
       "source_type": "AI agent and automation",
       "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "Liam Ottley",
@@ -172,7 +172,7 @@
       "handle": "UC55ODQSvARtgSyc8ThfiepQ",
       "source_type": "AI agent and automation",
       "channel_id": "UC55ODQSvARtgSyc8ThfiepQ",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "AI Jason",
@@ -186,28 +186,28 @@
       "handle": "UCiHVTkJtWSdc9N3h0nUGWLg",
       "source_type": "AI agent and automation",
       "channel_id": "UCiHVTkJtWSdc9N3h0nUGWLg",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "Make",
       "handle": "UC8KWRrf8wqyowmWhXJ9DRjQ",
       "source_type": "AI agent and automation",
       "channel_id": "UC8KWRrf8wqyowmWhXJ9DRjQ",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "Zapier",
       "handle": "UCEvsxF4Z12vwpwDUaU02yiA",
       "source_type": "AI agent and automation",
       "channel_id": "UCEvsxF4Z12vwpwDUaU02yiA",
-      "recent_video_count": 7
+      "recent_video_count": 8
     },
     {
       "name": "LangChain",
       "handle": "UCC-lyoTfSrcJzA1ab3APAgw",
       "source_type": "AI agent and automation",
       "channel_id": "UCC-lyoTfSrcJzA1ab3APAgw",
-      "recent_video_count": 10
+      "recent_video_count": 6
     },
     {
       "name": "LlamaIndex",
@@ -235,7 +235,7 @@
       "handle": "UCXZCJLdBC09xxGZ6gcdrc6A",
       "source_type": "AI agent and automation",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "recent_video_count": 32
+      "recent_video_count": 27
     },
     {
       "name": "Anthropic",
@@ -256,7 +256,7 @@
       "handle": "UCgoJjdR6-7AMu9fDitb6nVw",
       "source_type": "AI agent and automation",
       "channel_id": "UCgoJjdR6-7AMu9fDitb6nVw",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "Supabase",
@@ -270,14 +270,14 @@
       "handle": "UCLq8gNoee7oXM7MvTdjyQvA",
       "source_type": "AI agent and automation",
       "channel_id": "UCLq8gNoee7oXM7MvTdjyQvA",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "Lovable",
       "handle": "UCds72zs2EzQRmhqbLLCmD4A",
       "source_type": "AI agent and automation",
       "channel_id": "UCds72zs2EzQRmhqbLLCmD4A",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Simon Willison",
@@ -298,14 +298,14 @@
       "handle": "UCSxPE9PHHxQUEt6ajGmQyMA",
       "source_type": "AI agent and automation",
       "channel_id": "UCSxPE9PHHxQUEt6ajGmQyMA",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "Jack Roberts",
       "handle": "UCxVxcTULO9cFU6SB9qVaisQ",
       "source_type": "AI agent and automation",
       "channel_id": "UCxVxcTULO9cFU6SB9qVaisQ",
-      "recent_video_count": 10
+      "recent_video_count": 12
     },
     {
       "name": "AI Foundations",
@@ -319,21 +319,21 @@
       "handle": "UCWTyktbw5JYoSBduu8LsBgQ",
       "source_type": "AI agent and automation",
       "channel_id": "UCWTyktbw5JYoSBduu8LsBgQ",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "AI Engineer",
       "handle": "UCLKPca3kwwd-B59HNr-_lvA",
       "source_type": "AI agent and automation",
       "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
-      "recent_video_count": 20
+      "recent_video_count": 18
     },
     {
       "name": "Sabrina Ramonov",
       "handle": "UCiGWNa6QK6CiKPvv5-YPv8g",
       "source_type": "AI agent and automation",
       "channel_id": "UCiGWNa6QK6CiKPvv5-YPv8g",
-      "recent_video_count": 18
+      "recent_video_count": 20
     },
     {
       "name": "LowCode Agency",
@@ -354,10 +354,10 @@
       "handle": "UCDq7SjbgRKty5TgGafW8Clg",
       "source_type": "AI agent and automation",
       "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
-      "recent_video_count": 6
+      "recent_video_count": 5
     }
   ],
-  "candidate_count": 255,
+  "candidate_count": 241,
   "results": [
     {
       "video_id": "rAKtSB3c1AQ",
@@ -366,7 +366,7 @@
       "channel_title": "Krish Naik",
       "source_type": "AI agent and automation",
       "published_at": "2026-12-04T13:24:06Z",
-      "view_count": 128096,
+      "view_count": 143385,
       "duration_minutes": 15,
       "url": "https://www.youtube.com/watch?v=rAKtSB3c1AQ"
     },
@@ -377,31 +377,9 @@
       "channel_title": "IBM Technology",
       "source_type": "AI agent and automation",
       "published_at": "2026-12-06T12:00:05Z",
-      "view_count": 110387,
+      "view_count": 113892,
       "duration_minutes": 7,
       "url": "https://www.youtube.com/watch?v=TmtNq5pELvk"
-    },
-    {
-      "video_id": "cj1KIJu9-LI",
-      "title": "I Put All My AI Agents into One App... I'm Never Going Back",
-      "channel_id": "UCMcoud_ZW7cfxeIugBflSBw",
-      "channel_title": "Riley Brown",
-      "source_type": "AI agent and automation",
-      "published_at": "2026-12-07T19:58:42Z",
-      "view_count": 38286,
-      "duration_minutes": 17,
-      "url": "https://www.youtube.com/watch?v=cj1KIJu9-LI"
-    },
-    {
-      "video_id": "rS0mS78XcGY",
-      "title": "How FurtherAI builds AI agents for insurance with GPT-6",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_title": "OpenAI",
-      "source_type": "AI agent and automation",
-      "published_at": "2026-12-07T20:26:37Z",
-      "view_count": 16526,
-      "duration_minutes": 1,
-      "url": "https://www.youtube.com/watch?v=rS0mS78XcGY"
     },
     {
       "video_id": "oYPrhYiPaMY",
@@ -410,20 +388,20 @@
       "channel_title": "Greg Isenberg",
       "source_type": "AI agent and automation",
       "published_at": "2026-12-09T20:30:09Z",
-      "view_count": 10577,
+      "view_count": 92298,
       "duration_minutes": 40,
       "url": "https://www.youtube.com/watch?v=oYPrhYiPaMY"
     },
     {
-      "video_id": "CI50KGkRveM",
-      "title": "Dec 06   5 Concepts for Coding With AI Agents",
-      "channel_id": "UC4JX40jDee_tINbkjycV4Sg",
-      "channel_title": "Tech With Tim",
+      "video_id": "cj1KIJu9-LI",
+      "title": "I Put All My AI Agents into One App... I'm Never Going Back",
+      "channel_id": "UCMcoud_ZW7cfxeIugBflSBw",
+      "channel_title": "Riley Brown",
       "source_type": "AI agent and automation",
-      "published_at": "2026-12-06T12:00:12Z",
-      "view_count": 7745,
-      "duration_minutes": 1,
-      "url": "https://www.youtube.com/watch?v=CI50KGkRveM"
+      "published_at": "2026-12-07T19:58:42Z",
+      "view_count": 41641,
+      "duration_minutes": 17,
+      "url": "https://www.youtube.com/watch?v=cj1KIJu9-LI"
     },
     {
       "video_id": "V65WECyJMBE",
@@ -432,9 +410,31 @@
       "channel_title": "Tina Huang",
       "source_type": "AI agent and automation",
       "published_at": "2026-12-09T14:49:31Z",
-      "view_count": 7412,
+      "view_count": 20494,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=V65WECyJMBE"
+    },
+    {
+      "video_id": "rS0mS78XcGY",
+      "title": "How FurtherAI builds AI agents for insurance with GPT-6",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_title": "OpenAI",
+      "source_type": "AI agent and automation",
+      "published_at": "2026-12-07T20:26:37Z",
+      "view_count": 17136,
+      "duration_minutes": 1,
+      "url": "https://www.youtube.com/watch?v=rS0mS78XcGY"
+    },
+    {
+      "video_id": "CI50KGkRveM",
+      "title": "Dec 06   5 Concepts for Coding With AI Agents",
+      "channel_id": "UC4JX40jDee_tINbkjycV4Sg",
+      "channel_title": "Tech With Tim",
+      "source_type": "AI agent and automation",
+      "published_at": "2026-12-06T12:00:12Z",
+      "view_count": 8194,
+      "duration_minutes": 1,
+      "url": "https://www.youtube.com/watch?v=CI50KGkRveM"
     },
     {
       "video_id": "QE9i-wcDRQc",
@@ -443,7 +443,7 @@
       "channel_title": "n8n",
       "source_type": "AI agent and automation",
       "published_at": "2026-12-07T10:45:52Z",
-      "view_count": 4966,
+      "view_count": 5384,
       "duration_minutes": 6,
       "url": "https://www.youtube.com/watch?v=QE9i-wcDRQc"
     },
@@ -454,7 +454,7 @@
       "channel_title": "Cole Medin",
       "source_type": "AI agent and automation",
       "published_at": "2026-12-04T22:57:14Z",
-      "view_count": 1751,
+      "view_count": 1787,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=f2s7AwqAd3Y"
     },
@@ -465,7 +465,7 @@
       "channel_title": "Zapier",
       "source_type": "AI agent and automation",
       "published_at": "2026-12-04T21:24:51Z",
-      "view_count": 757,
+      "view_count": 762,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=3tXQbDxFpj8"
     }

@@ -1,7 +1,7 @@
 {
   "slug": "emerging-businesses-startups",
   "title": "Emerging businesses and startups",
-  "generated_at": "2026-12-09T23:44:17.591156Z",
+  "generated_at": "2026-12-11T02:04:28.020622Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -18,14 +18,14 @@
       "handle": "@TechCrunch",
       "source_type": "Editorial/media",
       "channel_id": "UCCjyq_K1Xwfg8Lndy7lKMpA",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "a16z",
       "handle": "@a16z",
       "source_type": "Venture capital",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "recent_video_count": 9
+      "recent_video_count": 10
     },
     {
       "name": "Sequoia Capital",
@@ -46,14 +46,14 @@
       "handle": "@LennysPodcast",
       "source_type": "Independent creator",
       "channel_id": "UC6t1O76G0jYXOAoYCm153dA",
-      "recent_video_count": 7
+      "recent_video_count": 6
     },
     {
       "name": "20VC",
       "handle": "@20vc",
       "source_type": "Venture capital",
       "channel_id": "UCf0PBRjhf0rF8fWBIxTuoWA",
-      "recent_video_count": 6
+      "recent_video_count": 8
     },
     {
       "name": "Acquired",
@@ -74,7 +74,7 @@
       "handle": "@myfirstmillionpod",
       "source_type": "Independent creator",
       "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
-      "recent_video_count": 10
+      "recent_video_count": 9
     },
     {
       "name": "MicroConf",
@@ -95,7 +95,7 @@
       "handle": "@Slidebean",
       "source_type": "Official company",
       "channel_id": "UC4bq21IPPbpu0Qrsl7LW0sw",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "Bessemer Venture Partners",
@@ -123,14 +123,14 @@
       "handle": "@nfxinsights",
       "source_type": "Venture capital",
       "channel_id": "UC2ZCl6UC4FYlvsUEtK4ZaOg",
-      "recent_video_count": 10
+      "recent_video_count": 0
     },
     {
       "name": "Product School",
       "handle": "UC6hlQ0x6kPbAGjYkoz53cvA",
       "source_type": "Official company",
       "channel_id": "UC6hlQ0x6kPbAGjYkoz53cvA",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "Startup Grind",
@@ -144,7 +144,7 @@
       "handle": "@DavidSenra",
       "source_type": "Independent creator",
       "channel_id": "UCy2FPslt0LLPsIV0iukvHpQ",
-      "recent_video_count": 7
+      "recent_video_count": 8
     },
     {
       "name": "Starter Story",
@@ -158,14 +158,14 @@
       "handle": "UCPjNBjflYl0-HQtUvOx0Ibw",
       "source_type": "Additional curated source",
       "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
-      "recent_video_count": 17
+      "recent_video_count": 18
     },
     {
       "name": "TBPN",
       "handle": "UC-DRzaGnL_vtBUpCFH5M0tg",
       "source_type": "Additional curated source",
       "channel_id": "UC-DRzaGnL_vtBUpCFH5M0tg",
-      "recent_video_count": 22
+      "recent_video_count": 18
     },
     {
       "name": "The Logan Bartlett Show",
@@ -193,14 +193,14 @@
       "handle": "UCH5_L3ytGbBziX0CLuYdQ1Q",
       "source_type": "Additional curated source",
       "channel_id": "UCH5_L3ytGbBziX0CLuYdQ1Q",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "Bloomberg Technology",
       "handle": "UCrM7B7SL_g1edFOnmj-SDKg",
       "source_type": "Additional curated source",
       "channel_id": "UCrM7B7SL_g1edFOnmj-SDKg",
-      "recent_video_count": 49
+      "recent_video_count": 50
     },
     {
       "name": "PitchBook",
@@ -228,7 +228,7 @@
       "handle": "UClebMzrpRNTWVfZXw2jfsSw",
       "source_type": "Additional curated source",
       "channel_id": "UClebMzrpRNTWVfZXw2jfsSw",
-      "recent_video_count": 4
+      "recent_video_count": 6
     },
     {
       "name": "500 Global",
@@ -242,14 +242,14 @@
       "handle": "UC_oji6l_-xwhmZqCxRGuAXw",
       "source_type": "Additional curated source",
       "channel_id": "UC_oji6l_-xwhmZqCxRGuAXw",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Lightspeed Venture Partners",
       "handle": "UCwBTFE_6Bsb_EtmXlW2aTlg",
       "source_type": "Additional curated source",
       "channel_id": "UCwBTFE_6Bsb_EtmXlW2aTlg",
-      "recent_video_count": 3
+      "recent_video_count": 5
     },
     {
       "name": "General Catalyst",
@@ -277,7 +277,7 @@
       "handle": "UCZ7x7yDBbEFCGztD8BYvRhA",
       "source_type": "Additional curated source",
       "channel_id": "UCZ7x7yDBbEFCGztD8BYvRhA",
-      "recent_video_count": 2
+      "recent_video_count": 4
     },
     {
       "name": "Insight Partners",
@@ -305,7 +305,7 @@
       "handle": "UCJ4E393uI8mWRlSqgoeUKKw",
       "source_type": "Additional curated source",
       "channel_id": "UCJ4E393uI8mWRlSqgoeUKKw",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Rob Walling",
@@ -340,7 +340,7 @@
       "handle": "UCA-mWX9CvCTVFWRMb9bKc9w",
       "source_type": "Additional curated source",
       "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-      "recent_video_count": 14
+      "recent_video_count": 15
     },
     {
       "name": "Codie Sanchez",
@@ -350,7 +350,7 @@
       "recent_video_count": 7
     }
   ],
-  "candidate_count": 230,
+  "candidate_count": 227,
   "results": [
     {
       "video_id": "7jWv2pUEPwU",
@@ -359,20 +359,9 @@
       "channel_title": "CNBC Make It",
       "source_type": "Additional curated source",
       "published_at": "2026-12-05T15:00:36Z",
-      "view_count": 1162542,
+      "view_count": 1230777,
       "duration_minutes": 10,
       "url": "https://www.youtube.com/watch?v=7jWv2pUEPwU"
-    },
-    {
-      "video_id": "oXqDllZfe5g",
-      "title": "OpenAI CEO on Where AI Takes Us Next",
-      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "channel_title": "a16z",
-      "source_type": "Venture capital",
-      "published_at": "2026-12-06T16:13:59Z",
-      "view_count": 641013,
-      "duration_minutes": 47,
-      "url": "https://www.youtube.com/watch?v=oXqDllZfe5g"
     },
     {
       "video_id": "9LOdZHkd2IY",
@@ -381,9 +370,20 @@
       "channel_title": "My First Million",
       "source_type": "Independent creator",
       "published_at": "2026-12-08T00:48:54Z",
-      "view_count": 328877,
+      "view_count": 705255,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=9LOdZHkd2IY"
+    },
+    {
+      "video_id": "oXqDllZfe5g",
+      "title": "OpenAI CEO on Where AI Takes Us Next",
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_title": "a16z",
+      "source_type": "Venture capital",
+      "published_at": "2026-12-06T16:13:59Z",
+      "view_count": 700031,
+      "duration_minutes": 47,
+      "url": "https://www.youtube.com/watch?v=oXqDllZfe5g"
     },
     {
       "video_id": "_k3mY2g0cEs",
@@ -392,9 +392,20 @@
       "channel_title": "Codie Sanchez",
       "source_type": "Additional curated source",
       "published_at": "2026-12-06T16:15:03Z",
-      "view_count": 209452,
+      "view_count": 242759,
       "duration_minutes": 23,
       "url": "https://www.youtube.com/watch?v=_k3mY2g0cEs"
+    },
+    {
+      "video_id": "MBh7oWVlWYY",
+      "title": "The Race to Build Bigger Models: AI’s Prisoner’s Dilemma #ai #startups",
+      "channel_id": "UCRuWcJZWsga67HTE0fcCvbA",
+      "channel_title": "General Catalyst",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-07T16:29:47Z",
+      "view_count": 171927,
+      "duration_minutes": 0,
+      "url": "https://www.youtube.com/watch?v=MBh7oWVlWYY"
     },
     {
       "video_id": "8v0KLsoBuxA",
@@ -403,31 +414,9 @@
       "channel_title": "Slidebean",
       "source_type": "Official company",
       "published_at": "2026-12-07T12:45:15Z",
-      "view_count": 118612,
+      "view_count": 133206,
       "duration_minutes": 28,
       "url": "https://www.youtube.com/watch?v=8v0KLsoBuxA"
-    },
-    {
-      "video_id": "l_gWvQ-BBCw",
-      "title": "DOJ Says Chinese CEO Diverted Nvidia Chips to China",
-      "channel_id": "UCrM7B7SL_g1edFOnmj-SDKg",
-      "channel_title": "Bloomberg Tech",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-08T17:00:09Z",
-      "view_count": 110837,
-      "duration_minutes": 6,
-      "url": "https://www.youtube.com/watch?v=l_gWvQ-BBCw"
-    },
-    {
-      "video_id": "fEq_UxAnMVg",
-      "title": "Voice AI is getting too good",
-      "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
-      "channel_title": "Greg Isenberg",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-03T16:00:03Z",
-      "view_count": 98623,
-      "duration_minutes": 47,
-      "url": "https://www.youtube.com/watch?v=fEq_UxAnMVg"
     },
     {
       "video_id": "JPt21ArQ8Ec",
@@ -436,9 +425,31 @@
       "channel_title": "Y Combinator",
       "source_type": "Accelerator",
       "published_at": "2026-12-07T15:00:29Z",
-      "view_count": 97733,
+      "view_count": 115127,
       "duration_minutes": 64,
       "url": "https://www.youtube.com/watch?v=JPt21ArQ8Ec"
+    },
+    {
+      "video_id": "l_gWvQ-BBCw",
+      "title": "DOJ Says Chinese CEO Diverted Nvidia Chips to China",
+      "channel_id": "UCrM7B7SL_g1edFOnmj-SDKg",
+      "channel_title": "Bloomberg Tech",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-08T17:00:09Z",
+      "view_count": 113975,
+      "duration_minutes": 6,
+      "url": "https://www.youtube.com/watch?v=l_gWvQ-BBCw"
+    },
+    {
+      "video_id": "oYPrhYiPaMY",
+      "title": "Build a 1-Person Business with AI Agents",
+      "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
+      "channel_title": "Greg Isenberg",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-09T20:30:09Z",
+      "view_count": 92298,
+      "duration_minutes": 40,
+      "url": "https://www.youtube.com/watch?v=oYPrhYiPaMY"
     },
     {
       "video_id": "_QlLLz8TbzQ",
@@ -447,20 +458,9 @@
       "channel_title": "Starter Story",
       "source_type": "Additional curated source",
       "published_at": "2026-12-06T18:00:30Z",
-      "view_count": 77549,
+      "view_count": 85424,
       "duration_minutes": 24,
       "url": "https://www.youtube.com/watch?v=_QlLLz8TbzQ"
-    },
-    {
-      "video_id": "PJl4T1vZ-nI",
-      "title": "Why No Good Engineer Wants to Work at Meta | The Elon Musk No One Gets to See | Steve Jurvetson",
-      "channel_id": "UCf0PBRjhf0rF8fWBIxTuoWA",
-      "channel_title": "20VC with Harry Stebbings",
-      "source_type": "Venture capital",
-      "published_at": "2026-12-07T14:59:21Z",
-      "view_count": 62989,
-      "duration_minutes": 91,
-      "url": "https://www.youtube.com/watch?v=PJl4T1vZ-nI"
     }
   ]
 }

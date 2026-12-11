@@ -1,7 +1,7 @@
 {
   "slug": "software-developer-tools",
   "title": "Software and developer tools",
-  "generated_at": "2026-12-09T23:44:17.591156Z",
+  "generated_at": "2026-12-11T02:04:28.020622Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,35 +11,35 @@
       "handle": "@GitHub",
       "source_type": "Official company",
       "channel_id": "UC7c3Kb6jYCRj4JOHHZTxKsQ",
-      "recent_video_count": 6
+      "recent_video_count": 7
     },
     {
       "name": "Google for Developers",
       "handle": "@GoogleDevelopers",
       "source_type": "Official company",
       "channel_id": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "Microsoft Developer",
       "handle": "@MicrosoftDeveloper",
       "source_type": "Official company",
       "channel_id": "UCsMica-v34Irf9KVTh6xx-g",
-      "recent_video_count": 5
+      "recent_video_count": 6
     },
     {
       "name": "AWS Developers",
       "handle": "@awsdevelopers",
       "source_type": "Official company",
       "channel_id": "UCT-nPlVzJI-ccQXlxjSvJmw",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Google Cloud Tech",
       "handle": "@googlecloudtech",
       "source_type": "Official company",
       "channel_id": "UCJS9pqu9BzkAMNTmzNMNhvg",
-      "recent_video_count": 12
+      "recent_video_count": 14
     },
     {
       "name": "Cloudflare",
@@ -60,7 +60,7 @@
       "handle": "@cncf",
       "source_type": "Research institution",
       "channel_id": "UCvqbFHwN-nwalWPjPUKpvTA",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "GitLab",
@@ -88,7 +88,7 @@
       "handle": "@freecodecamp",
       "source_type": "Research institution",
       "channel_id": "UC8butISFwT-Wl7EV0hUK0BQ",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "Traversy Media",
@@ -146,7 +146,7 @@
       "handle": "@LaravelPHP",
       "source_type": "Official company",
       "channel_id": "UCfO2GiQwb-cwJTb1CuRSkwg",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "Programming with Mosh",
@@ -202,7 +202,7 @@
       "handle": "UC2KfmYEM4KCuA1ZurravgYw",
       "source_type": "Additional curated source",
       "channel_id": "UC2KfmYEM4KCuA1ZurravgYw",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "CodeAesthetic",
@@ -258,14 +258,14 @@
       "handle": "UCmXmlB4-HJytD7wek0Uo97A",
       "source_type": "Additional curated source",
       "channel_id": "UCmXmlB4-HJytD7wek0Uo97A",
-      "recent_video_count": 7
+      "recent_video_count": 8
     },
     {
       "name": "ArjanCodes",
       "handle": "UCVhQ2NnY5Rskt6UjCUkJ_DA",
       "source_type": "Additional curated source",
       "channel_id": "UCVhQ2NnY5Rskt6UjCUkJ_DA",
-      "recent_video_count": 7
+      "recent_video_count": 8
     },
     {
       "name": "Corey Schafer",
@@ -300,7 +300,7 @@
       "handle": "UCZNhwA1B5YqiY1nLzmM0ZRg",
       "source_type": "Additional curated source",
       "channel_id": "UCZNhwA1B5YqiY1nLzmM0ZRg",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "DevOps Directive",
@@ -328,14 +328,14 @@
       "handle": "UC3RKA4vunFAfrfxiJhPEplw",
       "source_type": "Additional curated source",
       "channel_id": "UC3RKA4vunFAfrfxiJhPEplw",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Computerphile",
       "handle": "UC9-y-6csu5WGm29I7JiwpnA",
       "source_type": "Additional curated source",
       "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "Low Level Learning",
@@ -349,7 +349,7 @@
       "handle": "UCyU5wkjgQYGRB0hIHMwm2Sg",
       "source_type": "Additional curated source",
       "channel_id": "UCyU5wkjgQYGRB0hIHMwm2Sg",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "Supabase",
@@ -368,31 +368,9 @@
       "channel_title": "Fireship",
       "source_type": "Independent creator",
       "published_at": "2026-12-04T16:48:06Z",
-      "view_count": 1354745,
+      "view_count": 1378679,
       "duration_minutes": 6,
       "url": "https://www.youtube.com/watch?v=jB7dhzsucMs"
-    },
-    {
-      "video_id": "2xupbb_ULxg",
-      "title": "Can We Trust an AI Proof of the Riemann Hypothesis? - Computerphile",
-      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
-      "channel_title": "Computerphile",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-03T13:09:31Z",
-      "view_count": 646046,
-      "duration_minutes": 11,
-      "url": "https://www.youtube.com/watch?v=2xupbb_ULxg"
-    },
-    {
-      "video_id": "5tigibIvyFo",
-      "title": "AI Agents for Beginners – From Architecture to a Working Sales & Lead Enrichment Agent",
-      "channel_id": "UC8butISFwT-Wl7EV0hUK0BQ",
-      "channel_title": "freeCodeCamp.org",
-      "source_type": "Research institution",
-      "published_at": "2026-12-03T13:42:36Z",
-      "view_count": 317283,
-      "duration_minutes": 43,
-      "url": "https://www.youtube.com/watch?v=5tigibIvyFo"
     },
     {
       "video_id": "J19Ye-l1oJ8",
@@ -401,20 +379,20 @@
       "channel_title": "NeetCode",
       "source_type": "Additional curated source",
       "published_at": "2026-12-07T14:30:33Z",
-      "view_count": 207106,
+      "view_count": 217896,
       "duration_minutes": 16,
       "url": "https://www.youtube.com/watch?v=J19Ye-l1oJ8"
     },
     {
-      "video_id": "aZBP6Ay8YX4",
-      "title": "Introducing MedGemma 2",
+      "video_id": "wr_RP850CIY",
+      "title": "What Googlers built with Gemini 4 Neon",
       "channel_id": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
       "channel_title": "Google for Developers",
       "source_type": "Official company",
-      "published_at": "2026-12-03T17:13:55Z",
-      "view_count": 163055,
-      "duration_minutes": 3,
-      "url": "https://www.youtube.com/watch?v=aZBP6Ay8YX4"
+      "published_at": "2026-12-09T00:00:37Z",
+      "view_count": 140675,
+      "duration_minutes": 7,
+      "url": "https://www.youtube.com/watch?v=wr_RP850CIY"
     },
     {
       "video_id": "mTIDtdR4ap4",
@@ -423,9 +401,20 @@
       "channel_title": "KodeKloud",
       "source_type": "Additional curated source",
       "published_at": "2026-12-07T12:54:05Z",
-      "view_count": 106117,
+      "view_count": 118853,
       "duration_minutes": 3,
       "url": "https://www.youtube.com/watch?v=mTIDtdR4ap4"
+    },
+    {
+      "video_id": "DGDjlGCrHB0",
+      "title": "Build iOS & Android Apps Using Parallel AI Agents",
+      "channel_id": "UC8butISFwT-Wl7EV0hUK0BQ",
+      "channel_title": "freeCodeCamp.org",
+      "source_type": "Research institution",
+      "published_at": "2026-12-04T15:25:01Z",
+      "view_count": 115528,
+      "duration_minutes": 41,
+      "url": "https://www.youtube.com/watch?v=DGDjlGCrHB0"
     },
     {
       "video_id": "nYNys8OVRGA",
@@ -434,9 +423,20 @@
       "channel_title": "Syntax",
       "source_type": "Additional curated source",
       "published_at": "2026-12-04T13:00:11Z",
-      "view_count": 103742,
+      "view_count": 111810,
       "duration_minutes": 12,
       "url": "https://www.youtube.com/watch?v=nYNys8OVRGA"
+    },
+    {
+      "video_id": "Id6T3Bv5BKc",
+      "title": "Microsoft's ASP.net vulnerability: NemesIIS - Computerphile",
+      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
+      "channel_title": "Computerphile",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-10T19:59:25Z",
+      "view_count": 99481,
+      "duration_minutes": 20,
+      "url": "https://www.youtube.com/watch?v=Id6T3Bv5BKc"
     },
     {
       "video_id": "NIKtJEBvVUg",
@@ -445,31 +445,31 @@
       "channel_title": "Amigoscode",
       "source_type": "Additional curated source",
       "published_at": "2026-12-07T15:00:35Z",
-      "view_count": 60261,
+      "view_count": 66224,
       "duration_minutes": 14,
       "url": "https://www.youtube.com/watch?v=NIKtJEBvVUg"
     },
     {
-      "video_id": "RwSXwlyuIpI",
-      "title": "5 Software Design Concepts Every (Vibe) Coder Needs to Know",
-      "channel_id": "UCVhQ2NnY5Rskt6UjCUkJ_DA",
-      "channel_title": "ArjanCodes",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-04T16:00:11Z",
-      "view_count": 51547,
-      "duration_minutes": 15,
-      "url": "https://www.youtube.com/watch?v=RwSXwlyuIpI"
-    },
-    {
-      "video_id": "0eLu2t8OrtY",
-      "title": "Server Rack & Homelab Tour: What It Actually Runs",
+      "video_id": "2Gq5Br-FNxs",
+      "title": "Laravel PHP vs Rust vs Go: Same App, Three Versions",
       "channel_id": "UC29ju8bIPH5as8OGnQzwJyA",
       "channel_title": "Traversy Media",
       "source_type": "Independent creator",
-      "published_at": "2026-12-07T15:43:26Z",
-      "view_count": 37937,
-      "duration_minutes": 34,
-      "url": "https://www.youtube.com/watch?v=0eLu2t8OrtY"
+      "published_at": "2026-12-09T17:34:55Z",
+      "view_count": 58472,
+      "duration_minutes": 17,
+      "url": "https://www.youtube.com/watch?v=2Gq5Br-FNxs"
+    },
+    {
+      "video_id": "0spp_CRM3tQ",
+      "title": "Give Me 8 Minutes and Docker Will Finally Make Sense",
+      "channel_id": "UCdngmbVKX1Tgre699-XLlUA",
+      "channel_title": "TechWorld with Nana",
+      "source_type": "Independent creator",
+      "published_at": "2026-12-08T14:13:08Z",
+      "view_count": 56120,
+      "duration_minutes": 8,
+      "url": "https://www.youtube.com/watch?v=0spp_CRM3tQ"
     }
   ]
 }
