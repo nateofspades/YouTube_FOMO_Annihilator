@@ -1,7 +1,7 @@
 {
   "slug": "science-future-technology",
   "title": "Science and future technology",
-  "generated_at": "2026-12-11T02:04:28.020622Z",
+  "generated_at": "2026-12-12T01:57:23.580298Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -18,7 +18,7 @@
       "handle": "@veritasium",
       "source_type": "Independent creator",
       "channel_id": "UCHnyfMqiRRG1u-2MsSQLbXA",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "PBS Space Time",
@@ -53,7 +53,7 @@
       "handle": "@MarkRober",
       "source_type": "Independent creator",
       "channel_id": "UCY1kMZp36IQSyNx_9h4mpCg",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "Hacksmith Industries",
@@ -81,7 +81,7 @@
       "handle": "@EuropeanSpaceAgency",
       "source_type": "Government",
       "channel_id": "UCIBaDdAbGlFDeS33shmlD0A",
-      "recent_video_count": 7
+      "recent_video_count": 6
     },
     {
       "name": "Cleo Abram",
@@ -146,7 +146,7 @@
       "handle": "@BranchEducation",
       "source_type": "Independent creator",
       "channel_id": "UCdp4_l1vPmpN-gDbUwhaRUQ",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Vsauce",
@@ -160,14 +160,14 @@
       "handle": "UCYO_jab_esuFRV4b17AJtAw",
       "source_type": "Additional curated source",
       "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "SciShow",
       "handle": "UCZYTClx2T1of7BRZ86-8fow",
       "source_type": "Additional curated source",
       "channel_id": "UCZYTClx2T1of7BRZ86-8fow",
-      "recent_video_count": 5
+      "recent_video_count": 6
     },
     {
       "name": "minutephysics",
@@ -181,7 +181,7 @@
       "handle": "UCeiYXex_fwgYDonaTcSIk6w",
       "source_type": "Additional curated source",
       "channel_id": "UCeiYXex_fwgYDonaTcSIk6w",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "NileRed",
@@ -251,7 +251,7 @@
       "handle": "UC5_Y-BKzq1uW_2rexWkUzlA",
       "source_type": "Additional curated source",
       "channel_id": "UC5_Y-BKzq1uW_2rexWkUzlA",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Asianometry",
@@ -272,7 +272,7 @@
       "handle": "UC1yNl2E66ZzKApQdRuTQ4tw",
       "source_type": "Additional curated source",
       "channel_id": "UC1yNl2E66ZzKApQdRuTQ4tw",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "Anton Petrov",
@@ -307,7 +307,7 @@
       "handle": "UCogrSQkBJn1KF0N9I4oM7eQ",
       "source_type": "Additional curated source",
       "channel_id": "UCogrSQkBJn1KF0N9I4oM7eQ",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "The Royal Institution",
@@ -335,7 +335,7 @@
       "handle": "UC6uKrU_WqJ1R2HMTY3LIx5Q",
       "source_type": "Additional curated source",
       "channel_id": "UC6uKrU_WqJ1R2HMTY3LIx5Q",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Scott Manley",
@@ -356,10 +356,10 @@
       "handle": "UCsooa4yRKGN_zEE8iknghZA",
       "source_type": "Additional curated source",
       "channel_id": "UCsooa4yRKGN_zEE8iknghZA",
-      "recent_video_count": 2
+      "recent_video_count": 1
     }
   ],
-  "candidate_count": 97,
+  "candidate_count": 99,
   "results": [
     {
       "video_id": "A_5xGnBny0k",
@@ -368,7 +368,7 @@
       "channel_title": "Veritasium",
       "source_type": "Independent creator",
       "published_at": "2026-12-07T16:43:48Z",
-      "view_count": 7234430,
+      "view_count": 7859747,
       "duration_minutes": 37,
       "url": "https://www.youtube.com/watch?v=A_5xGnBny0k"
     },
@@ -379,7 +379,7 @@
       "channel_title": "ElectroBOOM",
       "source_type": "Additional curated source",
       "published_at": "2026-12-05T16:00:18Z",
-      "view_count": 1776493,
+      "view_count": 1861344,
       "duration_minutes": 15,
       "url": "https://www.youtube.com/watch?v=-V_CUW6mZTQ"
     },
@@ -390,7 +390,7 @@
       "channel_title": "Sabine Hossenfelder",
       "source_type": "Additional curated source",
       "published_at": "2026-12-08T16:00:22Z",
-      "view_count": 1456515,
+      "view_count": 1557977,
       "duration_minutes": 7,
       "url": "https://www.youtube.com/watch?v=yn0CqeYfmTM"
     },
@@ -401,20 +401,9 @@
       "channel_title": "Everything Electric CARS",
       "source_type": "Editorial/media",
       "published_at": "2026-12-08T17:00:00Z",
-      "view_count": 1362115,
+      "view_count": 1522109,
       "duration_minutes": 52,
       "url": "https://www.youtube.com/watch?v=G1hi8wvhDjk"
-    },
-    {
-      "video_id": "_wpj-7r_Exs",
-      "title": "A New Way to Achieve Nuclear Fusion: Pacific Fusion",
-      "channel_id": "UCR1IuLEqb6UEA_zQ81kwXfg",
-      "channel_title": "Real Engineering",
-      "source_type": "Independent creator",
-      "published_at": "2026-12-05T16:00:06Z",
-      "view_count": 1241547,
-      "duration_minutes": 24,
-      "url": "https://www.youtube.com/watch?v=_wpj-7r_Exs"
     },
     {
       "video_id": "ejuC3R4LAsE",
@@ -423,7 +412,7 @@
       "channel_title": "StarTalk",
       "source_type": "Additional curated source",
       "published_at": "2026-12-08T23:04:10Z",
-      "view_count": 1232163,
+      "view_count": 1469076,
       "duration_minutes": 29,
       "url": "https://www.youtube.com/watch?v=ejuC3R4LAsE"
     },
@@ -434,9 +423,20 @@
       "channel_title": "Cleo Abram",
       "source_type": "Editorial/media",
       "published_at": "2026-12-05T15:28:29Z",
-      "view_count": 1222375,
+      "view_count": 1279664,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=d2jE022Zg6M"
+    },
+    {
+      "video_id": "_wpj-7r_Exs",
+      "title": "A New Way to Achieve Nuclear Fusion: Pacific Fusion",
+      "channel_id": "UCR1IuLEqb6UEA_zQ81kwXfg",
+      "channel_title": "Real Engineering",
+      "source_type": "Independent creator",
+      "published_at": "2026-12-05T16:00:06Z",
+      "view_count": 1269907,
+      "duration_minutes": 24,
+      "url": "https://www.youtube.com/watch?v=_wpj-7r_Exs"
     },
     {
       "video_id": "_ak28Nr7JAU",
@@ -445,20 +445,9 @@
       "channel_title": "Kurzgesagt – In a Nutshell",
       "source_type": "Independent creator",
       "published_at": "2026-12-07T15:00:03Z",
-      "view_count": 1072084,
+      "view_count": 1128181,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=_ak28Nr7JAU"
-    },
-    {
-      "video_id": "JqVtNEQJQaY",
-      "title": "I Played Tug-of-War with a Shark... for Science",
-      "channel_id": "UCY1kMZp36IQSyNx_9h4mpCg",
-      "channel_title": "Mark Rober",
-      "source_type": "Independent creator",
-      "published_at": "2026-12-04T17:07:10Z",
-      "view_count": 950970,
-      "duration_minutes": 1,
-      "url": "https://www.youtube.com/watch?v=JqVtNEQJQaY"
     },
     {
       "video_id": "sdqmf-ZuWJ4",
@@ -467,9 +456,20 @@
       "channel_title": "NASA",
       "source_type": "Government",
       "published_at": "2026-12-07T21:20:28Z",
-      "view_count": 848194,
+      "view_count": 874855,
       "duration_minutes": 48,
       "url": "https://www.youtube.com/watch?v=sdqmf-ZuWJ4"
+    },
+    {
+      "video_id": "mkxTZFecvJU",
+      "title": "This Atom Is About To Change Our Understanding of Physics",
+      "channel_id": "UC7_gcs09iThXybpVgjHZ_7g",
+      "channel_title": "PBS Space Time",
+      "source_type": "Editorial/media",
+      "published_at": "2026-12-10T21:15:34Z",
+      "view_count": 731455,
+      "duration_minutes": 18,
+      "url": "https://www.youtube.com/watch?v=mkxTZFecvJU"
     }
   ]
 }

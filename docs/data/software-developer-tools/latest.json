@@ -1,7 +1,7 @@
 {
   "slug": "software-developer-tools",
   "title": "Software and developer tools",
-  "generated_at": "2026-12-11T02:04:28.020622Z",
+  "generated_at": "2026-12-12T01:57:23.580298Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,21 +11,21 @@
       "handle": "@GitHub",
       "source_type": "Official company",
       "channel_id": "UC7c3Kb6jYCRj4JOHHZTxKsQ",
-      "recent_video_count": 7
+      "recent_video_count": 9
     },
     {
       "name": "Google for Developers",
       "handle": "@GoogleDevelopers",
       "source_type": "Official company",
       "channel_id": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
-      "recent_video_count": 2
+      "recent_video_count": 4
     },
     {
       "name": "Microsoft Developer",
       "handle": "@MicrosoftDeveloper",
       "source_type": "Official company",
       "channel_id": "UCsMica-v34Irf9KVTh6xx-g",
-      "recent_video_count": 6
+      "recent_video_count": 7
     },
     {
       "name": "AWS Developers",
@@ -39,7 +39,7 @@
       "handle": "@googlecloudtech",
       "source_type": "Official company",
       "channel_id": "UCJS9pqu9BzkAMNTmzNMNhvg",
-      "recent_video_count": 14
+      "recent_video_count": 16
     },
     {
       "name": "Cloudflare",
@@ -53,7 +53,7 @@
       "handle": "dockerrun",
       "source_type": "Official company",
       "channel_id": "UC76AVf2JkrwjxNKMuPpscHQ",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "CNCF",
@@ -74,7 +74,7 @@
       "handle": "@JetBrainsTV",
       "source_type": "Official company",
       "channel_id": "UCGp4UBwpTNegd_4nCpuBcow",
-      "recent_video_count": 10
+      "recent_video_count": 8
     },
     {
       "name": "Fireship",
@@ -88,7 +88,7 @@
       "handle": "@freecodecamp",
       "source_type": "Research institution",
       "channel_id": "UC8butISFwT-Wl7EV0hUK0BQ",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Traversy Media",
@@ -146,7 +146,7 @@
       "handle": "@LaravelPHP",
       "source_type": "Official company",
       "channel_id": "UCfO2GiQwb-cwJTb1CuRSkwg",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Programming with Mosh",
@@ -160,7 +160,7 @@
       "handle": "UCW5YeuERMmlnqo4oq8vwUpg",
       "source_type": "Additional curated source",
       "channel_id": "UCW5YeuERMmlnqo4oq8vwUpg",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Academind",
@@ -251,7 +251,7 @@
       "handle": "UC80PWRj_ZU8Zu0HSMNVwKWw",
       "source_type": "Additional curated source",
       "channel_id": "UC80PWRj_ZU8Zu0HSMNVwKWw",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "JavaScript Mastery",
@@ -286,7 +286,7 @@
       "handle": "UCSWj8mqQCcrcBlXPi4ThRDQ",
       "source_type": "Additional curated source",
       "channel_id": "UCSWj8mqQCcrcBlXPi4ThRDQ",
-      "recent_video_count": 11
+      "recent_video_count": 10
     },
     {
       "name": "Bret Fisher Docker and DevOps",
@@ -335,21 +335,21 @@
       "handle": "UC9-y-6csu5WGm29I7JiwpnA",
       "source_type": "Additional curated source",
       "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "Low Level Learning",
       "handle": "UC6biysICWOJ-C3P4Tyeggzg",
       "source_type": "Additional curated source",
       "channel_id": "UC6biysICWOJ-C3P4Tyeggzg",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "Syntax",
       "handle": "UCyU5wkjgQYGRB0hIHMwm2Sg",
       "source_type": "Additional curated source",
       "channel_id": "UCyU5wkjgQYGRB0hIHMwm2Sg",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "Supabase",
@@ -362,15 +362,26 @@
   "candidate_count": 104,
   "results": [
     {
-      "video_id": "jB7dhzsucMs",
-      "title": "I tried Amazon's new open-weight model... can it beat China?",
+      "video_id": "UiZvk0CbId4",
+      "title": "Anthropic's mathematician is hiding his work from OpenAI...",
       "channel_id": "UCsBjURrPoezykLs9EqgamOA",
       "channel_title": "Fireship",
       "source_type": "Independent creator",
-      "published_at": "2026-12-04T16:48:06Z",
-      "view_count": 1378679,
-      "duration_minutes": 6,
-      "url": "https://www.youtube.com/watch?v=jB7dhzsucMs"
+      "published_at": "2026-12-09T22:22:11Z",
+      "view_count": 1151896,
+      "duration_minutes": 5,
+      "url": "https://www.youtube.com/watch?v=UiZvk0CbId4"
+    },
+    {
+      "video_id": "Id6T3Bv5BKc",
+      "title": "Microsoft's ASP.net vulnerability: NemesIIS - Computerphile",
+      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
+      "channel_title": "Computerphile",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-10T19:59:25Z",
+      "view_count": 254651,
+      "duration_minutes": 20,
+      "url": "https://www.youtube.com/watch?v=Id6T3Bv5BKc"
     },
     {
       "video_id": "J19Ye-l1oJ8",
@@ -379,7 +390,7 @@
       "channel_title": "NeetCode",
       "source_type": "Additional curated source",
       "published_at": "2026-12-07T14:30:33Z",
-      "view_count": 217896,
+      "view_count": 223465,
       "duration_minutes": 16,
       "url": "https://www.youtube.com/watch?v=J19Ye-l1oJ8"
     },
@@ -390,7 +401,7 @@
       "channel_title": "Google for Developers",
       "source_type": "Official company",
       "published_at": "2026-12-09T00:00:37Z",
-      "view_count": 140675,
+      "view_count": 179109,
       "duration_minutes": 7,
       "url": "https://www.youtube.com/watch?v=wr_RP850CIY"
     },
@@ -401,64 +412,20 @@
       "channel_title": "KodeKloud",
       "source_type": "Additional curated source",
       "published_at": "2026-12-07T12:54:05Z",
-      "view_count": 118853,
+      "view_count": 133716,
       "duration_minutes": 3,
       "url": "https://www.youtube.com/watch?v=mTIDtdR4ap4"
     },
     {
-      "video_id": "DGDjlGCrHB0",
-      "title": "Build iOS & Android Apps Using Parallel AI Agents",
+      "video_id": "mIIqpQvEkH8",
+      "title": "Build AI Agents From Scratch with JavaScript – Full Course",
       "channel_id": "UC8butISFwT-Wl7EV0hUK0BQ",
       "channel_title": "freeCodeCamp.org",
       "source_type": "Research institution",
-      "published_at": "2026-12-04T15:25:01Z",
-      "view_count": 115528,
-      "duration_minutes": 41,
-      "url": "https://www.youtube.com/watch?v=DGDjlGCrHB0"
-    },
-    {
-      "video_id": "nYNys8OVRGA",
-      "title": "The 3D CAD Revolution is here",
-      "channel_id": "UCyU5wkjgQYGRB0hIHMwm2Sg",
-      "channel_title": "Syntax",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-04T13:00:11Z",
-      "view_count": 111810,
-      "duration_minutes": 12,
-      "url": "https://www.youtube.com/watch?v=nYNys8OVRGA"
-    },
-    {
-      "video_id": "Id6T3Bv5BKc",
-      "title": "Microsoft's ASP.net vulnerability: NemesIIS - Computerphile",
-      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
-      "channel_title": "Computerphile",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-10T19:59:25Z",
-      "view_count": 99481,
-      "duration_minutes": 20,
-      "url": "https://www.youtube.com/watch?v=Id6T3Bv5BKc"
-    },
-    {
-      "video_id": "NIKtJEBvVUg",
-      "title": "AI Was Supposed to Replace Developers. Until Harvard Found a Problem",
-      "channel_id": "UC2KfmYEM4KCuA1ZurravgYw",
-      "channel_title": "Amigoscode",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-07T15:00:35Z",
-      "view_count": 66224,
-      "duration_minutes": 14,
-      "url": "https://www.youtube.com/watch?v=NIKtJEBvVUg"
-    },
-    {
-      "video_id": "2Gq5Br-FNxs",
-      "title": "Laravel PHP vs Rust vs Go: Same App, Three Versions",
-      "channel_id": "UC29ju8bIPH5as8OGnQzwJyA",
-      "channel_title": "Traversy Media",
-      "source_type": "Independent creator",
-      "published_at": "2026-12-09T17:34:55Z",
-      "view_count": 58472,
-      "duration_minutes": 17,
-      "url": "https://www.youtube.com/watch?v=2Gq5Br-FNxs"
+      "published_at": "2026-12-09T17:29:20Z",
+      "view_count": 127244,
+      "duration_minutes": 185,
+      "url": "https://www.youtube.com/watch?v=mIIqpQvEkH8"
     },
     {
       "video_id": "0spp_CRM3tQ",
@@ -467,9 +434,42 @@
       "channel_title": "TechWorld with Nana",
       "source_type": "Independent creator",
       "published_at": "2026-12-08T14:13:08Z",
-      "view_count": 56120,
+      "view_count": 77882,
       "duration_minutes": 8,
       "url": "https://www.youtube.com/watch?v=0spp_CRM3tQ"
+    },
+    {
+      "video_id": "2Gq5Br-FNxs",
+      "title": "Laravel PHP vs Rust vs Go: Same App, Three Versions",
+      "channel_id": "UC29ju8bIPH5as8OGnQzwJyA",
+      "channel_title": "Traversy Media",
+      "source_type": "Independent creator",
+      "published_at": "2026-12-09T17:34:55Z",
+      "view_count": 69518,
+      "duration_minutes": 17,
+      "url": "https://www.youtube.com/watch?v=2Gq5Br-FNxs"
+    },
+    {
+      "video_id": "NIKtJEBvVUg",
+      "title": "AI Was Supposed to Replace Developers. Until Harvard Found a Problem",
+      "channel_id": "UC2KfmYEM4KCuA1ZurravgYw",
+      "channel_title": "Amigoscode",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-07T15:00:35Z",
+      "view_count": 68681,
+      "duration_minutes": 14,
+      "url": "https://www.youtube.com/watch?v=NIKtJEBvVUg"
+    },
+    {
+      "video_id": "4tChe14slMs",
+      "title": "The best new CSS of 2026",
+      "channel_id": "UCJZv4d5rbIKd4QHMPkcABCw",
+      "channel_title": "Kevin Powell",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-08T14:00:07Z",
+      "view_count": 33168,
+      "duration_minutes": 15,
+      "url": "https://www.youtube.com/watch?v=4tChe14slMs"
     }
   ]
 }

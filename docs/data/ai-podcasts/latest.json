@@ -1,7 +1,7 @@
 {
   "slug": "ai-podcasts",
   "title": "AI podcasts",
-  "generated_at": "2026-12-11T02:04:28.020622Z",
+  "generated_at": "2026-12-12T01:57:23.580298Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,7 +11,7 @@
       "handle": "UCJIfeSCssxSC_Dhc5s7woww",
       "source_type": "AI podcast",
       "channel_id": "UCJIfeSCssxSC_Dhc5s7woww",
-      "recent_video_count": 29
+      "recent_video_count": 24
     },
     {
       "name": "Dwarkesh Patel",
@@ -25,7 +25,7 @@
       "handle": "UCxBcwypKK-W3GHd_RZ9FZrQ",
       "source_type": "AI podcast",
       "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
-      "recent_video_count": 7
+      "recent_video_count": 4
     },
     {
       "name": "Cognitive Revolution",
@@ -81,14 +81,14 @@
       "handle": "UCKARTq-t5SPMzwtft8FWwnA",
       "source_type": "AI podcast",
       "channel_id": "UCKARTq-t5SPMzwtft8FWwnA",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "Machine Gods",
       "handle": "UCgx8lqX3QsHgH0bQq7-EHVg",
       "source_type": "AI podcast",
       "channel_id": "UCgx8lqX3QsHgH0bQq7-EHVg",
-      "recent_video_count": 10
+      "recent_video_count": 11
     },
     {
       "name": "AI Agents Podcast",
@@ -102,7 +102,7 @@
       "handle": "UCKelCK4ZaO6HeEI1KQjqzWA",
       "source_type": "AI podcast",
       "channel_id": "UCKelCK4ZaO6HeEI1KQjqzWA",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "Hard Fork",
@@ -116,7 +116,7 @@
       "handle": "UCMLtBahI5DMrt0NPvDSoIRQ",
       "source_type": "AI podcast",
       "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "recent_video_count": 13
+      "recent_video_count": 18
     },
     {
       "name": "Eye on AI",
@@ -144,7 +144,7 @@
       "handle": "UCG6qpjVnBTTT8wLGBygANOQ",
       "source_type": "AI podcast",
       "channel_id": "UCG6qpjVnBTTT8wLGBygANOQ",
-      "recent_video_count": 11
+      "recent_video_count": 10
     },
     {
       "name": "Interconnects",
@@ -186,7 +186,7 @@
       "handle": "UCRYY7IEbkHLH_ScJCu9eWDQ",
       "source_type": "AI podcast",
       "channel_id": "UCRYY7IEbkHLH_ScJCu9eWDQ",
-      "recent_video_count": 8
+      "recent_video_count": 9
     },
     {
       "name": "Software Engineering Daily",
@@ -214,7 +214,7 @@
       "handle": "UCXOtILmQEo3pL_1bJfUOFWw",
       "source_type": "AI podcast",
       "channel_id": "UCXOtILmQEo3pL_1bJfUOFWw",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "BG2Pod",
@@ -228,21 +228,21 @@
       "handle": "UC-DRzaGnL_vtBUpCFH5M0tg",
       "source_type": "AI podcast",
       "channel_id": "UC-DRzaGnL_vtBUpCFH5M0tg",
-      "recent_video_count": 18
+      "recent_video_count": 17
     },
     {
       "name": "Decoder with Nilay Patel",
       "handle": "UCYRwJnCWfBqFHEHrgc18FFw",
       "source_type": "AI podcast",
       "channel_id": "UCYRwJnCWfBqFHEHrgc18FFw",
-      "recent_video_count": 9
+      "recent_video_count": 6
     },
     {
       "name": "The Vergecast",
       "handle": "UCVHdvAX5-R8y5l9xp6nroBQ",
       "source_type": "AI podcast",
       "channel_id": "UCVHdvAX5-R8y5l9xp6nroBQ",
-      "recent_video_count": 10
+      "recent_video_count": 9
     },
     {
       "name": "AXRP",
@@ -256,7 +256,7 @@
       "handle": "UCXi7Hg2nSB40ujzM2CMtF-Q",
       "source_type": "AI podcast",
       "channel_id": "UCXi7Hg2nSB40ujzM2CMtF-Q",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "Gradient Dissent",
@@ -277,7 +277,7 @@
       "playlist_id": "PLnTmH22EvTFTtWJRPTNzosDIDblnSg0PD",
       "source_type": "AI podcast",
       "channel_id": "UCibEcNJENpWRshGjcfMndcw",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "The Changelog",
@@ -312,7 +312,7 @@
       "playlist_id": "PLuMcoKK9mKgHtW_o9h5sGO2vXrffKHwJL",
       "source_type": "AI podcast",
       "channel_id": "UCjIMtrzxYc0lblGhmOgC_CA",
-      "recent_video_count": 3
+      "recent_video_count": 1
     },
     {
       "name": "Google DeepMind: The Podcast",
@@ -340,10 +340,10 @@
       "playlist_id": "PL-BRtcBm4Yj4aKn72p4PjyqHh0ZQFdI1A",
       "source_type": "AI podcast",
       "channel_id": "UCafjal1QYJ3rb0Y9xZk1Ezg",
-      "recent_video_count": 4
+      "recent_video_count": 3
     }
   ],
-  "candidate_count": 194,
+  "candidate_count": 183,
   "results": [
     {
       "video_id": "oXqDllZfe5g",
@@ -352,7 +352,7 @@
       "channel_title": "a16z",
       "source_type": "AI podcast",
       "published_at": "2026-12-06T16:13:59Z",
-      "view_count": 700031,
+      "view_count": 746769,
       "duration_minutes": 47,
       "url": "https://www.youtube.com/watch?v=oXqDllZfe5g"
     },
@@ -363,7 +363,7 @@
       "channel_title": "Lex Clips",
       "source_type": "AI podcast",
       "published_at": "2026-12-07T01:00:11Z",
-      "view_count": 554904,
+      "view_count": 590407,
       "duration_minutes": 12,
       "url": "https://www.youtube.com/watch?v=_Hd7iIltxgI"
     },
@@ -374,20 +374,9 @@
       "channel_title": "Dwarkesh Patel",
       "source_type": "AI podcast",
       "published_at": "2026-12-07T19:52:08Z",
-      "view_count": 138364,
+      "view_count": 148407,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=2EyvKdkSy0M"
-    },
-    {
-      "video_id": "5x0J9ciLzOM",
-      "title": "What math can tell us about AI grief",
-      "channel_id": "UCgx8lqX3QsHgH0bQq7-EHVg",
-      "channel_title": "Machine Gods",
-      "source_type": "AI podcast",
-      "published_at": "2026-12-04T12:00:31Z",
-      "view_count": 33369,
-      "duration_minutes": 40,
-      "url": "https://www.youtube.com/watch?v=5x0J9ciLzOM"
     },
     {
       "video_id": "Xj37aSgvqPQ",
@@ -396,31 +385,31 @@
       "channel_title": "80,000 Hours",
       "source_type": "AI podcast",
       "published_at": "2026-12-08T17:49:34Z",
-      "view_count": 24094,
+      "view_count": 29992,
       "duration_minutes": 120,
       "url": "https://www.youtube.com/watch?v=Xj37aSgvqPQ"
     },
     {
-      "video_id": "KpqDOP3YoTo",
-      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
-      "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
-      "channel_title": "Latent Space",
+      "video_id": "lz_7g9xS-NU",
+      "title": "The AI encryption scare, explained",
+      "channel_id": "UCgx8lqX3QsHgH0bQq7-EHVg",
+      "channel_title": "Machine Gods",
       "source_type": "AI podcast",
-      "published_at": "2026-12-04T17:34:33Z",
-      "view_count": 22788,
-      "duration_minutes": 75,
-      "url": "https://www.youtube.com/watch?v=KpqDOP3YoTo"
+      "published_at": "2026-12-09T12:00:21Z",
+      "view_count": 20940,
+      "duration_minutes": 68,
+      "url": "https://www.youtube.com/watch?v=lz_7g9xS-NU"
     },
     {
-      "video_id": "1M9YWUU-Bjo",
-      "title": "AI Just Cracked Encryption. Don't Panic. (we're panicking)",
-      "channel_id": "UCghJTNTO9kcDeUFXMuSDGLQ",
-      "channel_title": "AI For Humans",
+      "video_id": "i5L_-FbDGIc",
+      "title": "Anthropic has a plan to stop itself from destroying the world",
+      "channel_id": "UCYRwJnCWfBqFHEHrgc18FFw",
+      "channel_title": "Decoder with Nilay Patel",
       "source_type": "AI podcast",
-      "published_at": "2026-12-04T14:45:08Z",
-      "view_count": 14321,
-      "duration_minutes": 53,
-      "url": "https://www.youtube.com/watch?v=1M9YWUU-Bjo"
+      "published_at": "2026-12-10T14:11:35Z",
+      "view_count": 13715,
+      "duration_minutes": 62,
+      "url": "https://www.youtube.com/watch?v=i5L_-FbDGIc"
     },
     {
       "video_id": "K-OL-2cSF08",
@@ -429,7 +418,7 @@
       "channel_title": "TBPN",
       "source_type": "AI podcast",
       "published_at": "2026-12-09T02:36:57Z",
-      "view_count": 11122,
+      "view_count": 11456,
       "duration_minutes": 32,
       "url": "https://www.youtube.com/watch?v=K-OL-2cSF08"
     },
@@ -440,20 +429,31 @@
       "channel_title": "The AI Daily Brief: Artificial Intelligence News",
       "source_type": "AI podcast",
       "published_at": "2026-12-09T16:29:51Z",
-      "view_count": 10174,
+      "view_count": 11023,
       "duration_minutes": 26,
       "url": "https://www.youtube.com/watch?v=aDG1bHODSIg"
     },
     {
-      "video_id": "i5L_-FbDGIc",
-      "title": "Anthropic has a plan to stop itself from destroying the world",
-      "channel_id": "UCYRwJnCWfBqFHEHrgc18FFw",
-      "channel_title": "Decoder with Nilay Patel",
+      "video_id": "DeUr_uC4fEo",
+      "title": "We Tested Nano Banana 3. It Fixed The Worst Thing About AI Images.",
+      "channel_id": "UCghJTNTO9kcDeUFXMuSDGLQ",
+      "channel_title": "AI For Humans",
       "source_type": "AI podcast",
-      "published_at": "2026-12-10T14:11:35Z",
-      "view_count": 9398,
-      "duration_minutes": 62,
-      "url": "https://www.youtube.com/watch?v=i5L_-FbDGIc"
+      "published_at": "2026-12-11T14:45:02Z",
+      "view_count": 7243,
+      "duration_minutes": 54,
+      "url": "https://www.youtube.com/watch?v=DeUr_uC4fEo"
+    },
+    {
+      "video_id": "NDv2pe5dN9w",
+      "title": "How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI",
+      "channel_id": "UCSI7h9hydQ40K5MJHnCrQvw",
+      "channel_title": "No Priors: AI, Machine Learning, Tech, & Startups",
+      "source_type": "AI podcast",
+      "published_at": "2026-12-10T11:00:35Z",
+      "view_count": 7002,
+      "duration_minutes": 49,
+      "url": "https://www.youtube.com/watch?v=NDv2pe5dN9w"
     }
   ]
 }
