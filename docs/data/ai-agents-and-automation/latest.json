@@ -1,7 +1,7 @@
 {
   "slug": "ai-agents-and-automation",
   "title": "AI agents and automation",
-  "generated_at": "2026-12-12T01:57:23.580298Z",
+  "generated_at": "2026-12-13T00:40:06.296846Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -25,7 +25,7 @@
       "handle": "@matthew_berman",
       "source_type": "AI agent and automation",
       "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "recent_video_count": 10
+      "recent_video_count": 11
     },
     {
       "name": "Cole Medin",
@@ -46,7 +46,7 @@
       "handle": "@NateHerk",
       "source_type": "AI agent and automation",
       "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
-      "recent_video_count": 16
+      "recent_video_count": 15
     },
     {
       "name": "Krish Naik",
@@ -95,7 +95,7 @@
       "handle": "@NetworkChuck",
       "source_type": "AI agent and automation",
       "channel_id": "UC9x0AN7BWHpCDHSm9NiJFJQ",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Greg Isenberg",
@@ -123,7 +123,7 @@
       "handle": "@WeightsBiases",
       "source_type": "AI agent and automation",
       "channel_id": "UCAoex7Afqs1bWf5Xy8xaSfQ",
-      "recent_video_count": 7
+      "recent_video_count": 5
     },
     {
       "name": "Hugging Face",
@@ -151,21 +151,21 @@
       "handle": "UC2UXDak6o7rBm23k3Vv5dww",
       "source_type": "AI agent and automation",
       "channel_id": "UC2UXDak6o7rBm23k3Vv5dww",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "Dave Ebbelaar",
       "handle": "UCn8ujwUInbJkBhffxqAPBVQ",
       "source_type": "AI agent and automation",
       "channel_id": "UCn8ujwUInbJkBhffxqAPBVQ",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Riley Brown",
       "handle": "UCMcoud_ZW7cfxeIugBflSBw",
       "source_type": "AI agent and automation",
       "channel_id": "UCMcoud_ZW7cfxeIugBflSBw",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "Sam Witteveen",
@@ -256,21 +256,21 @@
       "handle": "UCgoJjdR6-7AMu9fDitb6nVw",
       "source_type": "AI agent and automation",
       "channel_id": "UCgoJjdR6-7AMu9fDitb6nVw",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "Supabase",
       "handle": "UCNTVzV1InxHV-YR0fSajqPQ",
       "source_type": "AI agent and automation",
       "channel_id": "UCNTVzV1InxHV-YR0fSajqPQ",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Vercel",
       "handle": "UCLq8gNoee7oXM7MvTdjyQvA",
       "source_type": "AI agent and automation",
       "channel_id": "UCLq8gNoee7oXM7MvTdjyQvA",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Lovable",
@@ -333,7 +333,7 @@
       "handle": "UCiGWNa6QK6CiKPvv5-YPv8g",
       "source_type": "AI agent and automation",
       "channel_id": "UCiGWNa6QK6CiKPvv5-YPv8g",
-      "recent_video_count": 21
+      "recent_video_count": 22
     },
     {
       "name": "LowCode Agency",
@@ -357,19 +357,8 @@
       "recent_video_count": 6
     }
   ],
-  "candidate_count": 239,
+  "candidate_count": 233,
   "results": [
-    {
-      "video_id": "lOqIh3iZy6U",
-      "title": "Docker made a VM?? (Docker Sandboxes)",
-      "channel_id": "UC9x0AN7BWHpCDHSm9NiJFJQ",
-      "channel_title": "NetworkChuck",
-      "source_type": "AI agent and automation",
-      "published_at": "2026-12-05T23:16:09Z",
-      "view_count": 449941,
-      "duration_minutes": 26,
-      "url": "https://www.youtube.com/watch?v=lOqIh3iZy6U"
-    },
     {
       "video_id": "R8wQNWGAOM0",
       "title": "Nano Banana 3.0",
@@ -377,7 +366,7 @@
       "channel_title": "Prompt Engineering",
       "source_type": "AI agent and automation",
       "published_at": "2026-12-08T17:10:02Z",
-      "view_count": 241663,
+      "view_count": 252736,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=R8wQNWGAOM0"
     },
@@ -388,31 +377,20 @@
       "channel_title": "AI Engineer",
       "source_type": "AI agent and automation",
       "published_at": "2026-12-07T20:00:11Z",
-      "view_count": 180503,
+      "view_count": 187442,
       "duration_minutes": 16,
       "url": "https://www.youtube.com/watch?v=AnUH-wLTizU"
     },
     {
-      "video_id": "5C_l4yBFeq8",
-      "title": "AI Video Editing 1 Hour Course (+ how to make money with it)",
+      "video_id": "DmQOx8Hm9FA",
+      "title": "GPT‑6.3 Astra Might be The Most Powerful Model Ever Released",
       "channel_id": "UCbo-KbSjJDG6JWQ_MTZ_rNA",
       "channel_title": "Nick Saraev",
       "source_type": "AI agent and automation",
-      "published_at": "2026-12-05T15:12:40Z",
-      "view_count": 161191,
-      "duration_minutes": 57,
-      "url": "https://www.youtube.com/watch?v=5C_l4yBFeq8"
-    },
-    {
-      "video_id": "nWHyXioJVzQ",
-      "title": "AI News: One of the Wildest Weeks of the Year",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_title": "Matthew Berman",
-      "source_type": "AI agent and automation",
-      "published_at": "2026-12-05T18:34:43Z",
-      "view_count": 133021,
-      "duration_minutes": 23,
-      "url": "https://www.youtube.com/watch?v=nWHyXioJVzQ"
+      "published_at": "2026-12-11T20:16:32Z",
+      "view_count": 185475,
+      "duration_minutes": 14,
+      "url": "https://www.youtube.com/watch?v=DmQOx8Hm9FA"
     },
     {
       "video_id": "oYPrhYiPaMY",
@@ -421,9 +399,20 @@
       "channel_title": "Greg Isenberg",
       "source_type": "AI agent and automation",
       "published_at": "2026-12-09T20:30:09Z",
-      "view_count": 119439,
+      "view_count": 136743,
       "duration_minutes": 40,
       "url": "https://www.youtube.com/watch?v=oYPrhYiPaMY"
+    },
+    {
+      "video_id": "jgPRijtENYI",
+      "title": "GPT-6.3 Astra at work",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_title": "OpenAI",
+      "source_type": "AI agent and automation",
+      "published_at": "2026-12-11T22:21:53Z",
+      "view_count": 129219,
+      "duration_minutes": 0,
+      "url": "https://www.youtube.com/watch?v=jgPRijtENYI"
     },
     {
       "video_id": "TmtNq5pELvk",
@@ -432,7 +421,7 @@
       "channel_title": "IBM Technology",
       "source_type": "AI agent and automation",
       "published_at": "2026-12-06T12:00:05Z",
-      "view_count": 116120,
+      "view_count": 118372,
       "duration_minutes": 7,
       "url": "https://www.youtube.com/watch?v=TmtNq5pELvk"
     },
@@ -443,20 +432,9 @@
       "channel_title": "IndyDevDan",
       "source_type": "AI agent and automation",
       "published_at": "2026-12-07T14:00:35Z",
-      "view_count": 111994,
+      "view_count": 118043,
       "duration_minutes": 38,
       "url": "https://www.youtube.com/watch?v=NiFJ-ooQJIo"
-    },
-    {
-      "video_id": "2iyEefpRsUc",
-      "title": "The Meta Muse Charm is actually awesome",
-      "channel_id": "UCfQNB91qRP_5ILeu_S_bSkg",
-      "channel_title": "Alex Finn",
-      "source_type": "AI agent and automation",
-      "published_at": "2026-12-08T00:11:37Z",
-      "view_count": 88034,
-      "duration_minutes": 15,
-      "url": "https://www.youtube.com/watch?v=2iyEefpRsUc"
     },
     {
       "video_id": "GB_BtdCnAIE",
@@ -465,9 +443,31 @@
       "channel_title": "Tech With Tim",
       "source_type": "AI agent and automation",
       "published_at": "2026-12-06T15:43:32Z",
-      "view_count": 64919,
+      "view_count": 70120,
       "duration_minutes": 20,
       "url": "https://www.youtube.com/watch?v=GB_BtdCnAIE"
+    },
+    {
+      "video_id": "M9Yy1dAZEOY",
+      "title": "Uncensored Al Is More Powerful Than You Think... (Run It Now)",
+      "channel_id": "UCxVxcTULO9cFU6SB9qVaisQ",
+      "channel_title": "Jack Roberts",
+      "source_type": "AI agent and automation",
+      "published_at": "2026-12-07T12:10:35Z",
+      "view_count": 63759,
+      "duration_minutes": 18,
+      "url": "https://www.youtube.com/watch?v=M9Yy1dAZEOY"
+    },
+    {
+      "video_id": "4wldC25l3-k",
+      "title": "ChatGPT 6.3 Astra is the GREATEST AI model ever released",
+      "channel_id": "UCfQNB91qRP_5ILeu_S_bSkg",
+      "channel_title": "Alex Finn",
+      "source_type": "AI agent and automation",
+      "published_at": "2026-12-12T00:00:41Z",
+      "view_count": 57595,
+      "duration_minutes": 15,
+      "url": "https://www.youtube.com/watch?v=4wldC25l3-k"
     }
   ]
 }

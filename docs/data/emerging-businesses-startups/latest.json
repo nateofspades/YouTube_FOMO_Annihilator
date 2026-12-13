@@ -1,7 +1,7 @@
 {
   "slug": "emerging-businesses-startups",
   "title": "Emerging businesses and startups",
-  "generated_at": "2026-12-12T01:57:23.580298Z",
+  "generated_at": "2026-12-13T00:40:06.296846Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -46,7 +46,7 @@
       "handle": "@LennysPodcast",
       "source_type": "Independent creator",
       "channel_id": "UC6t1O76G0jYXOAoYCm153dA",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "20VC",
@@ -67,7 +67,7 @@
       "handle": "@mastersofscale_",
       "source_type": "Editorial/media",
       "channel_id": "UCiemDAS1bXMBTx3jIIOukFg",
-      "recent_video_count": 10
+      "recent_video_count": 8
     },
     {
       "name": "My First Million",
@@ -130,7 +130,7 @@
       "handle": "UC6hlQ0x6kPbAGjYkoz53cvA",
       "source_type": "Official company",
       "channel_id": "UC6hlQ0x6kPbAGjYkoz53cvA",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "Startup Grind",
@@ -144,14 +144,14 @@
       "handle": "@DavidSenra",
       "source_type": "Independent creator",
       "channel_id": "UCy2FPslt0LLPsIV0iukvHpQ",
-      "recent_video_count": 8
+      "recent_video_count": 7
     },
     {
       "name": "Starter Story",
       "handle": "UChhw6DlKKTQ9mYSpTfXUYqA",
       "source_type": "Additional curated source",
       "channel_id": "UChhw6DlKKTQ9mYSpTfXUYqA",
-      "recent_video_count": 8
+      "recent_video_count": 7
     },
     {
       "name": "Greg Isenberg",
@@ -165,7 +165,7 @@
       "handle": "UC-DRzaGnL_vtBUpCFH5M0tg",
       "source_type": "Additional curated source",
       "channel_id": "UC-DRzaGnL_vtBUpCFH5M0tg",
-      "recent_video_count": 17
+      "recent_video_count": 19
     },
     {
       "name": "The Logan Bartlett Show",
@@ -242,7 +242,7 @@
       "handle": "UC_oji6l_-xwhmZqCxRGuAXw",
       "source_type": "Additional curated source",
       "channel_id": "UC_oji6l_-xwhmZqCxRGuAXw",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "Lightspeed Venture Partners",
@@ -350,19 +350,8 @@
       "recent_video_count": 7
     }
   ],
-  "candidate_count": 220,
+  "candidate_count": 217,
   "results": [
-    {
-      "video_id": "7jWv2pUEPwU",
-      "title": "I Bought A $12K Home Near Hiroshima, Japan",
-      "channel_id": "UCH5_L3ytGbBziX0CLuYdQ1Q",
-      "channel_title": "CNBC Make It",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-05T15:00:36Z",
-      "view_count": 1298188,
-      "duration_minutes": 10,
-      "url": "https://www.youtube.com/watch?v=7jWv2pUEPwU"
-    },
     {
       "video_id": "9LOdZHkd2IY",
       "title": "The Side of Warren Buffett You Never Heard Of",
@@ -370,7 +359,7 @@
       "channel_title": "My First Million",
       "source_type": "Independent creator",
       "published_at": "2026-12-08T00:48:54Z",
-      "view_count": 1110715,
+      "view_count": 1188649,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=9LOdZHkd2IY"
     },
@@ -381,7 +370,7 @@
       "channel_title": "a16z",
       "source_type": "Venture capital",
       "published_at": "2026-12-06T16:13:59Z",
-      "view_count": 746669,
+      "view_count": 784411,
       "duration_minutes": 47,
       "url": "https://www.youtube.com/watch?v=oXqDllZfe5g"
     },
@@ -392,7 +381,7 @@
       "channel_title": "Codie Sanchez",
       "source_type": "Additional curated source",
       "published_at": "2026-12-06T16:15:03Z",
-      "view_count": 259994,
+      "view_count": 272704,
       "duration_minutes": 23,
       "url": "https://www.youtube.com/watch?v=_k3mY2g0cEs"
     },
@@ -403,7 +392,7 @@
       "channel_title": "General Catalyst",
       "source_type": "Additional curated source",
       "published_at": "2026-12-07T16:29:47Z",
-      "view_count": 190272,
+      "view_count": 213746,
       "duration_minutes": 0,
       "url": "https://www.youtube.com/watch?v=MBh7oWVlWYY"
     },
@@ -414,20 +403,9 @@
       "channel_title": "Slidebean",
       "source_type": "Official company",
       "published_at": "2026-12-07T12:45:15Z",
-      "view_count": 142779,
+      "view_count": 150019,
       "duration_minutes": 28,
       "url": "https://www.youtube.com/watch?v=8v0KLsoBuxA"
-    },
-    {
-      "video_id": "JPt21ArQ8Ec",
-      "title": "Robotics Hype vs. Reality | YC Paper Club",
-      "channel_id": "UCcefcZRL2oaA_uBNeo5UOWg",
-      "channel_title": "Y Combinator",
-      "source_type": "Accelerator",
-      "published_at": "2026-12-07T15:00:29Z",
-      "view_count": 126150,
-      "duration_minutes": 64,
-      "url": "https://www.youtube.com/watch?v=JPt21ArQ8Ec"
     },
     {
       "video_id": "oYPrhYiPaMY",
@@ -436,9 +414,20 @@
       "channel_title": "Greg Isenberg",
       "source_type": "Additional curated source",
       "published_at": "2026-12-09T20:30:09Z",
-      "view_count": 119439,
+      "view_count": 136716,
       "duration_minutes": 40,
       "url": "https://www.youtube.com/watch?v=oYPrhYiPaMY"
+    },
+    {
+      "video_id": "JPt21ArQ8Ec",
+      "title": "Robotics Hype vs. Reality | YC Paper Club",
+      "channel_id": "UCcefcZRL2oaA_uBNeo5UOWg",
+      "channel_title": "Y Combinator",
+      "source_type": "Accelerator",
+      "published_at": "2026-12-07T15:00:29Z",
+      "view_count": 133559,
+      "duration_minutes": 64,
+      "url": "https://www.youtube.com/watch?v=JPt21ArQ8Ec"
     },
     {
       "video_id": "l_gWvQ-BBCw",
@@ -447,7 +436,7 @@
       "channel_title": "Bloomberg Tech",
       "source_type": "Additional curated source",
       "published_at": "2026-12-08T17:00:09Z",
-      "view_count": 114473,
+      "view_count": 114821,
       "duration_minutes": 6,
       "url": "https://www.youtube.com/watch?v=l_gWvQ-BBCw"
     },
@@ -458,9 +447,20 @@
       "channel_title": "Starter Story",
       "source_type": "Additional curated source",
       "published_at": "2026-12-06T18:00:30Z",
-      "view_count": 92668,
+      "view_count": 101375,
       "duration_minutes": 24,
       "url": "https://www.youtube.com/watch?v=_QlLLz8TbzQ"
+    },
+    {
+      "video_id": "PJl4T1vZ-nI",
+      "title": "Why No Good Engineer Wants to Work at Meta | The Elon Musk No One Gets to See | Steve Jurvetson",
+      "channel_id": "UCf0PBRjhf0rF8fWBIxTuoWA",
+      "channel_title": "20VC with Harry Stebbings",
+      "source_type": "Venture capital",
+      "published_at": "2026-12-07T14:59:21Z",
+      "view_count": 86106,
+      "duration_minutes": 91,
+      "url": "https://www.youtube.com/watch?v=PJl4T1vZ-nI"
     }
   ]
 }

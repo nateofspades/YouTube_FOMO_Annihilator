@@ -1,7 +1,7 @@
 {
   "slug": "software-developer-tools",
   "title": "Software and developer tools",
-  "generated_at": "2026-12-12T01:57:23.580298Z",
+  "generated_at": "2026-12-13T00:40:06.296846Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,7 +11,7 @@
       "handle": "@GitHub",
       "source_type": "Official company",
       "channel_id": "UC7c3Kb6jYCRj4JOHHZTxKsQ",
-      "recent_video_count": 9
+      "recent_video_count": 10
     },
     {
       "name": "Google for Developers",
@@ -39,7 +39,7 @@
       "handle": "@googlecloudtech",
       "source_type": "Official company",
       "channel_id": "UCJS9pqu9BzkAMNTmzNMNhvg",
-      "recent_video_count": 16
+      "recent_video_count": 18
     },
     {
       "name": "Cloudflare",
@@ -258,7 +258,7 @@
       "handle": "UCmXmlB4-HJytD7wek0Uo97A",
       "source_type": "Additional curated source",
       "channel_id": "UCmXmlB4-HJytD7wek0Uo97A",
-      "recent_video_count": 8
+      "recent_video_count": 7
     },
     {
       "name": "ArjanCodes",
@@ -286,7 +286,7 @@
       "handle": "UCSWj8mqQCcrcBlXPi4ThRDQ",
       "source_type": "Additional curated source",
       "channel_id": "UCSWj8mqQCcrcBlXPi4ThRDQ",
-      "recent_video_count": 10
+      "recent_video_count": 8
     },
     {
       "name": "Bret Fisher Docker and DevOps",
@@ -321,7 +321,7 @@
       "handle": "UCRPMAqdtSgd0Ipeef7iFsKw",
       "source_type": "Additional curated source",
       "channel_id": "UCRPMAqdtSgd0Ipeef7iFsKw",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "CodeOpinion",
@@ -356,7 +356,7 @@
       "handle": "UCNTVzV1InxHV-YR0fSajqPQ",
       "source_type": "Additional curated source",
       "channel_id": "UCNTVzV1InxHV-YR0fSajqPQ",
-      "recent_video_count": 2
+      "recent_video_count": 1
     }
   ],
   "candidate_count": 104,
@@ -368,9 +368,20 @@
       "channel_title": "Fireship",
       "source_type": "Independent creator",
       "published_at": "2026-12-09T22:22:11Z",
-      "view_count": 1151896,
+      "view_count": 1228205,
       "duration_minutes": 5,
       "url": "https://www.youtube.com/watch?v=UiZvk0CbId4"
+    },
+    {
+      "video_id": "wr_RP850CIY",
+      "title": "What Googlers built with Gemini 4 Neon",
+      "channel_id": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+      "channel_title": "Google for Developers",
+      "source_type": "Official company",
+      "published_at": "2026-12-09T00:00:37Z",
+      "view_count": 696131,
+      "duration_minutes": 7,
+      "url": "https://www.youtube.com/watch?v=wr_RP850CIY"
     },
     {
       "video_id": "Id6T3Bv5BKc",
@@ -379,7 +390,7 @@
       "channel_title": "Computerphile",
       "source_type": "Additional curated source",
       "published_at": "2026-12-10T19:59:25Z",
-      "view_count": 254651,
+      "view_count": 297082,
       "duration_minutes": 20,
       "url": "https://www.youtube.com/watch?v=Id6T3Bv5BKc"
     },
@@ -390,20 +401,9 @@
       "channel_title": "NeetCode",
       "source_type": "Additional curated source",
       "published_at": "2026-12-07T14:30:33Z",
-      "view_count": 223465,
+      "view_count": 226818,
       "duration_minutes": 16,
       "url": "https://www.youtube.com/watch?v=J19Ye-l1oJ8"
-    },
-    {
-      "video_id": "wr_RP850CIY",
-      "title": "What Googlers built with Gemini 4 Neon",
-      "channel_id": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
-      "channel_title": "Google for Developers",
-      "source_type": "Official company",
-      "published_at": "2026-12-09T00:00:37Z",
-      "view_count": 179109,
-      "duration_minutes": 7,
-      "url": "https://www.youtube.com/watch?v=wr_RP850CIY"
     },
     {
       "video_id": "mTIDtdR4ap4",
@@ -412,7 +412,7 @@
       "channel_title": "KodeKloud",
       "source_type": "Additional curated source",
       "published_at": "2026-12-07T12:54:05Z",
-      "view_count": 133716,
+      "view_count": 143337,
       "duration_minutes": 3,
       "url": "https://www.youtube.com/watch?v=mTIDtdR4ap4"
     },
@@ -423,7 +423,7 @@
       "channel_title": "freeCodeCamp.org",
       "source_type": "Research institution",
       "published_at": "2026-12-09T17:29:20Z",
-      "view_count": 127244,
+      "view_count": 137545,
       "duration_minutes": 185,
       "url": "https://www.youtube.com/watch?v=mIIqpQvEkH8"
     },
@@ -434,7 +434,7 @@
       "channel_title": "TechWorld with Nana",
       "source_type": "Independent creator",
       "published_at": "2026-12-08T14:13:08Z",
-      "view_count": 77882,
+      "view_count": 105687,
       "duration_minutes": 8,
       "url": "https://www.youtube.com/watch?v=0spp_CRM3tQ"
     },
@@ -445,7 +445,7 @@
       "channel_title": "Traversy Media",
       "source_type": "Independent creator",
       "published_at": "2026-12-09T17:34:55Z",
-      "view_count": 69518,
+      "view_count": 74345,
       "duration_minutes": 17,
       "url": "https://www.youtube.com/watch?v=2Gq5Br-FNxs"
     },
@@ -456,7 +456,7 @@
       "channel_title": "Amigoscode",
       "source_type": "Additional curated source",
       "published_at": "2026-12-07T15:00:35Z",
-      "view_count": 68681,
+      "view_count": 70253,
       "duration_minutes": 14,
       "url": "https://www.youtube.com/watch?v=NIKtJEBvVUg"
     },
@@ -467,7 +467,7 @@
       "channel_title": "Kevin Powell",
       "source_type": "Additional curated source",
       "published_at": "2026-12-08T14:00:07Z",
-      "view_count": 33168,
+      "view_count": 34732,
       "duration_minutes": 15,
       "url": "https://www.youtube.com/watch?v=4tChe14slMs"
     }

@@ -1,7 +1,7 @@
 {
   "slug": "science-future-technology",
   "title": "Science and future technology",
-  "generated_at": "2026-12-12T01:57:23.580298Z",
+  "generated_at": "2026-12-13T00:40:06.296846Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,7 +11,7 @@
       "handle": "@kurzgesagt",
       "source_type": "Independent creator",
       "channel_id": "UCsXVk37bltHxD1rDPwtNM8Q",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Veritasium",
@@ -81,14 +81,14 @@
       "handle": "@EuropeanSpaceAgency",
       "source_type": "Government",
       "channel_id": "UCIBaDdAbGlFDeS33shmlD0A",
-      "recent_video_count": 6
+      "recent_video_count": 7
     },
     {
       "name": "Cleo Abram",
       "handle": "@CleoAbram",
       "source_type": "Editorial/media",
       "channel_id": "UC415bOPUcGSamy543abLmRA",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "Undecided",
@@ -139,7 +139,7 @@
       "handle": "@TwoBitDaVinci",
       "source_type": "Independent creator",
       "channel_id": "UCEgYhf84VjXDz-W7a9-rdCQ",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Branch Education",
@@ -153,7 +153,7 @@
       "handle": "UC6nSFpj9HTCZ5t-N3Rm3-HA",
       "source_type": "Additional curated source",
       "channel_id": "UC6nSFpj9HTCZ5t-N3Rm3-HA",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "3Blue1Brown",
@@ -230,7 +230,7 @@
       "handle": "UCJ0-OtVpF0wOKEqT2Z1HEtA",
       "source_type": "Additional curated source",
       "channel_id": "UCJ0-OtVpF0wOKEqT2Z1HEtA",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "GreatScott!",
@@ -307,7 +307,7 @@
       "handle": "UCogrSQkBJn1KF0N9I4oM7eQ",
       "source_type": "Additional curated source",
       "channel_id": "UCogrSQkBJn1KF0N9I4oM7eQ",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "The Royal Institution",
@@ -321,7 +321,7 @@
       "handle": "UCt5OA3LingpZBeEyPYmputQ",
       "source_type": "Additional curated source",
       "channel_id": "UCt5OA3LingpZBeEyPYmputQ",
-      "recent_video_count": 8
+      "recent_video_count": 9
     },
     {
       "name": "SpaceX",
@@ -342,7 +342,7 @@
       "handle": "UCxzC4EngIsMrPmbm6Nxvb-A",
       "source_type": "Additional curated source",
       "channel_id": "UCxzC4EngIsMrPmbm6Nxvb-A",
-      "recent_video_count": 4
+      "recent_video_count": 2
     },
     {
       "name": "Primal Space",
@@ -359,7 +359,7 @@
       "recent_video_count": 1
     }
   ],
-  "candidate_count": 99,
+  "candidate_count": 95,
   "results": [
     {
       "video_id": "A_5xGnBny0k",
@@ -368,31 +368,20 @@
       "channel_title": "Veritasium",
       "source_type": "Independent creator",
       "published_at": "2026-12-07T16:43:48Z",
-      "view_count": 7859747,
+      "view_count": 8361365,
       "duration_minutes": 37,
       "url": "https://www.youtube.com/watch?v=A_5xGnBny0k"
     },
     {
-      "video_id": "-V_CUW6mZTQ",
-      "title": "Indian Tutors are on a Different Level? (LATITY-019)",
-      "channel_id": "UCJ0-OtVpF0wOKEqT2Z1HEtA",
-      "channel_title": "ElectroBOOM",
+      "video_id": "nFXdIX-gfaY",
+      "title": "It’s Not a Matter Of If, But When...",
+      "channel_id": "UCqoAEDirJPjEUFcF2FklnBA",
+      "channel_title": "StarTalk",
       "source_type": "Additional curated source",
-      "published_at": "2026-12-05T16:00:18Z",
-      "view_count": 1861344,
-      "duration_minutes": 15,
-      "url": "https://www.youtube.com/watch?v=-V_CUW6mZTQ"
-    },
-    {
-      "video_id": "yn0CqeYfmTM",
-      "title": "Something Strange Is Going On With Quantum Computing",
-      "channel_id": "UC1yNl2E66ZzKApQdRuTQ4tw",
-      "channel_title": "Sabine Hossenfelder",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-08T16:00:22Z",
-      "view_count": 1557977,
-      "duration_minutes": 7,
-      "url": "https://www.youtube.com/watch?v=yn0CqeYfmTM"
+      "published_at": "2026-12-10T23:55:40Z",
+      "view_count": 1968490,
+      "duration_minutes": 21,
+      "url": "https://www.youtube.com/watch?v=nFXdIX-gfaY"
     },
     {
       "video_id": "G1hi8wvhDjk",
@@ -401,42 +390,20 @@
       "channel_title": "Everything Electric CARS",
       "source_type": "Editorial/media",
       "published_at": "2026-12-08T17:00:00Z",
-      "view_count": 1522109,
+      "view_count": 1648118,
       "duration_minutes": 52,
       "url": "https://www.youtube.com/watch?v=G1hi8wvhDjk"
     },
     {
-      "video_id": "ejuC3R4LAsE",
-      "title": "The Metric System Won, America Just Hasn’t Admitted It",
-      "channel_id": "UCqoAEDirJPjEUFcF2FklnBA",
-      "channel_title": "StarTalk",
+      "video_id": "yn0CqeYfmTM",
+      "title": "Something Strange Is Going On With Quantum Computing",
+      "channel_id": "UC1yNl2E66ZzKApQdRuTQ4tw",
+      "channel_title": "Sabine Hossenfelder",
       "source_type": "Additional curated source",
-      "published_at": "2026-12-08T23:04:10Z",
-      "view_count": 1469076,
-      "duration_minutes": 29,
-      "url": "https://www.youtube.com/watch?v=ejuC3R4LAsE"
-    },
-    {
-      "video_id": "d2jE022Zg6M",
-      "title": "How Old Are You On Each Planet?",
-      "channel_id": "UC415bOPUcGSamy543abLmRA",
-      "channel_title": "Cleo Abram",
-      "source_type": "Editorial/media",
-      "published_at": "2026-12-05T15:28:29Z",
-      "view_count": 1279664,
-      "duration_minutes": 1,
-      "url": "https://www.youtube.com/watch?v=d2jE022Zg6M"
-    },
-    {
-      "video_id": "_wpj-7r_Exs",
-      "title": "A New Way to Achieve Nuclear Fusion: Pacific Fusion",
-      "channel_id": "UCR1IuLEqb6UEA_zQ81kwXfg",
-      "channel_title": "Real Engineering",
-      "source_type": "Independent creator",
-      "published_at": "2026-12-05T16:00:06Z",
-      "view_count": 1269907,
-      "duration_minutes": 24,
-      "url": "https://www.youtube.com/watch?v=_wpj-7r_Exs"
+      "published_at": "2026-12-08T16:00:22Z",
+      "view_count": 1604590,
+      "duration_minutes": 7,
+      "url": "https://www.youtube.com/watch?v=yn0CqeYfmTM"
     },
     {
       "video_id": "_ak28Nr7JAU",
@@ -445,9 +412,20 @@
       "channel_title": "Kurzgesagt – In a Nutshell",
       "source_type": "Independent creator",
       "published_at": "2026-12-07T15:00:03Z",
-      "view_count": 1128181,
+      "view_count": 1184703,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=_ak28Nr7JAU"
+    },
+    {
+      "video_id": "Qltb4iDnizw",
+      "title": "A Pump With No Moving Parts",
+      "channel_id": "UCEIwxahdLz7bap-VDs9h35A",
+      "channel_title": "Steve Mould",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-10T19:09:50Z",
+      "view_count": 996850,
+      "duration_minutes": 12,
+      "url": "https://www.youtube.com/watch?v=Qltb4iDnizw"
     },
     {
       "video_id": "sdqmf-ZuWJ4",
@@ -456,7 +434,7 @@
       "channel_title": "NASA",
       "source_type": "Government",
       "published_at": "2026-12-07T21:20:28Z",
-      "view_count": 874855,
+      "view_count": 899249,
       "duration_minutes": 48,
       "url": "https://www.youtube.com/watch?v=sdqmf-ZuWJ4"
     },
@@ -467,9 +445,31 @@
       "channel_title": "PBS Space Time",
       "source_type": "Editorial/media",
       "published_at": "2026-12-10T21:15:34Z",
-      "view_count": 731455,
+      "view_count": 890447,
       "duration_minutes": 18,
       "url": "https://www.youtube.com/watch?v=mkxTZFecvJU"
+    },
+    {
+      "video_id": "bfFz14OKeaE",
+      "title": "Why Nobody Can Prove Cargo Sails Actually Save Fuel",
+      "channel_id": "UCjtUS7-SZTi6pXjUbzGHQCg",
+      "channel_title": "Undecided with Matt Ferrell",
+      "source_type": "Independent creator",
+      "published_at": "2026-12-08T13:16:56Z",
+      "view_count": 542734,
+      "duration_minutes": 15,
+      "url": "https://www.youtube.com/watch?v=bfFz14OKeaE"
+    },
+    {
+      "video_id": "8kQpRqnscqQ",
+      "title": "First Mind-Blowing Images from Roman Space Telescope",
+      "channel_id": "UCciQ8wFcVoIIMi-lfu8-cjQ",
+      "channel_title": "Anton Petrov",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-11T22:00:14Z",
+      "view_count": 386421,
+      "duration_minutes": 21,
+      "url": "https://www.youtube.com/watch?v=8kQpRqnscqQ"
     }
   ]
 }

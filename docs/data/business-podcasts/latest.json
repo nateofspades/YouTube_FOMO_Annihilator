@@ -1,7 +1,7 @@
 {
   "slug": "business-podcasts",
   "title": "Business podcasts",
-  "generated_at": "2026-12-12T01:57:23.580298Z",
+  "generated_at": "2026-12-13T00:40:06.296846Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -32,7 +32,7 @@
       "handle": "@allin",
       "source_type": "Business podcast",
       "channel_id": "UCESLZhusAkFfsNsApnjF_Cg",
-      "recent_video_count": 5
+      "recent_video_count": 6
     },
     {
       "name": "Guy Raz / How I Built This",
@@ -53,14 +53,14 @@
       "handle": "@LennysPodcast",
       "source_type": "Business podcast",
       "channel_id": "UC6t1O76G0jYXOAoYCm153dA",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "Masters of Scale",
       "handle": "@MastersofScale_",
       "source_type": "Business podcast",
       "channel_id": "UCiemDAS1bXMBTx3jIIOukFg",
-      "recent_video_count": 10
+      "recent_video_count": 8
     },
     {
       "name": "Invest Like The Best",
@@ -102,7 +102,7 @@
       "handle": "@TheProfGPod",
       "source_type": "Business podcast",
       "channel_id": "UC1E1SVcVyU3ntWMSQEp38Yw",
-      "recent_video_count": 11
+      "recent_video_count": 13
     },
     {
       "name": "Pivot with Kara Swisher and Scott Galloway",
@@ -158,7 +158,7 @@
       "handle": "UCGX7nGXpz-CmO_Arg-cgJ7A",
       "source_type": "Business podcast",
       "channel_id": "UCGX7nGXpz-CmO_Arg-cgJ7A",
-      "recent_video_count": 35
+      "recent_video_count": 29
     },
     {
       "name": "The Jordan Harbinger Show",
@@ -221,7 +221,7 @@
       "handle": "UCly3md3CbnTFJP83lVUEcjw",
       "source_type": "Business podcast",
       "channel_id": "UCly3md3CbnTFJP83lVUEcjw",
-      "recent_video_count": 13
+      "recent_video_count": 12
     },
     {
       "name": "Marketing Against the Grain",
@@ -235,7 +235,7 @@
       "handle": "UCTJmkA2-u7Kyblm5_P6tKdA",
       "source_type": "Business podcast",
       "channel_id": "UCTJmkA2-u7Kyblm5_P6tKdA",
-      "recent_video_count": 16
+      "recent_video_count": 15
     },
     {
       "name": "The Colin and Samir Show",
@@ -249,7 +249,7 @@
       "playlist_id": "PLkL7BvJXiqSQu3i72hSrG4vUkDuaneHuB",
       "source_type": "Business podcast",
       "channel_id": "UCIaH-gZIVC432YRjNVvnyCA",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "The School of Greatness",
@@ -298,7 +298,7 @@
       "playlist_id": "PLQHTakJAwGLMQxKVlKUVpC7aiYTZ2j2J9",
       "source_type": "Business podcast",
       "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "The Futur Podcast",
@@ -350,7 +350,7 @@
       "recent_video_count": 0
     }
   ],
-  "candidate_count": 259,
+  "candidate_count": 252,
   "results": [
     {
       "video_id": "9UfsMYCzwuQ",
@@ -359,7 +359,7 @@
       "channel_title": "The Diary Of A CEO",
       "source_type": "Business podcast",
       "published_at": "2026-12-07T08:00:26Z",
-      "view_count": 2578423,
+      "view_count": 2746452,
       "duration_minutes": 109,
       "url": "https://www.youtube.com/watch?v=9UfsMYCzwuQ"
     },
@@ -370,7 +370,7 @@
       "channel_title": "My First Million",
       "source_type": "Business podcast",
       "published_at": "2026-12-08T00:48:54Z",
-      "view_count": 1110715,
+      "view_count": 1188706,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=9LOdZHkd2IY"
     },
@@ -381,7 +381,7 @@
       "channel_title": "a16z",
       "source_type": "Business podcast",
       "published_at": "2026-12-06T16:13:59Z",
-      "view_count": 746769,
+      "view_count": 784411,
       "duration_minutes": 47,
       "url": "https://www.youtube.com/watch?v=oXqDllZfe5g"
     },
@@ -392,7 +392,7 @@
       "channel_title": "Colin and Samir",
       "source_type": "Business podcast",
       "published_at": "2026-12-07T14:00:22Z",
-      "view_count": 542629,
+      "view_count": 577952,
       "duration_minutes": 107,
       "url": "https://www.youtube.com/watch?v=nsHR8mtFp2c"
     },
@@ -403,9 +403,20 @@
       "channel_title": "PBD Podcast",
       "source_type": "Business podcast",
       "published_at": "2026-12-07T16:39:40Z",
-      "view_count": 441178,
+      "view_count": 444577,
       "duration_minutes": 139,
       "url": "https://www.youtube.com/watch?v=sIiB7yNhPK4"
+    },
+    {
+      "video_id": "6wnC6cTiHW0",
+      "title": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
+      "channel_id": "UCESLZhusAkFfsNsApnjF_Cg",
+      "channel_title": "All-In Podcast",
+      "source_type": "Business podcast",
+      "published_at": "2026-12-12T02:02:43Z",
+      "view_count": 433578,
+      "duration_minutes": 84,
+      "url": "https://www.youtube.com/watch?v=6wnC6cTiHW0"
     },
     {
       "video_id": "u7UukWM2lNw",
@@ -414,7 +425,7 @@
       "channel_title": "Pivot with Kara Swisher and Scott Galloway",
       "source_type": "Business podcast",
       "published_at": "2026-12-08T14:00:35Z",
-      "view_count": 299673,
+      "view_count": 302434,
       "duration_minutes": 59,
       "url": "https://www.youtube.com/watch?v=u7UukWM2lNw"
     },
@@ -425,20 +436,9 @@
       "channel_title": "The Iced Coffee Hour",
       "source_type": "Business podcast",
       "published_at": "2026-12-06T17:00:33Z",
-      "view_count": 289534,
+      "view_count": 299909,
       "duration_minutes": 138,
       "url": "https://www.youtube.com/watch?v=cbyj_qVXrnw"
-    },
-    {
-      "video_id": "NC4olbz1JXk",
-      "title": "Chamath: Nvidia May Never Be the Same, Even With Jensen Back",
-      "channel_id": "UCESLZhusAkFfsNsApnjF_Cg",
-      "channel_title": "All-In Podcast",
-      "source_type": "Business podcast",
-      "published_at": "2026-12-05T18:39:58Z",
-      "view_count": 255212,
-      "duration_minutes": 2,
-      "url": "https://www.youtube.com/watch?v=NC4olbz1JXk"
     },
     {
       "video_id": "Lrew77330hc",
@@ -447,7 +447,7 @@
       "channel_title": "Alex Hormozi",
       "source_type": "Business podcast",
       "published_at": "2026-12-06T20:00:23Z",
-      "view_count": 246499,
+      "view_count": 258458,
       "duration_minutes": 45,
       "url": "https://www.youtube.com/watch?v=Lrew77330hc"
     },
@@ -458,7 +458,7 @@
       "channel_title": "The Prof G Pod – Scott Galloway",
       "source_type": "Business podcast",
       "published_at": "2026-12-10T21:00:16Z",
-      "view_count": 152060,
+      "view_count": 189611,
       "duration_minutes": 46,
       "url": "https://www.youtube.com/watch?v=fTyvUGFzVfg"
     }
