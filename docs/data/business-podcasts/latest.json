@@ -1,7 +1,7 @@
 {
   "slug": "business-podcasts",
   "title": "Business podcasts",
-  "generated_at": "2026-12-13T00:40:06.296846Z",
+  "generated_at": "2026-12-14T00:13:50.120361Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -18,7 +18,7 @@
       "handle": "@MyFirstMillionPod",
       "source_type": "Business podcast",
       "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
-      "recent_video_count": 11
+      "recent_video_count": 9
     },
     {
       "name": "Acquired",
@@ -32,7 +32,7 @@
       "handle": "@allin",
       "source_type": "Business podcast",
       "channel_id": "UCESLZhusAkFfsNsApnjF_Cg",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "Guy Raz / How I Built This",
@@ -60,7 +60,7 @@
       "handle": "@MastersofScale_",
       "source_type": "Business podcast",
       "channel_id": "UCiemDAS1bXMBTx3jIIOukFg",
-      "recent_video_count": 8
+      "recent_video_count": 9
     },
     {
       "name": "Invest Like The Best",
@@ -74,7 +74,7 @@
       "handle": "@tkppodcast",
       "source_type": "Business podcast",
       "channel_id": "UCLtTf_uKt0Itd0NG7txrwXA",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "This Week in Startups",
@@ -95,14 +95,14 @@
       "handle": "@a16z",
       "source_type": "Business podcast",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "recent_video_count": 10
+      "recent_video_count": 9
     },
     {
       "name": "The Prof G Pod – Scott Galloway",
       "handle": "@TheProfGPod",
       "source_type": "Business podcast",
       "channel_id": "UC1E1SVcVyU3ntWMSQEp38Yw",
-      "recent_video_count": 13
+      "recent_video_count": 14
     },
     {
       "name": "Pivot with Kara Swisher and Scott Galloway",
@@ -130,7 +130,7 @@
       "handle": "@AlexHormozi",
       "source_type": "Business podcast",
       "channel_id": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "recent_video_count": 20
+      "recent_video_count": 19
     },
     {
       "name": "Startups for the Rest of Us",
@@ -172,7 +172,7 @@
       "handle": "UCMSYZVlQmyG8_2MkIKzg0kw",
       "source_type": "Business podcast",
       "channel_id": "UCMSYZVlQmyG8_2MkIKzg0kw",
-      "recent_video_count": 12
+      "recent_video_count": 11
     },
     {
       "name": "The Money Mondays",
@@ -193,7 +193,7 @@
       "handle": "UCncFI0XEvTu7k4er6BgVN9g",
       "source_type": "Business podcast",
       "channel_id": "UCncFI0XEvTu7k4er6BgVN9g",
-      "recent_video_count": 13
+      "recent_video_count": 15
     },
     {
       "name": "Smart Passive Income",
@@ -235,7 +235,7 @@
       "handle": "UCTJmkA2-u7Kyblm5_P6tKdA",
       "source_type": "Business podcast",
       "channel_id": "UCTJmkA2-u7Kyblm5_P6tKdA",
-      "recent_video_count": 15
+      "recent_video_count": 14
     },
     {
       "name": "The Colin and Samir Show",
@@ -249,7 +249,7 @@
       "playlist_id": "PLkL7BvJXiqSQu3i72hSrG4vUkDuaneHuB",
       "source_type": "Business podcast",
       "channel_id": "UCIaH-gZIVC432YRjNVvnyCA",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "The School of Greatness",
@@ -319,7 +319,7 @@
       "playlist_id": "PLx2VRNuTQZgbxunK7mZD3FY1IhKxCbs5b",
       "source_type": "Business podcast",
       "channel_id": "UChpWgrkJY_i7F6wwI_TOnrg",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "The SaaS Podcast",
@@ -350,7 +350,7 @@
       "recent_video_count": 0
     }
   ],
-  "candidate_count": 252,
+  "candidate_count": 248,
   "results": [
     {
       "video_id": "9UfsMYCzwuQ",
@@ -359,7 +359,7 @@
       "channel_title": "The Diary Of A CEO",
       "source_type": "Business podcast",
       "published_at": "2026-12-07T08:00:26Z",
-      "view_count": 2746452,
+      "view_count": 2945634,
       "duration_minutes": 109,
       "url": "https://www.youtube.com/watch?v=9UfsMYCzwuQ"
     },
@@ -370,20 +370,9 @@
       "channel_title": "My First Million",
       "source_type": "Business podcast",
       "published_at": "2026-12-08T00:48:54Z",
-      "view_count": 1188706,
+      "view_count": 1211951,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=9LOdZHkd2IY"
-    },
-    {
-      "video_id": "oXqDllZfe5g",
-      "title": "OpenAI CEO on Where AI Takes Us Next",
-      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "channel_title": "a16z",
-      "source_type": "Business podcast",
-      "published_at": "2026-12-06T16:13:59Z",
-      "view_count": 784411,
-      "duration_minutes": 47,
-      "url": "https://www.youtube.com/watch?v=oXqDllZfe5g"
     },
     {
       "video_id": "nsHR8mtFp2c",
@@ -392,20 +381,9 @@
       "channel_title": "Colin and Samir",
       "source_type": "Business podcast",
       "published_at": "2026-12-07T14:00:22Z",
-      "view_count": 577952,
+      "view_count": 611759,
       "duration_minutes": 107,
       "url": "https://www.youtube.com/watch?v=nsHR8mtFp2c"
-    },
-    {
-      "video_id": "sIiB7yNhPK4",
-      "title": "JD Vance & the GOP Civil War, Layoffs Surge 71% & Bitcoin Crashes | PBD #902",
-      "channel_id": "UCGX7nGXpz-CmO_Arg-cgJ7A",
-      "channel_title": "PBD Podcast",
-      "source_type": "Business podcast",
-      "published_at": "2026-12-07T16:39:40Z",
-      "view_count": 444577,
-      "duration_minutes": 139,
-      "url": "https://www.youtube.com/watch?v=sIiB7yNhPK4"
     },
     {
       "video_id": "6wnC6cTiHW0",
@@ -414,9 +392,20 @@
       "channel_title": "All-In Podcast",
       "source_type": "Business podcast",
       "published_at": "2026-12-12T02:02:43Z",
-      "view_count": 433578,
+      "view_count": 600226,
       "duration_minutes": 84,
       "url": "https://www.youtube.com/watch?v=6wnC6cTiHW0"
+    },
+    {
+      "video_id": "sIiB7yNhPK4",
+      "title": "JD Vance & the GOP Civil War, Layoffs Surge 71% & Bitcoin Crashes | PBD #902",
+      "channel_id": "UCGX7nGXpz-CmO_Arg-cgJ7A",
+      "channel_title": "PBD Podcast",
+      "source_type": "Business podcast",
+      "published_at": "2026-12-07T16:39:40Z",
+      "view_count": 447769,
+      "duration_minutes": 139,
+      "url": "https://www.youtube.com/watch?v=sIiB7yNhPK4"
     },
     {
       "video_id": "u7UukWM2lNw",
@@ -425,31 +414,9 @@
       "channel_title": "Pivot with Kara Swisher and Scott Galloway",
       "source_type": "Business podcast",
       "published_at": "2026-12-08T14:00:35Z",
-      "view_count": 302434,
+      "view_count": 304652,
       "duration_minutes": 59,
       "url": "https://www.youtube.com/watch?v=u7UukWM2lNw"
-    },
-    {
-      "video_id": "cbyj_qVXrnw",
-      "title": "Houston Crosta Breaks Silence on WhistlinDiesel, Stolen Cars & Destroying a $2.5M Koenigsegg",
-      "channel_id": "UCMSYZVlQmyG8_2MkIKzg0kw",
-      "channel_title": "The Iced Coffee Hour",
-      "source_type": "Business podcast",
-      "published_at": "2026-12-06T17:00:33Z",
-      "view_count": 299909,
-      "duration_minutes": 138,
-      "url": "https://www.youtube.com/watch?v=cbyj_qVXrnw"
-    },
-    {
-      "video_id": "Lrew77330hc",
-      "title": "15 Brutal Business Lessons I Learned in 2026",
-      "channel_id": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "channel_title": "Alex Hormozi",
-      "source_type": "Business podcast",
-      "published_at": "2026-12-06T20:00:23Z",
-      "view_count": 258458,
-      "duration_minutes": 45,
-      "url": "https://www.youtube.com/watch?v=Lrew77330hc"
     },
     {
       "video_id": "fTyvUGFzVfg",
@@ -458,9 +425,42 @@
       "channel_title": "The Prof G Pod – Scott Galloway",
       "source_type": "Business podcast",
       "published_at": "2026-12-10T21:00:16Z",
-      "view_count": 189611,
+      "view_count": 225641,
       "duration_minutes": 46,
       "url": "https://www.youtube.com/watch?v=fTyvUGFzVfg"
+    },
+    {
+      "video_id": "oYPrhYiPaMY",
+      "title": "Build a 1-Person Business with AI Agents",
+      "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
+      "channel_title": "Greg Isenberg",
+      "source_type": "Business podcast",
+      "published_at": "2026-12-09T20:30:09Z",
+      "view_count": 153261,
+      "duration_minutes": 40,
+      "url": "https://www.youtube.com/watch?v=oYPrhYiPaMY"
+    },
+    {
+      "video_id": "IArSNbAXrVU",
+      "title": "Tom Lee says \"This is it.\" | TCAF 272",
+      "channel_id": "UCBRpqrzuuqE8TZcWw75JSdw",
+      "channel_title": "The Compound",
+      "source_type": "Business podcast",
+      "published_at": "2026-12-11T11:00:29Z",
+      "view_count": 149730,
+      "duration_minutes": 50,
+      "url": "https://www.youtube.com/watch?v=IArSNbAXrVU"
+    },
+    {
+      "video_id": "JPt21ArQ8Ec",
+      "title": "Robotics Hype vs. Reality | YC Paper Club",
+      "channel_id": "UCcefcZRL2oaA_uBNeo5UOWg",
+      "channel_title": "Y Combinator",
+      "source_type": "Business podcast",
+      "published_at": "2026-12-07T15:00:29Z",
+      "view_count": 139597,
+      "duration_minutes": 64,
+      "url": "https://www.youtube.com/watch?v=JPt21ArQ8Ec"
     }
   ]
 }

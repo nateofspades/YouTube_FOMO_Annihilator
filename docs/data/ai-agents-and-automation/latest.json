@@ -1,7 +1,7 @@
 {
   "slug": "ai-agents-and-automation",
   "title": "AI agents and automation",
-  "generated_at": "2026-12-13T00:40:06.296846Z",
+  "generated_at": "2026-12-14T00:13:50.120361Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -25,7 +25,7 @@
       "handle": "@matthew_berman",
       "source_type": "AI agent and automation",
       "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "recent_video_count": 11
+      "recent_video_count": 12
     },
     {
       "name": "Cole Medin",
@@ -88,7 +88,7 @@
       "handle": "@TechWithTim",
       "source_type": "AI agent and automation",
       "channel_id": "UC4JX40jDee_tINbkjycV4Sg",
-      "recent_video_count": 12
+      "recent_video_count": 11
     },
     {
       "name": "NetworkChuck",
@@ -102,7 +102,7 @@
       "handle": "@GregIsenberg",
       "source_type": "AI agent and automation",
       "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
-      "recent_video_count": 15
+      "recent_video_count": 13
     },
     {
       "name": "How I AI",
@@ -249,7 +249,7 @@
       "handle": "UC6YYHJzM6PhZ2Yey9BQiUaw",
       "source_type": "AI agent and automation",
       "channel_id": "UC6YYHJzM6PhZ2Yey9BQiUaw",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Replit",
@@ -284,7 +284,7 @@
       "handle": "UCPzGwk1N5ea7sV3S2c2x1kg",
       "source_type": "AI agent and automation",
       "channel_id": "UCPzGwk1N5ea7sV3S2c2x1kg",
-      "recent_video_count": 7
+      "recent_video_count": 6
     },
     {
       "name": "Matt Pocock",
@@ -319,7 +319,7 @@
       "handle": "UCWTyktbw5JYoSBduu8LsBgQ",
       "source_type": "AI agent and automation",
       "channel_id": "UCWTyktbw5JYoSBduu8LsBgQ",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "AI Engineer",
@@ -333,7 +333,7 @@
       "handle": "UCiGWNa6QK6CiKPvv5-YPv8g",
       "source_type": "AI agent and automation",
       "channel_id": "UCiGWNa6QK6CiKPvv5-YPv8g",
-      "recent_video_count": 22
+      "recent_video_count": 23
     },
     {
       "name": "LowCode Agency",
@@ -354,10 +354,10 @@
       "handle": "UCDq7SjbgRKty5TgGafW8Clg",
       "source_type": "AI agent and automation",
       "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
-      "recent_video_count": 6
+      "recent_video_count": 5
     }
   ],
-  "candidate_count": 233,
+  "candidate_count": 230,
   "results": [
     {
       "video_id": "R8wQNWGAOM0",
@@ -366,20 +366,9 @@
       "channel_title": "Prompt Engineering",
       "source_type": "AI agent and automation",
       "published_at": "2026-12-08T17:10:02Z",
-      "view_count": 252736,
+      "view_count": 258827,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=R8wQNWGAOM0"
-    },
-    {
-      "video_id": "AnUH-wLTizU",
-      "title": "I deleted 90% of my harness (And It Got Better) — Philipp Schmid, Google DeepMind",
-      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
-      "channel_title": "AI Engineer",
-      "source_type": "AI agent and automation",
-      "published_at": "2026-12-07T20:00:11Z",
-      "view_count": 187442,
-      "duration_minutes": 16,
-      "url": "https://www.youtube.com/watch?v=AnUH-wLTizU"
     },
     {
       "video_id": "DmQOx8Hm9FA",
@@ -388,20 +377,20 @@
       "channel_title": "Nick Saraev",
       "source_type": "AI agent and automation",
       "published_at": "2026-12-11T20:16:32Z",
-      "view_count": 185475,
+      "view_count": 208328,
       "duration_minutes": 14,
       "url": "https://www.youtube.com/watch?v=DmQOx8Hm9FA"
     },
     {
-      "video_id": "oYPrhYiPaMY",
-      "title": "Build a 1-Person Business with AI Agents",
-      "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
-      "channel_title": "Greg Isenberg",
+      "video_id": "AnUH-wLTizU",
+      "title": "I deleted 90% of my harness (And It Got Better) — Philipp Schmid, Google DeepMind",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "channel_title": "AI Engineer",
       "source_type": "AI agent and automation",
-      "published_at": "2026-12-09T20:30:09Z",
-      "view_count": 136743,
-      "duration_minutes": 40,
-      "url": "https://www.youtube.com/watch?v=oYPrhYiPaMY"
+      "published_at": "2026-12-07T20:00:11Z",
+      "view_count": 193079,
+      "duration_minutes": 16,
+      "url": "https://www.youtube.com/watch?v=AnUH-wLTizU"
     },
     {
       "video_id": "jgPRijtENYI",
@@ -410,20 +399,20 @@
       "channel_title": "OpenAI",
       "source_type": "AI agent and automation",
       "published_at": "2026-12-11T22:21:53Z",
-      "view_count": 129219,
+      "view_count": 161455,
       "duration_minutes": 0,
       "url": "https://www.youtube.com/watch?v=jgPRijtENYI"
     },
     {
-      "video_id": "TmtNq5pELvk",
-      "title": "What Is Semantic Routing? Smarter Model Selection for AI Agents",
-      "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
-      "channel_title": "IBM Technology",
+      "video_id": "oYPrhYiPaMY",
+      "title": "Build a 1-Person Business with AI Agents",
+      "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
+      "channel_title": "Greg Isenberg",
       "source_type": "AI agent and automation",
-      "published_at": "2026-12-06T12:00:05Z",
-      "view_count": 118372,
-      "duration_minutes": 7,
-      "url": "https://www.youtube.com/watch?v=TmtNq5pELvk"
+      "published_at": "2026-12-09T20:30:09Z",
+      "view_count": 153261,
+      "duration_minutes": 40,
+      "url": "https://www.youtube.com/watch?v=oYPrhYiPaMY"
     },
     {
       "video_id": "NiFJ-ooQJIo",
@@ -432,31 +421,9 @@
       "channel_title": "IndyDevDan",
       "source_type": "AI agent and automation",
       "published_at": "2026-12-07T14:00:35Z",
-      "view_count": 118043,
+      "view_count": 123102,
       "duration_minutes": 38,
       "url": "https://www.youtube.com/watch?v=NiFJ-ooQJIo"
-    },
-    {
-      "video_id": "GB_BtdCnAIE",
-      "title": "The Best Local AI Model for Every Budget in 2026 (Full Guide)",
-      "channel_id": "UC4JX40jDee_tINbkjycV4Sg",
-      "channel_title": "Tech With Tim",
-      "source_type": "AI agent and automation",
-      "published_at": "2026-12-06T15:43:32Z",
-      "view_count": 70120,
-      "duration_minutes": 20,
-      "url": "https://www.youtube.com/watch?v=GB_BtdCnAIE"
-    },
-    {
-      "video_id": "M9Yy1dAZEOY",
-      "title": "Uncensored Al Is More Powerful Than You Think... (Run It Now)",
-      "channel_id": "UCxVxcTULO9cFU6SB9qVaisQ",
-      "channel_title": "Jack Roberts",
-      "source_type": "AI agent and automation",
-      "published_at": "2026-12-07T12:10:35Z",
-      "view_count": 63759,
-      "duration_minutes": 18,
-      "url": "https://www.youtube.com/watch?v=M9Yy1dAZEOY"
     },
     {
       "video_id": "4wldC25l3-k",
@@ -465,9 +432,42 @@
       "channel_title": "Alex Finn",
       "source_type": "AI agent and automation",
       "published_at": "2026-12-12T00:00:41Z",
-      "view_count": 57595,
+      "view_count": 79588,
       "duration_minutes": 15,
       "url": "https://www.youtube.com/watch?v=4wldC25l3-k"
+    },
+    {
+      "video_id": "M9Yy1dAZEOY",
+      "title": "Uncensored Al Is More Powerful Than You Think... (Run It Now)",
+      "channel_id": "UCxVxcTULO9cFU6SB9qVaisQ",
+      "channel_title": "Jack Roberts",
+      "source_type": "AI agent and automation",
+      "published_at": "2026-12-07T12:10:35Z",
+      "view_count": 70244,
+      "duration_minutes": 18,
+      "url": "https://www.youtube.com/watch?v=M9Yy1dAZEOY"
+    },
+    {
+      "video_id": "80R4SksuKzg",
+      "title": "Live Complete AI System Design-5 Hours Live Marathon",
+      "channel_id": "UCNU_lfiiWBdtULKOw6X0Dig",
+      "channel_title": "Krish Naik",
+      "source_type": "AI agent and automation",
+      "published_at": "2026-12-11T19:47:35Z",
+      "view_count": 59505,
+      "duration_minutes": 310,
+      "url": "https://www.youtube.com/watch?v=80R4SksuKzg"
+    },
+    {
+      "video_id": "XK7IjeTLam8",
+      "title": "Do This Instead of Watching Endless Tutorials - How to Learn Python for AI Engineers",
+      "channel_id": "UC4JX40jDee_tINbkjycV4Sg",
+      "channel_title": "Tech With Tim",
+      "source_type": "AI agent and automation",
+      "published_at": "2026-12-09T13:18:46Z",
+      "view_count": 56556,
+      "duration_minutes": 10,
+      "url": "https://www.youtube.com/watch?v=XK7IjeTLam8"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "slug": "ai-podcasts",
   "title": "AI podcasts",
-  "generated_at": "2026-12-13T00:40:06.296846Z",
+  "generated_at": "2026-12-14T00:13:50.120361Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,14 +11,14 @@
       "handle": "UCJIfeSCssxSC_Dhc5s7woww",
       "source_type": "AI podcast",
       "channel_id": "UCJIfeSCssxSC_Dhc5s7woww",
-      "recent_video_count": 20
+      "recent_video_count": 15
     },
     {
       "name": "Dwarkesh Patel",
       "handle": "UCXl4i9dYBrFOabk0xGmbkRA",
       "source_type": "AI podcast",
       "channel_id": "UCXl4i9dYBrFOabk0xGmbkRA",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "Latent Space",
@@ -32,7 +32,7 @@
       "handle": "UCjNRVMBVI30Sak_p6HRWhIA",
       "source_type": "AI podcast",
       "channel_id": "UCjNRVMBVI30Sak_p6HRWhIA",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "No Priors",
@@ -67,7 +67,7 @@
       "handle": "UCdHpbfqjELZmhqY3k0ELGcQ",
       "source_type": "AI podcast",
       "channel_id": "UCdHpbfqjELZmhqY3k0ELGcQ",
-      "recent_video_count": 6
+      "recent_video_count": 7
     },
     {
       "name": "The Gradient",
@@ -109,14 +109,14 @@
       "handle": "UCZcR2SVWaGWNlMqPxvQS3vw",
       "source_type": "AI podcast",
       "channel_id": "UCZcR2SVWaGWNlMqPxvQS3vw",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "Machine Learning Street Talk",
       "handle": "UCMLtBahI5DMrt0NPvDSoIRQ",
       "source_type": "AI podcast",
       "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "recent_video_count": 20
+      "recent_video_count": 23
     },
     {
       "name": "Eye on AI",
@@ -144,7 +144,7 @@
       "handle": "UCG6qpjVnBTTT8wLGBygANOQ",
       "source_type": "AI podcast",
       "channel_id": "UCG6qpjVnBTTT8wLGBygANOQ",
-      "recent_video_count": 9
+      "recent_video_count": 8
     },
     {
       "name": "Interconnects",
@@ -158,14 +158,14 @@
       "handle": "UCPbwhExawYrn9xxI21TFfyw",
       "source_type": "AI podcast",
       "channel_id": "UCPbwhExawYrn9xxI21TFfyw",
-      "recent_video_count": 5
+      "recent_video_count": 6
     },
     {
       "name": "Big Technology Podcast",
       "handle": "UCaKiCexVhZ459j9sZ2e7XdQ",
       "source_type": "AI podcast",
       "channel_id": "UCaKiCexVhZ459j9sZ2e7XdQ",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Data Skeptic",
@@ -214,7 +214,7 @@
       "handle": "UCXOtILmQEo3pL_1bJfUOFWw",
       "source_type": "AI podcast",
       "channel_id": "UCXOtILmQEo3pL_1bJfUOFWw",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "BG2Pod",
@@ -235,7 +235,7 @@
       "handle": "UCYRwJnCWfBqFHEHrgc18FFw",
       "source_type": "AI podcast",
       "channel_id": "UCYRwJnCWfBqFHEHrgc18FFw",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "The Vergecast",
@@ -256,7 +256,7 @@
       "handle": "UCXi7Hg2nSB40ujzM2CMtF-Q",
       "source_type": "AI podcast",
       "channel_id": "UCXi7Hg2nSB40ujzM2CMtF-Q",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "Gradient Dissent",
@@ -326,7 +326,7 @@
       "playlist_id": "PLM4u6XbiXf5rnUvH5NLdV_It2QLgbHBDZ",
       "source_type": "AI podcast",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "Training Data (Sequoia)",
@@ -343,19 +343,8 @@
       "recent_video_count": 3
     }
   ],
-  "candidate_count": 180,
+  "candidate_count": 175,
   "results": [
-    {
-      "video_id": "oXqDllZfe5g",
-      "title": "OpenAI CEO on Where AI Takes Us Next",
-      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "channel_title": "a16z",
-      "source_type": "AI podcast",
-      "published_at": "2026-12-06T16:13:59Z",
-      "view_count": 784411,
-      "duration_minutes": 47,
-      "url": "https://www.youtube.com/watch?v=oXqDllZfe5g"
-    },
     {
       "video_id": "_Hd7iIltxgI",
       "title": "Future of AI: What happens in 2027 and 2028? | Daniel Kokotajlo and Lex Fridman",
@@ -363,7 +352,7 @@
       "channel_title": "Lex Clips",
       "source_type": "AI podcast",
       "published_at": "2026-12-07T01:00:11Z",
-      "view_count": 611792,
+      "view_count": 641019,
       "duration_minutes": 12,
       "url": "https://www.youtube.com/watch?v=_Hd7iIltxgI"
     },
@@ -374,9 +363,20 @@
       "channel_title": "Dwarkesh Patel",
       "source_type": "AI podcast",
       "published_at": "2026-12-07T19:52:08Z",
-      "view_count": 153464,
+      "view_count": 161308,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=2EyvKdkSy0M"
+    },
+    {
+      "video_id": "RN0RgOeBXNE",
+      "title": "The Two Things That Changed in AI This Year",
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_title": "a16z",
+      "source_type": "AI podcast",
+      "published_at": "2026-12-11T15:30:33Z",
+      "view_count": 55199,
+      "duration_minutes": 56,
+      "url": "https://www.youtube.com/watch?v=RN0RgOeBXNE"
     },
     {
       "video_id": "Xj37aSgvqPQ",
@@ -385,7 +385,7 @@
       "channel_title": "80,000 Hours",
       "source_type": "AI podcast",
       "published_at": "2026-12-08T17:49:34Z",
-      "view_count": 34762,
+      "view_count": 37585,
       "duration_minutes": 120,
       "url": "https://www.youtube.com/watch?v=Xj37aSgvqPQ"
     },
@@ -396,42 +396,9 @@
       "channel_title": "Machine Gods",
       "source_type": "AI podcast",
       "published_at": "2026-12-09T12:00:21Z",
-      "view_count": 22013,
+      "view_count": 23148,
       "duration_minutes": 68,
       "url": "https://www.youtube.com/watch?v=lz_7g9xS-NU"
-    },
-    {
-      "video_id": "K-OL-2cSF08",
-      "title": "Frontier Labs Lock Down Encryption Research, Clav & Lil Pump on BTC, CA Eyes AI Audits | Diet TBPN",
-      "channel_id": "UC-DRzaGnL_vtBUpCFH5M0tg",
-      "channel_title": "TBPN",
-      "source_type": "AI podcast",
-      "published_at": "2026-12-09T02:36:57Z",
-      "view_count": 11571,
-      "duration_minutes": 32,
-      "url": "https://www.youtube.com/watch?v=K-OL-2cSF08"
-    },
-    {
-      "video_id": "aDG1bHODSIg",
-      "title": "Anthropic Just Solved All Math",
-      "channel_id": "UCKelCK4ZaO6HeEI1KQjqzWA",
-      "channel_title": "The AI Daily Brief: Artificial Intelligence News",
-      "source_type": "AI podcast",
-      "published_at": "2026-12-09T16:29:51Z",
-      "view_count": 11420,
-      "duration_minutes": 26,
-      "url": "https://www.youtube.com/watch?v=aDG1bHODSIg"
-    },
-    {
-      "video_id": "DeUr_uC4fEo",
-      "title": "We Tested Nano Banana 3. It Fixed The Worst Thing About AI Images.",
-      "channel_id": "UCghJTNTO9kcDeUFXMuSDGLQ",
-      "channel_title": "AI For Humans",
-      "source_type": "AI podcast",
-      "published_at": "2026-12-11T14:45:02Z",
-      "view_count": 10737,
-      "duration_minutes": 54,
-      "url": "https://www.youtube.com/watch?v=DeUr_uC4fEo"
     },
     {
       "video_id": "8dj2yt1O2hg",
@@ -440,20 +407,53 @@
       "channel_title": "The Pragmatic Engineer",
       "source_type": "AI podcast",
       "published_at": "2026-12-11T16:31:02Z",
-      "view_count": 9221,
+      "view_count": 14766,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=8dj2yt1O2hg"
     },
     {
-      "video_id": "keqwPfcIDgU",
-      "title": "Who’s actually using AI at work? Ask Claude Code",
-      "channel_id": "UCRYY7IEbkHLH_ScJCu9eWDQ",
-      "channel_title": "How I AI",
+      "video_id": "LtETzVqKtOQ",
+      "title": "OpenAI Launches GPT-6.3 Astra, Instinct Expands Beyond iMessage | Diet TBPN",
+      "channel_id": "UC-DRzaGnL_vtBUpCFH5M0tg",
+      "channel_title": "TBPN",
       "source_type": "AI podcast",
-      "published_at": "2026-12-09T13:00:03Z",
-      "view_count": 5953,
-      "duration_minutes": 39,
-      "url": "https://www.youtube.com/watch?v=keqwPfcIDgU"
+      "published_at": "2026-12-11T21:57:03Z",
+      "view_count": 12771,
+      "duration_minutes": 29,
+      "url": "https://www.youtube.com/watch?v=LtETzVqKtOQ"
+    },
+    {
+      "video_id": "DeUr_uC4fEo",
+      "title": "We Tested Nano Banana 3. It Fixed The Worst Thing About AI Images.",
+      "channel_id": "UCghJTNTO9kcDeUFXMuSDGLQ",
+      "channel_title": "AI For Humans",
+      "source_type": "AI podcast",
+      "published_at": "2026-12-11T14:45:02Z",
+      "view_count": 12083,
+      "duration_minutes": 54,
+      "url": "https://www.youtube.com/watch?v=DeUr_uC4fEo"
+    },
+    {
+      "video_id": "aDG1bHODSIg",
+      "title": "Anthropic Just Solved All Math",
+      "channel_id": "UCKelCK4ZaO6HeEI1KQjqzWA",
+      "channel_title": "The AI Daily Brief: Artificial Intelligence News",
+      "source_type": "AI podcast",
+      "published_at": "2026-12-09T16:29:51Z",
+      "view_count": 11743,
+      "duration_minutes": 26,
+      "url": "https://www.youtube.com/watch?v=aDG1bHODSIg"
+    },
+    {
+      "video_id": "h4Nv7EFk73U",
+      "title": "I Built an AI Detector with gzip (Julian Gould, Sakana AI) #shorts",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_title": "Machine Learning Street Talk",
+      "source_type": "AI podcast",
+      "published_at": "2026-12-12T06:52:58Z",
+      "view_count": 7748,
+      "duration_minutes": 1,
+      "url": "https://www.youtube.com/watch?v=h4Nv7EFk73U"
     }
   ]
 }

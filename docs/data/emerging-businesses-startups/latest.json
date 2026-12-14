@@ -1,7 +1,7 @@
 {
   "slug": "emerging-businesses-startups",
   "title": "Emerging businesses and startups",
-  "generated_at": "2026-12-13T00:40:06.296846Z",
+  "generated_at": "2026-12-14T00:13:50.120361Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -25,7 +25,7 @@
       "handle": "@a16z",
       "source_type": "Venture capital",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "recent_video_count": 10
+      "recent_video_count": 9
     },
     {
       "name": "Sequoia Capital",
@@ -67,14 +67,14 @@
       "handle": "@mastersofscale_",
       "source_type": "Editorial/media",
       "channel_id": "UCiemDAS1bXMBTx3jIIOukFg",
-      "recent_video_count": 8
+      "recent_video_count": 9
     },
     {
       "name": "My First Million",
       "handle": "@myfirstmillionpod",
       "source_type": "Independent creator",
       "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
-      "recent_video_count": 11
+      "recent_video_count": 9
     },
     {
       "name": "MicroConf",
@@ -130,7 +130,7 @@
       "handle": "UC6hlQ0x6kPbAGjYkoz53cvA",
       "source_type": "Official company",
       "channel_id": "UC6hlQ0x6kPbAGjYkoz53cvA",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Startup Grind",
@@ -144,7 +144,7 @@
       "handle": "@DavidSenra",
       "source_type": "Independent creator",
       "channel_id": "UCy2FPslt0LLPsIV0iukvHpQ",
-      "recent_video_count": 7
+      "recent_video_count": 6
     },
     {
       "name": "Starter Story",
@@ -158,7 +158,7 @@
       "handle": "UCPjNBjflYl0-HQtUvOx0Ibw",
       "source_type": "Additional curated source",
       "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
-      "recent_video_count": 15
+      "recent_video_count": 13
     },
     {
       "name": "TBPN",
@@ -179,7 +179,7 @@
       "handle": "UChpWgrkJY_i7F6wwI_TOnrg",
       "source_type": "Additional curated source",
       "channel_id": "UChpWgrkJY_i7F6wwI_TOnrg",
-      "recent_video_count": 4
+      "recent_video_count": 6
     },
     {
       "name": "Entrepreneur",
@@ -228,7 +228,7 @@
       "handle": "UClebMzrpRNTWVfZXw2jfsSw",
       "source_type": "Additional curated source",
       "channel_id": "UClebMzrpRNTWVfZXw2jfsSw",
-      "recent_video_count": 5
+      "recent_video_count": 6
     },
     {
       "name": "500 Global",
@@ -242,7 +242,7 @@
       "handle": "UC_oji6l_-xwhmZqCxRGuAXw",
       "source_type": "Additional curated source",
       "channel_id": "UC_oji6l_-xwhmZqCxRGuAXw",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "Lightspeed Venture Partners",
@@ -312,7 +312,7 @@
       "handle": "UCHoBKQDRkJcOY2BO47q5Ruw",
       "source_type": "Additional curated source",
       "channel_id": "UCHoBKQDRkJcOY2BO47q5Ruw",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "TK Kader",
@@ -347,10 +347,10 @@
       "handle": "UC5fI3kxC-ewZ6ZXEYgznM7g",
       "source_type": "Additional curated source",
       "channel_id": "UC5fI3kxC-ewZ6ZXEYgznM7g",
-      "recent_video_count": 7
+      "recent_video_count": 8
     }
   ],
-  "candidate_count": 217,
+  "candidate_count": 215,
   "results": [
     {
       "video_id": "9LOdZHkd2IY",
@@ -359,31 +359,9 @@
       "channel_title": "My First Million",
       "source_type": "Independent creator",
       "published_at": "2026-12-08T00:48:54Z",
-      "view_count": 1188649,
+      "view_count": 1211951,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=9LOdZHkd2IY"
-    },
-    {
-      "video_id": "oXqDllZfe5g",
-      "title": "OpenAI CEO on Where AI Takes Us Next",
-      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "channel_title": "a16z",
-      "source_type": "Venture capital",
-      "published_at": "2026-12-06T16:13:59Z",
-      "view_count": 784411,
-      "duration_minutes": 47,
-      "url": "https://www.youtube.com/watch?v=oXqDllZfe5g"
-    },
-    {
-      "video_id": "_k3mY2g0cEs",
-      "title": "Everything I Learned from Being Around the Top 0.01%",
-      "channel_id": "UC5fI3kxC-ewZ6ZXEYgznM7g",
-      "channel_title": "Codie Sanchez",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-06T16:15:03Z",
-      "view_count": 272704,
-      "duration_minutes": 23,
-      "url": "https://www.youtube.com/watch?v=_k3mY2g0cEs"
     },
     {
       "video_id": "MBh7oWVlWYY",
@@ -392,7 +370,7 @@
       "channel_title": "General Catalyst",
       "source_type": "Additional curated source",
       "published_at": "2026-12-07T16:29:47Z",
-      "view_count": 213746,
+      "view_count": 237076,
       "duration_minutes": 0,
       "url": "https://www.youtube.com/watch?v=MBh7oWVlWYY"
     },
@@ -403,7 +381,7 @@
       "channel_title": "Slidebean",
       "source_type": "Official company",
       "published_at": "2026-12-07T12:45:15Z",
-      "view_count": 150019,
+      "view_count": 156365,
       "duration_minutes": 28,
       "url": "https://www.youtube.com/watch?v=8v0KLsoBuxA"
     },
@@ -414,7 +392,7 @@
       "channel_title": "Greg Isenberg",
       "source_type": "Additional curated source",
       "published_at": "2026-12-09T20:30:09Z",
-      "view_count": 136716,
+      "view_count": 153261,
       "duration_minutes": 40,
       "url": "https://www.youtube.com/watch?v=oYPrhYiPaMY"
     },
@@ -425,7 +403,7 @@
       "channel_title": "Y Combinator",
       "source_type": "Accelerator",
       "published_at": "2026-12-07T15:00:29Z",
-      "view_count": 133559,
+      "view_count": 139591,
       "duration_minutes": 64,
       "url": "https://www.youtube.com/watch?v=JPt21ArQ8Ec"
     },
@@ -436,20 +414,9 @@
       "channel_title": "Bloomberg Tech",
       "source_type": "Additional curated source",
       "published_at": "2026-12-08T17:00:09Z",
-      "view_count": 114821,
+      "view_count": 114993,
       "duration_minutes": 6,
       "url": "https://www.youtube.com/watch?v=l_gWvQ-BBCw"
-    },
-    {
-      "video_id": "_QlLLz8TbzQ",
-      "title": "How I Built It: $20K/Month Mobile App",
-      "channel_id": "UChhw6DlKKTQ9mYSpTfXUYqA",
-      "channel_title": "Starter Story",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-06T18:00:30Z",
-      "view_count": 101375,
-      "duration_minutes": 24,
-      "url": "https://www.youtube.com/watch?v=_QlLLz8TbzQ"
     },
     {
       "video_id": "PJl4T1vZ-nI",
@@ -458,9 +425,42 @@
       "channel_title": "20VC with Harry Stebbings",
       "source_type": "Venture capital",
       "published_at": "2026-12-07T14:59:21Z",
-      "view_count": 86106,
+      "view_count": 89167,
       "duration_minutes": 91,
       "url": "https://www.youtube.com/watch?v=PJl4T1vZ-nI"
+    },
+    {
+      "video_id": "1mpBtSr36JE",
+      "title": "The Problem Solver for Elon Musk, Jay-Z & Tom Brady | Alex Spiro",
+      "channel_id": "UCy2FPslt0LLPsIV0iukvHpQ",
+      "channel_title": "David Senra",
+      "source_type": "Independent creator",
+      "published_at": "2026-12-09T13:00:02Z",
+      "view_count": 68608,
+      "duration_minutes": 63,
+      "url": "https://www.youtube.com/watch?v=1mpBtSr36JE"
+    },
+    {
+      "video_id": "RN0RgOeBXNE",
+      "title": "The Two Things That Changed in AI This Year",
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_title": "a16z",
+      "source_type": "Venture capital",
+      "published_at": "2026-12-11T15:30:33Z",
+      "view_count": 55181,
+      "duration_minutes": 56,
+      "url": "https://www.youtube.com/watch?v=RN0RgOeBXNE"
+    },
+    {
+      "video_id": "UQbGXYJ46Jk",
+      "title": "Our Final IVF Results",
+      "channel_id": "UC5fI3kxC-ewZ6ZXEYgznM7g",
+      "channel_title": "Codie Sanchez",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-08T18:00:17Z",
+      "view_count": 49333,
+      "duration_minutes": 0,
+      "url": "https://www.youtube.com/watch?v=UQbGXYJ46Jk"
     }
   ]
 }
