@@ -1,7 +1,7 @@
 {
   "slug": "ai",
   "title": "AI news",
-  "generated_at": "2026-12-14T00:13:50.120361Z",
+  "generated_at": "2026-12-15T05:45:44.326925Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 2,
@@ -11,21 +11,21 @@
       "handle": "@aiexplained-official",
       "source_type": "AI-focused channel",
       "channel_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Matt Wolfe",
       "handle": "@mreflow",
       "source_type": "AI-focused channel",
       "channel_id": "UChpleBmo18P08aKCIgti38g",
-      "recent_video_count": 5
+      "recent_video_count": 7
     },
     {
       "name": "TheAIGRID",
       "handle": "@TheAiGrid",
       "source_type": "AI-focused channel",
       "channel_id": "UCbY9xX3_jW5c2fjlZVBI4cg",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "WorldofAI",
@@ -46,7 +46,7 @@
       "handle": "@aiadvantage",
       "source_type": "AI-focused channel",
       "channel_id": "UCHhYXsLBEVVnbvsq57n1MTQ",
-      "recent_video_count": 7
+      "recent_video_count": 3
     },
     {
       "name": "Aitrepreneur",
@@ -60,21 +60,21 @@
       "handle": "@TwoMinutePapers",
       "source_type": "AI-focused channel",
       "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "Google DeepMind",
       "handle": "@googledeepmind",
       "source_type": "AI-focused channel",
       "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "OpenAI",
       "handle": "@openai",
       "source_type": "AI-focused channel",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "recent_video_count": 17
+      "recent_video_count": 22
     },
     {
       "name": "Anthropic",
@@ -88,7 +88,7 @@
       "handle": "@HuggingFace",
       "source_type": "AI-focused channel",
       "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Wes Roth",
@@ -116,21 +116,21 @@
       "handle": "UCIgnGlGkVRhd4qNFcEwLL4A",
       "source_type": "AI-focused channel",
       "channel_id": "UCIgnGlGkVRhd4qNFcEwLL4A",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "Skill Leap AI",
       "handle": "UCwSozl89jl2zUDzQ4jGJD3g",
       "source_type": "AI-focused channel",
       "channel_id": "UCwSozl89jl2zUDzQ4jGJD3g",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "Matthew Berman",
       "handle": "UCawZsQWqfGSbCI5yjkdVkTA",
       "source_type": "AI-focused channel",
       "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "recent_video_count": 12
+      "recent_video_count": 13
     },
     {
       "name": "Fireship",
@@ -179,7 +179,7 @@
       "handle": "UCOmcA3f_RrH6b9NmcNa4tdg",
       "source_type": "AI-focused channel",
       "channel_id": "UCOmcA3f_RrH6b9NmcNa4tdg",
-      "recent_video_count": 25
+      "recent_video_count": 21
     },
     {
       "name": "The Verge",
@@ -200,7 +200,7 @@
       "handle": "UCrp_UI8XtuYfpiqluWLD7Lw",
       "source_type": "AI-focused channel",
       "channel_id": "UCrp_UI8XtuYfpiqluWLD7Lw",
-      "recent_video_count": 201
+      "recent_video_count": 211
     },
     {
       "name": "TechCrunch",
@@ -242,7 +242,7 @@
       "handle": "UCUzGQrN-lyyc0BWTYoJM_Sg",
       "source_type": "AI-focused channel",
       "channel_id": "UCUzGQrN-lyyc0BWTYoJM_Sg",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "Dr Alan D. Thompson",
@@ -277,21 +277,21 @@
       "handle": "UCHuiy8bXnmK5nisYHUd1J5g",
       "source_type": "AI-focused channel",
       "channel_id": "UCHuiy8bXnmK5nisYHUd1J5g",
-      "recent_video_count": 17
+      "recent_video_count": 10
     },
     {
       "name": "Microsoft",
       "handle": "UCFtEEv80fQVKkD4h1PF-Xqw",
       "source_type": "AI-focused channel",
       "channel_id": "UCFtEEv80fQVKkD4h1PF-Xqw",
-      "recent_video_count": 5
+      "recent_video_count": 3
     },
     {
       "name": "Google",
       "handle": "UCK8sQmJBp8GCxrOtXWBpyEA",
       "source_type": "AI-focused channel",
       "channel_id": "UCK8sQmJBp8GCxrOtXWBpyEA",
-      "recent_video_count": 5
+      "recent_video_count": 8
     },
     {
       "name": "Meta AI",
@@ -305,7 +305,7 @@
       "handle": "UC5-pBdfdA3KUo-vq72l-umA",
       "source_type": "AI-focused channel",
       "channel_id": "UC5-pBdfdA3KUo-vq72l-umA",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Perplexity",
@@ -333,7 +333,7 @@
       "handle": "UCLKPca3kwwd-B59HNr-_lvA",
       "source_type": "AI-focused channel",
       "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
-      "recent_video_count": 17
+      "recent_video_count": 16
     },
     {
       "name": "David Shapiro",
@@ -350,7 +350,7 @@
       "recent_video_count": 7
     }
   ],
-  "candidate_count": 466,
+  "candidate_count": 470,
   "results": [
     {
       "video_id": "DqJv5m-Tr6s",
@@ -359,7 +359,7 @@
       "channel_title": "OpenAI",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-11T18:59:32Z",
-      "view_count": 1451272,
+      "view_count": 1934983,
       "duration_minutes": 2,
       "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s"
     },
@@ -370,20 +370,20 @@
       "channel_title": "Fireship",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-11T18:08:20Z",
-      "view_count": 1426553,
+      "view_count": 1590465,
       "duration_minutes": 5,
       "url": "https://www.youtube.com/watch?v=JQ9DVTD6fGw"
     },
     {
-      "video_id": "X8EyppEkYMM",
-      "title": "Nice One, Microsoft",
+      "video_id": "44AdpH-4teM",
+      "title": "Even Local AI Isn’t Safe",
       "channel_id": "UCeeFfhMcJa1kjtfZAGskOCA",
       "channel_title": "TechLinked",
       "source_type": "AI-focused channel",
-      "published_at": "2026-12-10T01:13:15Z",
-      "view_count": 556948,
-      "duration_minutes": 9,
-      "url": "https://www.youtube.com/watch?v=X8EyppEkYMM"
+      "published_at": "2026-12-12T01:49:55Z",
+      "view_count": 627713,
+      "duration_minutes": 11,
+      "url": "https://www.youtube.com/watch?v=44AdpH-4teM"
     },
     {
       "video_id": "u-T9f3k7xoI",
@@ -392,20 +392,9 @@
       "channel_title": "Wes Roth",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-09T01:22:46Z",
-      "view_count": 555686,
+      "view_count": 574199,
       "duration_minutes": 19,
       "url": "https://www.youtube.com/watch?v=u-T9f3k7xoI"
-    },
-    {
-      "video_id": "9cAkSBXcPUk",
-      "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
-      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
-      "channel_title": "Two Minute Papers",
-      "source_type": "AI-focused channel",
-      "published_at": "2026-12-08T14:23:44Z",
-      "view_count": 391341,
-      "duration_minutes": 5,
-      "url": "https://www.youtube.com/watch?v=9cAkSBXcPUk"
     },
     {
       "video_id": "yvVo3eq0UKE",
@@ -414,20 +403,9 @@
       "channel_title": "Theo - t3․gg",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-11T19:21:30Z",
-      "view_count": 384261,
+      "view_count": 416924,
       "duration_minutes": 23,
       "url": "https://www.youtube.com/watch?v=yvVo3eq0UKE"
-    },
-    {
-      "video_id": "IUGKH0sVM1k",
-      "title": "AI Advantage LIVE with Tony Robbins, Dean Graziosi & Special Guests",
-      "channel_id": "UCHhYXsLBEVVnbvsq57n1MTQ",
-      "channel_title": "The AI Advantage",
-      "source_type": "AI-focused channel",
-      "published_at": "2026-12-13T00:29:45Z",
-      "view_count": 382818,
-      "duration_minutes": 463,
-      "url": "https://www.youtube.com/watch?v=IUGKH0sVM1k"
     },
     {
       "video_id": "GfDAqrf31mg",
@@ -436,9 +414,42 @@
       "channel_title": "TheAIGRID",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-09T05:45:56Z",
-      "view_count": 363362,
+      "view_count": 403345,
       "duration_minutes": 28,
       "url": "https://www.youtube.com/watch?v=GfDAqrf31mg"
+    },
+    {
+      "video_id": "9cAkSBXcPUk",
+      "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
+      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
+      "channel_title": "Two Minute Papers",
+      "source_type": "AI-focused channel",
+      "published_at": "2026-12-08T14:23:44Z",
+      "view_count": 394766,
+      "duration_minutes": 5,
+      "url": "https://www.youtube.com/watch?v=9cAkSBXcPUk"
+    },
+    {
+      "video_id": "IUGKH0sVM1k",
+      "title": "AI Advantage LIVE with Tony Robbins, Dean Graziosi & Special Guests",
+      "channel_id": "UCHhYXsLBEVVnbvsq57n1MTQ",
+      "channel_title": "The AI Advantage",
+      "source_type": "AI-focused channel",
+      "published_at": "2026-12-13T00:29:45Z",
+      "view_count": 394455,
+      "duration_minutes": 463,
+      "url": "https://www.youtube.com/watch?v=IUGKH0sVM1k"
+    },
+    {
+      "video_id": "ykamGE8Eghg",
+      "title": "Anthropic Is WAY Further Ahead Than We Thought",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_title": "Matthew Berman",
+      "source_type": "AI-focused channel",
+      "published_at": "2026-12-13T20:26:40Z",
+      "view_count": 379665,
+      "duration_minutes": 19,
+      "url": "https://www.youtube.com/watch?v=ykamGE8Eghg"
     },
     {
       "video_id": "Np09kWcQXzU",
@@ -447,20 +458,9 @@
       "channel_title": "Google DeepMind",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-08T16:56:53Z",
-      "view_count": 308180,
+      "view_count": 314654,
       "duration_minutes": 2,
       "url": "https://www.youtube.com/watch?v=Np09kWcQXzU"
-    },
-    {
-      "video_id": "TcFllBLc8F0",
-      "title": "OpenAI Is So Back",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_title": "Matthew Berman",
-      "source_type": "AI-focused channel",
-      "published_at": "2026-12-11T20:58:35Z",
-      "view_count": 236527,
-      "duration_minutes": 36,
-      "url": "https://www.youtube.com/watch?v=TcFllBLc8F0"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "slug": "software-developer-tools",
   "title": "Software and developer tools",
-  "generated_at": "2026-12-14T00:13:50.120361Z",
+  "generated_at": "2026-12-15T05:45:44.326925Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -18,28 +18,28 @@
       "handle": "@GoogleDevelopers",
       "source_type": "Official company",
       "channel_id": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "Microsoft Developer",
       "handle": "@MicrosoftDeveloper",
       "source_type": "Official company",
       "channel_id": "UCsMica-v34Irf9KVTh6xx-g",
-      "recent_video_count": 7
+      "recent_video_count": 8
     },
     {
       "name": "AWS Developers",
       "handle": "@awsdevelopers",
       "source_type": "Official company",
       "channel_id": "UCT-nPlVzJI-ccQXlxjSvJmw",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "Google Cloud Tech",
       "handle": "@googlecloudtech",
       "source_type": "Official company",
       "channel_id": "UCJS9pqu9BzkAMNTmzNMNhvg",
-      "recent_video_count": 18
+      "recent_video_count": 19
     },
     {
       "name": "Cloudflare",
@@ -60,7 +60,7 @@
       "handle": "@cncf",
       "source_type": "Research institution",
       "channel_id": "UCvqbFHwN-nwalWPjPUKpvTA",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "GitLab",
@@ -95,7 +95,7 @@
       "handle": "@TraversyMedia",
       "source_type": "Independent creator",
       "channel_id": "UC29ju8bIPH5as8OGnQzwJyA",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Web Dev Simplified",
@@ -125,7 +125,7 @@
       "handle": "@TechWorldwithNana",
       "source_type": "Independent creator",
       "channel_id": "UCdngmbVKX1Tgre699-XLlUA",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "Hussein Nasser",
@@ -188,7 +188,7 @@
       "handle": "UC_mYaQAE6-71rjSN6CeCA-g",
       "source_type": "Additional curated source",
       "channel_id": "UC_mYaQAE6-71rjSN6CeCA-g",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "CS Dojo",
@@ -216,7 +216,7 @@
       "handle": "UCmEzz-dPBVrsy4ZluSsYHDg",
       "source_type": "Additional curated source",
       "channel_id": "UCmEzz-dPBVrsy4ZluSsYHDg",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Jack Herrington",
@@ -335,7 +335,7 @@
       "handle": "UC9-y-6csu5WGm29I7JiwpnA",
       "source_type": "Additional curated source",
       "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "Low Level Learning",
@@ -359,7 +359,7 @@
       "recent_video_count": 1
     }
   ],
-  "candidate_count": 101,
+  "candidate_count": 103,
   "results": [
     {
       "video_id": "wr_RP850CIY",
@@ -368,7 +368,7 @@
       "channel_title": "Google for Developers",
       "source_type": "Official company",
       "published_at": "2026-12-09T00:00:37Z",
-      "view_count": 1318405,
+      "view_count": 2149661,
       "duration_minutes": 7,
       "url": "https://www.youtube.com/watch?v=wr_RP850CIY"
     },
@@ -379,7 +379,7 @@
       "channel_title": "Fireship",
       "source_type": "Independent creator",
       "published_at": "2026-12-09T22:22:11Z",
-      "view_count": 1264195,
+      "view_count": 1291993,
       "duration_minutes": 5,
       "url": "https://www.youtube.com/watch?v=UiZvk0CbId4"
     },
@@ -390,42 +390,9 @@
       "channel_title": "Computerphile",
       "source_type": "Additional curated source",
       "published_at": "2026-12-10T19:59:25Z",
-      "view_count": 316443,
+      "view_count": 331038,
       "duration_minutes": 20,
       "url": "https://www.youtube.com/watch?v=Id6T3Bv5BKc"
-    },
-    {
-      "video_id": "J19Ye-l1oJ8",
-      "title": "what happened to coding?",
-      "channel_id": "UC_mYaQAE6-71rjSN6CeCA-g",
-      "channel_title": "NeetCode",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-07T14:30:33Z",
-      "view_count": 231362,
-      "duration_minutes": 16,
-      "url": "https://www.youtube.com/watch?v=J19Ye-l1oJ8"
-    },
-    {
-      "video_id": "mTIDtdR4ap4",
-      "title": "How WhatsApp Shows \"Typing...\" in Real Time!",
-      "channel_id": "UCSWj8mqQCcrcBlXPi4ThRDQ",
-      "channel_title": "KodeKloud",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-07T12:54:05Z",
-      "view_count": 151143,
-      "duration_minutes": 3,
-      "url": "https://www.youtube.com/watch?v=mTIDtdR4ap4"
-    },
-    {
-      "video_id": "mIIqpQvEkH8",
-      "title": "Build AI Agents From Scratch with JavaScript – Full Course",
-      "channel_id": "UC8butISFwT-Wl7EV0hUK0BQ",
-      "channel_title": "freeCodeCamp.org",
-      "source_type": "Research institution",
-      "published_at": "2026-12-09T17:29:20Z",
-      "view_count": 149333,
-      "duration_minutes": 185,
-      "url": "https://www.youtube.com/watch?v=mIIqpQvEkH8"
     },
     {
       "video_id": "0spp_CRM3tQ",
@@ -434,9 +401,31 @@
       "channel_title": "TechWorld with Nana",
       "source_type": "Independent creator",
       "published_at": "2026-12-08T14:13:08Z",
-      "view_count": 134307,
+      "view_count": 167046,
       "duration_minutes": 8,
       "url": "https://www.youtube.com/watch?v=0spp_CRM3tQ"
+    },
+    {
+      "video_id": "mIIqpQvEkH8",
+      "title": "Build AI Agents From Scratch with JavaScript – Full Course",
+      "channel_id": "UC8butISFwT-Wl7EV0hUK0BQ",
+      "channel_title": "freeCodeCamp.org",
+      "source_type": "Research institution",
+      "published_at": "2026-12-09T17:29:20Z",
+      "view_count": 162326,
+      "duration_minutes": 185,
+      "url": "https://www.youtube.com/watch?v=mIIqpQvEkH8"
+    },
+    {
+      "video_id": "wEdfOSFl-ek",
+      "title": "Hashmap vs Tree: Which One Finds Data Faster!",
+      "channel_id": "UCSWj8mqQCcrcBlXPi4ThRDQ",
+      "channel_title": "KodeKloud",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-09T16:47:45Z",
+      "view_count": 123994,
+      "duration_minutes": 3,
+      "url": "https://www.youtube.com/watch?v=wEdfOSFl-ek"
     },
     {
       "video_id": "2Gq5Br-FNxs",
@@ -445,20 +434,9 @@
       "channel_title": "Traversy Media",
       "source_type": "Independent creator",
       "published_at": "2026-12-09T17:34:55Z",
-      "view_count": 78440,
+      "view_count": 82297,
       "duration_minutes": 17,
       "url": "https://www.youtube.com/watch?v=2Gq5Br-FNxs"
-    },
-    {
-      "video_id": "NIKtJEBvVUg",
-      "title": "AI Was Supposed to Replace Developers. Until Harvard Found a Problem",
-      "channel_id": "UC2KfmYEM4KCuA1ZurravgYw",
-      "channel_title": "Amigoscode",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-07T15:00:35Z",
-      "view_count": 72250,
-      "duration_minutes": 14,
-      "url": "https://www.youtube.com/watch?v=NIKtJEBvVUg"
     },
     {
       "video_id": "4tChe14slMs",
@@ -467,9 +445,31 @@
       "channel_title": "Kevin Powell",
       "source_type": "Additional curated source",
       "published_at": "2026-12-08T14:00:07Z",
-      "view_count": 36083,
+      "view_count": 37422,
       "duration_minutes": 15,
       "url": "https://www.youtube.com/watch?v=4tChe14slMs"
+    },
+    {
+      "video_id": "J6kttoGEiA4",
+      "title": "Build an Ad Studio with Claude Code | System Design, Credits, Teams, Billing",
+      "channel_id": "UCmXmlB4-HJytD7wek0Uo97A",
+      "channel_title": "JavaScript Mastery",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-11T13:00:38Z",
+      "view_count": 29434,
+      "duration_minutes": 160,
+      "url": "https://www.youtube.com/watch?v=J6kttoGEiA4"
+    },
+    {
+      "video_id": "3xVXpgFz02I",
+      "title": "What If Python Was Designed for AI Agents?",
+      "channel_id": "UCVhQ2NnY5Rskt6UjCUkJ_DA",
+      "channel_title": "ArjanCodes",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-11T16:00:13Z",
+      "view_count": 26996,
+      "duration_minutes": 15,
+      "url": "https://www.youtube.com/watch?v=3xVXpgFz02I"
     }
   ]
 }

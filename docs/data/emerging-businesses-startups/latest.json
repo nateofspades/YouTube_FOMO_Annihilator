@@ -1,7 +1,7 @@
 {
   "slug": "emerging-businesses-startups",
   "title": "Emerging businesses and startups",
-  "generated_at": "2026-12-14T00:13:50.120361Z",
+  "generated_at": "2026-12-15T05:45:44.326925Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,7 +11,7 @@
       "handle": "@ycombinator",
       "source_type": "Accelerator",
       "channel_id": "UCcefcZRL2oaA_uBNeo5UOWg",
-      "recent_video_count": 5
+      "recent_video_count": 2
     },
     {
       "name": "TechCrunch",
@@ -25,7 +25,7 @@
       "handle": "@a16z",
       "source_type": "Venture capital",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "recent_video_count": 9
+      "recent_video_count": 10
     },
     {
       "name": "Sequoia Capital",
@@ -60,21 +60,21 @@
       "handle": "@AcquiredFM",
       "source_type": "Independent creator",
       "channel_id": "UCyFqFYfTW2VoIQKylJ04Rtw",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Masters of Scale",
       "handle": "@mastersofscale_",
       "source_type": "Editorial/media",
       "channel_id": "UCiemDAS1bXMBTx3jIIOukFg",
-      "recent_video_count": 9
+      "recent_video_count": 11
     },
     {
       "name": "My First Million",
       "handle": "@myfirstmillionpod",
       "source_type": "Independent creator",
       "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
-      "recent_video_count": 9
+      "recent_video_count": 10
     },
     {
       "name": "MicroConf",
@@ -95,7 +95,7 @@
       "handle": "@Slidebean",
       "source_type": "Official company",
       "channel_id": "UC4bq21IPPbpu0Qrsl7LW0sw",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Bessemer Venture Partners",
@@ -109,7 +109,7 @@
       "handle": "@Antlerglobal",
       "source_type": "Venture capital",
       "channel_id": "UCNZ4UuDLoboBZimPDKq-0PA",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "Khosla Ventures",
@@ -151,21 +151,21 @@
       "handle": "UChhw6DlKKTQ9mYSpTfXUYqA",
       "source_type": "Additional curated source",
       "channel_id": "UChhw6DlKKTQ9mYSpTfXUYqA",
-      "recent_video_count": 7
+      "recent_video_count": 8
     },
     {
       "name": "Greg Isenberg",
       "handle": "UCPjNBjflYl0-HQtUvOx0Ibw",
       "source_type": "Additional curated source",
       "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
-      "recent_video_count": 13
+      "recent_video_count": 14
     },
     {
       "name": "TBPN",
       "handle": "UC-DRzaGnL_vtBUpCFH5M0tg",
       "source_type": "Additional curated source",
       "channel_id": "UC-DRzaGnL_vtBUpCFH5M0tg",
-      "recent_video_count": 19
+      "recent_video_count": 21
     },
     {
       "name": "The Logan Bartlett Show",
@@ -193,7 +193,7 @@
       "handle": "UCH5_L3ytGbBziX0CLuYdQ1Q",
       "source_type": "Additional curated source",
       "channel_id": "UCH5_L3ytGbBziX0CLuYdQ1Q",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "Bloomberg Technology",
@@ -242,21 +242,21 @@
       "handle": "UC_oji6l_-xwhmZqCxRGuAXw",
       "source_type": "Additional curated source",
       "channel_id": "UC_oji6l_-xwhmZqCxRGuAXw",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "Lightspeed Venture Partners",
       "handle": "UCwBTFE_6Bsb_EtmXlW2aTlg",
       "source_type": "Additional curated source",
       "channel_id": "UCwBTFE_6Bsb_EtmXlW2aTlg",
-      "recent_video_count": 6
+      "recent_video_count": 7
     },
     {
       "name": "General Catalyst",
       "handle": "UCRuWcJZWsga67HTE0fcCvbA",
       "source_type": "Additional curated source",
       "channel_id": "UCRuWcJZWsga67HTE0fcCvbA",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Accel",
@@ -340,7 +340,7 @@
       "handle": "UCA-mWX9CvCTVFWRMb9bKc9w",
       "source_type": "Additional curated source",
       "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-      "recent_video_count": 16
+      "recent_video_count": 17
     },
     {
       "name": "Codie Sanchez",
@@ -350,40 +350,18 @@
       "recent_video_count": 8
     }
   ],
-  "candidate_count": 215,
+  "candidate_count": 220,
   "results": [
     {
-      "video_id": "9LOdZHkd2IY",
-      "title": "The Side of Warren Buffett You Never Heard Of",
+      "video_id": "55moRB9mYnI",
+      "title": "Warren Buffett Broke Every Health Rule and Made It to 96",
       "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
       "channel_title": "My First Million",
       "source_type": "Independent creator",
-      "published_at": "2026-12-08T00:48:54Z",
-      "view_count": 1211951,
+      "published_at": "2026-12-11T22:16:35Z",
+      "view_count": 282251,
       "duration_minutes": 1,
-      "url": "https://www.youtube.com/watch?v=9LOdZHkd2IY"
-    },
-    {
-      "video_id": "MBh7oWVlWYY",
-      "title": "The Race to Build Bigger Models: AI’s Prisoner’s Dilemma #ai #startups",
-      "channel_id": "UCRuWcJZWsga67HTE0fcCvbA",
-      "channel_title": "General Catalyst",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-07T16:29:47Z",
-      "view_count": 237076,
-      "duration_minutes": 0,
-      "url": "https://www.youtube.com/watch?v=MBh7oWVlWYY"
-    },
-    {
-      "video_id": "8v0KLsoBuxA",
-      "title": "The brilliant scam of Lossless Audio",
-      "channel_id": "UC4bq21IPPbpu0Qrsl7LW0sw",
-      "channel_title": "Slidebean",
-      "source_type": "Official company",
-      "published_at": "2026-12-07T12:45:15Z",
-      "view_count": 156365,
-      "duration_minutes": 28,
-      "url": "https://www.youtube.com/watch?v=8v0KLsoBuxA"
+      "url": "https://www.youtube.com/watch?v=55moRB9mYnI"
     },
     {
       "video_id": "oYPrhYiPaMY",
@@ -392,20 +370,20 @@
       "channel_title": "Greg Isenberg",
       "source_type": "Additional curated source",
       "published_at": "2026-12-09T20:30:09Z",
-      "view_count": 153261,
+      "view_count": 171625,
       "duration_minutes": 40,
       "url": "https://www.youtube.com/watch?v=oYPrhYiPaMY"
     },
     {
-      "video_id": "JPt21ArQ8Ec",
-      "title": "Robotics Hype vs. Reality | YC Paper Club",
-      "channel_id": "UCcefcZRL2oaA_uBNeo5UOWg",
-      "channel_title": "Y Combinator",
-      "source_type": "Accelerator",
-      "published_at": "2026-12-07T15:00:29Z",
-      "view_count": 139591,
-      "duration_minutes": 64,
-      "url": "https://www.youtube.com/watch?v=JPt21ArQ8Ec"
+      "video_id": "AabK-NTWK5s",
+      "title": "The Future of Software & The Power Of One Person | DHH & Tobi Lütke",
+      "channel_id": "UCy2FPslt0LLPsIV0iukvHpQ",
+      "channel_title": "David Senra",
+      "source_type": "Independent creator",
+      "published_at": "2026-12-13T13:00:16Z",
+      "view_count": 126660,
+      "duration_minutes": 90,
+      "url": "https://www.youtube.com/watch?v=AabK-NTWK5s"
     },
     {
       "video_id": "l_gWvQ-BBCw",
@@ -414,31 +392,9 @@
       "channel_title": "Bloomberg Tech",
       "source_type": "Additional curated source",
       "published_at": "2026-12-08T17:00:09Z",
-      "view_count": 114993,
+      "view_count": 115261,
       "duration_minutes": 6,
       "url": "https://www.youtube.com/watch?v=l_gWvQ-BBCw"
-    },
-    {
-      "video_id": "PJl4T1vZ-nI",
-      "title": "Why No Good Engineer Wants to Work at Meta | The Elon Musk No One Gets to See | Steve Jurvetson",
-      "channel_id": "UCf0PBRjhf0rF8fWBIxTuoWA",
-      "channel_title": "20VC with Harry Stebbings",
-      "source_type": "Venture capital",
-      "published_at": "2026-12-07T14:59:21Z",
-      "view_count": 89167,
-      "duration_minutes": 91,
-      "url": "https://www.youtube.com/watch?v=PJl4T1vZ-nI"
-    },
-    {
-      "video_id": "1mpBtSr36JE",
-      "title": "The Problem Solver for Elon Musk, Jay-Z & Tom Brady | Alex Spiro",
-      "channel_id": "UCy2FPslt0LLPsIV0iukvHpQ",
-      "channel_title": "David Senra",
-      "source_type": "Independent creator",
-      "published_at": "2026-12-09T13:00:02Z",
-      "view_count": 68608,
-      "duration_minutes": 63,
-      "url": "https://www.youtube.com/watch?v=1mpBtSr36JE"
     },
     {
       "video_id": "RN0RgOeBXNE",
@@ -447,7 +403,7 @@
       "channel_title": "a16z",
       "source_type": "Venture capital",
       "published_at": "2026-12-11T15:30:33Z",
-      "view_count": 55181,
+      "view_count": 72248,
       "duration_minutes": 56,
       "url": "https://www.youtube.com/watch?v=RN0RgOeBXNE"
     },
@@ -458,9 +414,53 @@
       "channel_title": "Codie Sanchez",
       "source_type": "Additional curated source",
       "published_at": "2026-12-08T18:00:17Z",
-      "view_count": 49333,
+      "view_count": 50806,
       "duration_minutes": 0,
       "url": "https://www.youtube.com/watch?v=UQbGXYJ46Jk"
+    },
+    {
+      "video_id": "goojKkAct_U",
+      "title": "I’ve been keeping a secret…",
+      "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+      "channel_title": "Dan Martell",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-09T16:00:09Z",
+      "view_count": 45448,
+      "duration_minutes": 1,
+      "url": "https://www.youtube.com/watch?v=goojKkAct_U"
+    },
+    {
+      "video_id": "asPA1ke_c8c",
+      "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+      "channel_id": "UC6t1O76G0jYXOAoYCm153dA",
+      "channel_title": "Lenny's Podcast",
+      "source_type": "Independent creator",
+      "published_at": "2026-12-13T13:30:32Z",
+      "view_count": 41690,
+      "duration_minutes": 77,
+      "url": "https://www.youtube.com/watch?v=asPA1ke_c8c"
+    },
+    {
+      "video_id": "MsgavDL7Pgw",
+      "title": "I Left My Day Job To Open A Jane Austen-Themed Bookshop",
+      "channel_id": "UCH5_L3ytGbBziX0CLuYdQ1Q",
+      "channel_title": "CNBC Make It",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-09T17:00:21Z",
+      "view_count": 36035,
+      "duration_minutes": 3,
+      "url": "https://www.youtube.com/watch?v=MsgavDL7Pgw"
+    },
+    {
+      "video_id": "orF-zpB9eTI",
+      "title": "2 Years at $0, Then 1 Change Hit $45K/Month",
+      "channel_id": "UChhw6DlKKTQ9mYSpTfXUYqA",
+      "channel_title": "Starter Story",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-09T18:00:00Z",
+      "view_count": 33407,
+      "duration_minutes": 16,
+      "url": "https://www.youtube.com/watch?v=orF-zpB9eTI"
     }
   ]
 }

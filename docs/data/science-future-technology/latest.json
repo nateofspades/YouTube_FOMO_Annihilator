@@ -1,7 +1,7 @@
 {
   "slug": "science-future-technology",
   "title": "Science and future technology",
-  "generated_at": "2026-12-14T00:13:50.120361Z",
+  "generated_at": "2026-12-15T05:45:44.326925Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,14 +11,14 @@
       "handle": "@kurzgesagt",
       "source_type": "Independent creator",
       "channel_id": "UCsXVk37bltHxD1rDPwtNM8Q",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Veritasium",
       "handle": "@veritasium",
       "source_type": "Independent creator",
       "channel_id": "UCHnyfMqiRRG1u-2MsSQLbXA",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "PBS Space Time",
@@ -39,7 +39,7 @@
       "handle": "@RealEngineering",
       "source_type": "Independent creator",
       "channel_id": "UCR1IuLEqb6UEA_zQ81kwXfg",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "Practical Engineering",
@@ -67,28 +67,28 @@
       "handle": "@BostonDynamics",
       "source_type": "Official company",
       "channel_id": "UC7vVhkEfw4nOGp8TyDk7RcQ",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "NASA",
       "handle": "@NASA",
       "source_type": "Government",
       "channel_id": "UCLA_DiR1FfKNvjuUpBHmylQ",
-      "recent_video_count": 3
+      "recent_video_count": 0
     },
     {
       "name": "European Space Agency",
       "handle": "@EuropeanSpaceAgency",
       "source_type": "Government",
       "channel_id": "UCIBaDdAbGlFDeS33shmlD0A",
-      "recent_video_count": 8
+      "recent_video_count": 12
     },
     {
       "name": "Cleo Abram",
       "handle": "@CleoAbram",
       "source_type": "Editorial/media",
       "channel_id": "UC415bOPUcGSamy543abLmRA",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "Undecided",
@@ -102,7 +102,7 @@
       "handle": "@fullychargedshow",
       "source_type": "Editorial/media",
       "channel_id": "UCzz4CoEgSgWNs9ZAvRMhW2A",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "IBM Research",
@@ -230,7 +230,7 @@
       "handle": "UCJ0-OtVpF0wOKEqT2Z1HEtA",
       "source_type": "Additional curated source",
       "channel_id": "UCJ0-OtVpF0wOKEqT2Z1HEtA",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "GreatScott!",
@@ -272,7 +272,7 @@
       "handle": "UC1yNl2E66ZzKApQdRuTQ4tw",
       "source_type": "Additional curated source",
       "channel_id": "UC1yNl2E66ZzKApQdRuTQ4tw",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "Anton Petrov",
@@ -314,14 +314,14 @@
       "handle": "UCYeF244yNGuFefuFKqxIAXw",
       "source_type": "Additional curated source",
       "channel_id": "UCYeF244yNGuFefuFKqxIAXw",
-      "recent_video_count": 7
+      "recent_video_count": 8
     },
     {
       "name": "New Scientist",
       "handle": "UCt5OA3LingpZBeEyPYmputQ",
       "source_type": "Additional curated source",
       "channel_id": "UCt5OA3LingpZBeEyPYmputQ",
-      "recent_video_count": 10
+      "recent_video_count": 11
     },
     {
       "name": "SpaceX",
@@ -342,7 +342,7 @@
       "handle": "UCxzC4EngIsMrPmbm6Nxvb-A",
       "source_type": "Additional curated source",
       "channel_id": "UCxzC4EngIsMrPmbm6Nxvb-A",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "Primal Space",
@@ -359,19 +359,8 @@
       "recent_video_count": 1
     }
   ],
-  "candidate_count": 97,
+  "candidate_count": 99,
   "results": [
-    {
-      "video_id": "A_5xGnBny0k",
-      "title": "Stealth is so much weirder than I thought...",
-      "channel_id": "UCHnyfMqiRRG1u-2MsSQLbXA",
-      "channel_title": "Veritasium",
-      "source_type": "Independent creator",
-      "published_at": "2026-12-07T16:43:48Z",
-      "view_count": 8792968,
-      "duration_minutes": 37,
-      "url": "https://www.youtube.com/watch?v=A_5xGnBny0k"
-    },
     {
       "video_id": "nFXdIX-gfaY",
       "title": "It’s Not a Matter Of If, But When...",
@@ -379,7 +368,7 @@
       "channel_title": "StarTalk",
       "source_type": "Additional curated source",
       "published_at": "2026-12-10T23:55:40Z",
-      "view_count": 2336090,
+      "view_count": 2672324,
       "duration_minutes": 21,
       "url": "https://www.youtube.com/watch?v=nFXdIX-gfaY"
     },
@@ -390,7 +379,7 @@
       "channel_title": "Everything Electric CARS",
       "source_type": "Editorial/media",
       "published_at": "2026-12-08T17:00:00Z",
-      "view_count": 1751999,
+      "view_count": 1821543,
       "duration_minutes": 52,
       "url": "https://www.youtube.com/watch?v=G1hi8wvhDjk"
     },
@@ -401,7 +390,7 @@
       "channel_title": "Sabine Hossenfelder",
       "source_type": "Additional curated source",
       "published_at": "2026-12-08T16:00:22Z",
-      "view_count": 1636533,
+      "view_count": 1667186,
       "duration_minutes": 7,
       "url": "https://www.youtube.com/watch?v=yn0CqeYfmTM"
     },
@@ -412,20 +401,9 @@
       "channel_title": "Steve Mould",
       "source_type": "Additional curated source",
       "published_at": "2026-12-10T19:09:50Z",
-      "view_count": 1248885,
+      "view_count": 1439529,
       "duration_minutes": 12,
       "url": "https://www.youtube.com/watch?v=Qltb4iDnizw"
-    },
-    {
-      "video_id": "_ak28Nr7JAU",
-      "title": "Could You Have Two Hearts?",
-      "channel_id": "UCsXVk37bltHxD1rDPwtNM8Q",
-      "channel_title": "Kurzgesagt – In a Nutshell",
-      "source_type": "Independent creator",
-      "published_at": "2026-12-07T15:00:03Z",
-      "view_count": 1230178,
-      "duration_minutes": 1,
-      "url": "https://www.youtube.com/watch?v=_ak28Nr7JAU"
     },
     {
       "video_id": "mkxTZFecvJU",
@@ -434,20 +412,9 @@
       "channel_title": "PBS Space Time",
       "source_type": "Editorial/media",
       "published_at": "2026-12-10T21:15:34Z",
-      "view_count": 965824,
+      "view_count": 1022351,
       "duration_minutes": 18,
       "url": "https://www.youtube.com/watch?v=mkxTZFecvJU"
-    },
-    {
-      "video_id": "sdqmf-ZuWJ4",
-      "title": "First Images from NASA's Nancy Grace Roman Space Telescope (Official NASA Broadcast)",
-      "channel_id": "UCLA_DiR1FfKNvjuUpBHmylQ",
-      "channel_title": "NASA",
-      "source_type": "Government",
-      "published_at": "2026-12-07T21:20:28Z",
-      "view_count": 918551,
-      "duration_minutes": 48,
-      "url": "https://www.youtube.com/watch?v=sdqmf-ZuWJ4"
     },
     {
       "video_id": "A2jVyZbmw7A",
@@ -456,9 +423,31 @@
       "channel_title": "Real Engineering",
       "source_type": "Independent creator",
       "published_at": "2026-12-12T16:04:26Z",
-      "view_count": 561667,
+      "view_count": 774630,
       "duration_minutes": 13,
       "url": "https://www.youtube.com/watch?v=A2jVyZbmw7A"
+    },
+    {
+      "video_id": "C7NEj5te4L4",
+      "title": "Molting Is Horrifying",
+      "channel_id": "UCeiYXex_fwgYDonaTcSIk6w",
+      "channel_title": "MinuteEarth",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-11T18:01:05Z",
+      "view_count": 621061,
+      "duration_minutes": 3,
+      "url": "https://www.youtube.com/watch?v=C7NEj5te4L4"
+    },
+    {
+      "video_id": "8kQpRqnscqQ",
+      "title": "First Mind-Blowing Images from Roman Space Telescope",
+      "channel_id": "UCciQ8wFcVoIIMi-lfu8-cjQ",
+      "channel_title": "Anton Petrov",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-11T22:00:14Z",
+      "view_count": 567922,
+      "duration_minutes": 21,
+      "url": "https://www.youtube.com/watch?v=8kQpRqnscqQ"
     },
     {
       "video_id": "bfFz14OKeaE",
@@ -467,9 +456,20 @@
       "channel_title": "Undecided with Matt Ferrell",
       "source_type": "Independent creator",
       "published_at": "2026-12-08T13:16:56Z",
-      "view_count": 555159,
+      "view_count": 566208,
       "duration_minutes": 15,
       "url": "https://www.youtube.com/watch?v=bfFz14OKeaE"
+    },
+    {
+      "video_id": "R8VM2NlWVZQ",
+      "title": "Seeing Through Walls Using Nothing but Wi-Fi",
+      "channel_id": "UC1VLQPn9cYSqx8plbk9RxxQ",
+      "channel_title": "The Action Lab",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-12T16:02:38Z",
+      "view_count": 521583,
+      "duration_minutes": 13,
+      "url": "https://www.youtube.com/watch?v=R8VM2NlWVZQ"
     }
   ]
 }
