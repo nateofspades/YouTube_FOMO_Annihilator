@@ -1,7 +1,7 @@
 {
   "slug": "emerging-businesses-startups",
   "title": "Emerging businesses and startups",
-  "generated_at": "2026-12-15T05:45:44.326925Z",
+  "generated_at": "2026-12-16T19:11:07.244022Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,7 +11,7 @@
       "handle": "@ycombinator",
       "source_type": "Accelerator",
       "channel_id": "UCcefcZRL2oaA_uBNeo5UOWg",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "TechCrunch",
@@ -53,7 +53,7 @@
       "handle": "@20vc",
       "source_type": "Venture capital",
       "channel_id": "UCf0PBRjhf0rF8fWBIxTuoWA",
-      "recent_video_count": 9
+      "recent_video_count": 11
     },
     {
       "name": "Acquired",
@@ -74,7 +74,7 @@
       "handle": "@myfirstmillionpod",
       "source_type": "Independent creator",
       "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
-      "recent_video_count": 10
+      "recent_video_count": 11
     },
     {
       "name": "MicroConf",
@@ -88,28 +88,28 @@
       "handle": "@Saastr",
       "source_type": "Founder community",
       "channel_id": "UCwOILzAcxK5CM2M7oRBuWSg",
-      "recent_video_count": 8
+      "recent_video_count": 7
     },
     {
       "name": "Slidebean",
       "handle": "@Slidebean",
       "source_type": "Official company",
       "channel_id": "UC4bq21IPPbpu0Qrsl7LW0sw",
-      "recent_video_count": 1
+      "recent_video_count": 3
     },
     {
       "name": "Bessemer Venture Partners",
       "handle": "@BessemerVenturePartners",
       "source_type": "Venture capital",
       "channel_id": "UCKuHAxZoh99t8uyPQhoDR3A",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Antler Global",
       "handle": "@Antlerglobal",
       "source_type": "Venture capital",
       "channel_id": "UCNZ4UuDLoboBZimPDKq-0PA",
-      "recent_video_count": 5
+      "recent_video_count": 2
     },
     {
       "name": "Khosla Ventures",
@@ -123,7 +123,7 @@
       "handle": "@nfxinsights",
       "source_type": "Venture capital",
       "channel_id": "UC2ZCl6UC4FYlvsUEtK4ZaOg",
-      "recent_video_count": 0
+      "recent_video_count": 14
     },
     {
       "name": "Product School",
@@ -144,7 +144,7 @@
       "handle": "@DavidSenra",
       "source_type": "Independent creator",
       "channel_id": "UCy2FPslt0LLPsIV0iukvHpQ",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "Starter Story",
@@ -158,14 +158,14 @@
       "handle": "UCPjNBjflYl0-HQtUvOx0Ibw",
       "source_type": "Additional curated source",
       "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
-      "recent_video_count": 14
+      "recent_video_count": 9
     },
     {
       "name": "TBPN",
       "handle": "UC-DRzaGnL_vtBUpCFH5M0tg",
       "source_type": "Additional curated source",
       "channel_id": "UC-DRzaGnL_vtBUpCFH5M0tg",
-      "recent_video_count": 21
+      "recent_video_count": 22
     },
     {
       "name": "The Logan Bartlett Show",
@@ -186,21 +186,21 @@
       "handle": "UCNFGSWVOdVWEe9XJNnfTdyQ",
       "source_type": "Additional curated source",
       "channel_id": "UCNFGSWVOdVWEe9XJNnfTdyQ",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "CNBC Make It",
       "handle": "UCH5_L3ytGbBziX0CLuYdQ1Q",
       "source_type": "Additional curated source",
       "channel_id": "UCH5_L3ytGbBziX0CLuYdQ1Q",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "Bloomberg Technology",
       "handle": "UCrM7B7SL_g1edFOnmj-SDKg",
       "source_type": "Additional curated source",
       "channel_id": "UCrM7B7SL_g1edFOnmj-SDKg",
-      "recent_video_count": 44
+      "recent_video_count": 43
     },
     {
       "name": "PitchBook",
@@ -228,28 +228,28 @@
       "handle": "UClebMzrpRNTWVfZXw2jfsSw",
       "source_type": "Additional curated source",
       "channel_id": "UClebMzrpRNTWVfZXw2jfsSw",
-      "recent_video_count": 6
+      "recent_video_count": 7
     },
     {
       "name": "500 Global",
       "handle": "UCsFOY-wGT9IOC4Okrq6UBfA",
       "source_type": "Additional curated source",
       "channel_id": "UCsFOY-wGT9IOC4Okrq6UBfA",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "First Round Capital",
       "handle": "UC_oji6l_-xwhmZqCxRGuAXw",
       "source_type": "Additional curated source",
       "channel_id": "UC_oji6l_-xwhmZqCxRGuAXw",
-      "recent_video_count": 5
+      "recent_video_count": 6
     },
     {
       "name": "Lightspeed Venture Partners",
       "handle": "UCwBTFE_6Bsb_EtmXlW2aTlg",
       "source_type": "Additional curated source",
       "channel_id": "UCwBTFE_6Bsb_EtmXlW2aTlg",
-      "recent_video_count": 7
+      "recent_video_count": 9
     },
     {
       "name": "General Catalyst",
@@ -277,7 +277,7 @@
       "handle": "UCZ7x7yDBbEFCGztD8BYvRhA",
       "source_type": "Additional curated source",
       "channel_id": "UCZ7x7yDBbEFCGztD8BYvRhA",
-      "recent_video_count": 5
+      "recent_video_count": 3
     },
     {
       "name": "Insight Partners",
@@ -340,7 +340,7 @@
       "handle": "UCA-mWX9CvCTVFWRMb9bKc9w",
       "source_type": "Additional curated source",
       "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-      "recent_video_count": 17
+      "recent_video_count": 18
     },
     {
       "name": "Codie Sanchez",
@@ -350,7 +350,7 @@
       "recent_video_count": 8
     }
   ],
-  "candidate_count": 220,
+  "candidate_count": 231,
   "results": [
     {
       "video_id": "55moRB9mYnI",
@@ -359,7 +359,7 @@
       "channel_title": "My First Million",
       "source_type": "Independent creator",
       "published_at": "2026-12-11T22:16:35Z",
-      "view_count": 282251,
+      "view_count": 378418,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=55moRB9mYnI"
     },
@@ -370,7 +370,7 @@
       "channel_title": "Greg Isenberg",
       "source_type": "Additional curated source",
       "published_at": "2026-12-09T20:30:09Z",
-      "view_count": 171625,
+      "view_count": 187221,
       "duration_minutes": 40,
       "url": "https://www.youtube.com/watch?v=oYPrhYiPaMY"
     },
@@ -381,20 +381,9 @@
       "channel_title": "David Senra",
       "source_type": "Independent creator",
       "published_at": "2026-12-13T13:00:16Z",
-      "view_count": 126660,
+      "view_count": 163683,
       "duration_minutes": 90,
       "url": "https://www.youtube.com/watch?v=AabK-NTWK5s"
-    },
-    {
-      "video_id": "l_gWvQ-BBCw",
-      "title": "DOJ Says Chinese CEO Diverted Nvidia Chips to China",
-      "channel_id": "UCrM7B7SL_g1edFOnmj-SDKg",
-      "channel_title": "Bloomberg Tech",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-08T17:00:09Z",
-      "view_count": 115261,
-      "duration_minutes": 6,
-      "url": "https://www.youtube.com/watch?v=l_gWvQ-BBCw"
     },
     {
       "video_id": "RN0RgOeBXNE",
@@ -403,31 +392,20 @@
       "channel_title": "a16z",
       "source_type": "Venture capital",
       "published_at": "2026-12-11T15:30:33Z",
-      "view_count": 72248,
+      "view_count": 79429,
       "duration_minutes": 56,
       "url": "https://www.youtube.com/watch?v=RN0RgOeBXNE"
     },
     {
-      "video_id": "UQbGXYJ46Jk",
-      "title": "Our Final IVF Results",
-      "channel_id": "UC5fI3kxC-ewZ6ZXEYgznM7g",
-      "channel_title": "Codie Sanchez",
+      "video_id": "k8-Y6mQtKB0",
+      "title": "Apple Readies Major Product Push for iPhone’s 20th Anniversary",
+      "channel_id": "UCrM7B7SL_g1edFOnmj-SDKg",
+      "channel_title": "Bloomberg Tech",
       "source_type": "Additional curated source",
-      "published_at": "2026-12-08T18:00:17Z",
-      "view_count": 50806,
-      "duration_minutes": 0,
-      "url": "https://www.youtube.com/watch?v=UQbGXYJ46Jk"
-    },
-    {
-      "video_id": "goojKkAct_U",
-      "title": "I’ve been keeping a secret…",
-      "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-      "channel_title": "Dan Martell",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-09T16:00:09Z",
-      "view_count": 45448,
-      "duration_minutes": 1,
-      "url": "https://www.youtube.com/watch?v=goojKkAct_U"
+      "published_at": "2026-12-14T18:53:48Z",
+      "view_count": 57453,
+      "duration_minutes": 3,
+      "url": "https://www.youtube.com/watch?v=k8-Y6mQtKB0"
     },
     {
       "video_id": "asPA1ke_c8c",
@@ -436,31 +414,53 @@
       "channel_title": "Lenny's Podcast",
       "source_type": "Independent creator",
       "published_at": "2026-12-13T13:30:32Z",
-      "view_count": 41690,
+      "view_count": 51920,
       "duration_minutes": 77,
       "url": "https://www.youtube.com/watch?v=asPA1ke_c8c"
     },
     {
-      "video_id": "MsgavDL7Pgw",
-      "title": "I Left My Day Job To Open A Jane Austen-Themed Bookshop",
-      "channel_id": "UCH5_L3ytGbBziX0CLuYdQ1Q",
-      "channel_title": "CNBC Make It",
+      "video_id": "prbLCtQIYio",
+      "title": "Someone Invented Food Dropshipping?",
+      "channel_id": "UC5fI3kxC-ewZ6ZXEYgznM7g",
+      "channel_title": "Codie Sanchez",
       "source_type": "Additional curated source",
-      "published_at": "2026-12-09T17:00:21Z",
-      "view_count": 36035,
-      "duration_minutes": 3,
-      "url": "https://www.youtube.com/watch?v=MsgavDL7Pgw"
+      "published_at": "2026-12-15T18:00:12Z",
+      "view_count": 46466,
+      "duration_minutes": 1,
+      "url": "https://www.youtube.com/watch?v=prbLCtQIYio"
     },
     {
-      "video_id": "orF-zpB9eTI",
-      "title": "2 Years at $0, Then 1 Change Hit $45K/Month",
+      "video_id": "GLy02ZFyDKU",
+      "title": "How I Built 5 Tiny Apps ($12K/Month)",
       "channel_id": "UChhw6DlKKTQ9mYSpTfXUYqA",
       "channel_title": "Starter Story",
       "source_type": "Additional curated source",
-      "published_at": "2026-12-09T18:00:00Z",
-      "view_count": 33407,
-      "duration_minutes": 16,
-      "url": "https://www.youtube.com/watch?v=orF-zpB9eTI"
+      "published_at": "2026-12-13T18:00:05Z",
+      "view_count": 31653,
+      "duration_minutes": 14,
+      "url": "https://www.youtube.com/watch?v=GLy02ZFyDKU"
+    },
+    {
+      "video_id": "Ygv9N0p7CL8",
+      "title": "OpenAI Burns $45BN with Flat Revenue | Cognition Raises $3BN at $78BN | Tesla–SpaceX Merger Off",
+      "channel_id": "UCf0PBRjhf0rF8fWBIxTuoWA",
+      "channel_title": "20VC with Harry Stebbings",
+      "source_type": "Venture capital",
+      "published_at": "2026-12-10T15:00:22Z",
+      "view_count": 23881,
+      "duration_minutes": 86,
+      "url": "https://www.youtube.com/watch?v=Ygv9N0p7CL8"
+    },
+    {
+      "video_id": "cg-hhrSNXtg",
+      "title": "How DoorDash Is Building For The Agentic Era",
+      "channel_id": "UCcefcZRL2oaA_uBNeo5UOWg",
+      "channel_title": "Y Combinator",
+      "source_type": "Accelerator",
+      "published_at": "2026-12-15T15:00:13Z",
+      "view_count": 15025,
+      "duration_minutes": 29,
+      "url": "https://www.youtube.com/watch?v=cg-hhrSNXtg"
     }
   ]
 }

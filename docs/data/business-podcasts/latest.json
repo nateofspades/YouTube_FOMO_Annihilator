@@ -1,7 +1,7 @@
 {
   "slug": "business-podcasts",
   "title": "Business podcasts",
-  "generated_at": "2026-12-15T05:45:44.326925Z",
+  "generated_at": "2026-12-16T19:11:07.244022Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,14 +11,14 @@
       "handle": "@TheDiaryOfACEO",
       "source_type": "Business podcast",
       "channel_id": "UCGq-a57w-aPwyi3pW7XLiHw",
-      "recent_video_count": 6
+      "recent_video_count": 3
     },
     {
       "name": "My First Million",
       "handle": "@MyFirstMillionPod",
       "source_type": "Business podcast",
       "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
-      "recent_video_count": 10
+      "recent_video_count": 11
     },
     {
       "name": "Acquired",
@@ -32,7 +32,7 @@
       "handle": "@allin",
       "source_type": "Business podcast",
       "channel_id": "UCESLZhusAkFfsNsApnjF_Cg",
-      "recent_video_count": 5
+      "recent_video_count": 6
     },
     {
       "name": "Guy Raz / How I Built This",
@@ -67,28 +67,28 @@
       "handle": "@ILTB_Podcast",
       "source_type": "Business podcast",
       "channel_id": "UCpQBb0fToph3jrDulwz1iUQ",
-      "recent_video_count": 1
+      "recent_video_count": 3
     },
     {
       "name": "The Knowledge Project Podcast",
       "handle": "@tkppodcast",
       "source_type": "Business podcast",
       "channel_id": "UCLtTf_uKt0Itd0NG7txrwXA",
-      "recent_video_count": 6
+      "recent_video_count": 4
     },
     {
       "name": "This Week in Startups",
       "handle": "@startups",
       "source_type": "Business podcast",
       "channel_id": "UCkkhmBWfS7pILYIk0izkc3A",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "20VC with Harry Stebbings",
       "handle": "@20VC",
       "source_type": "Business podcast",
       "channel_id": "UCf0PBRjhf0rF8fWBIxTuoWA",
-      "recent_video_count": 9
+      "recent_video_count": 11
     },
     {
       "name": "a16z",
@@ -116,7 +116,7 @@
       "handle": "@timferriss",
       "source_type": "Business podcast",
       "channel_id": "UCznv7Vf9nBdJYvBagFdAHWw",
-      "recent_video_count": 7
+      "recent_video_count": 5
     },
     {
       "name": "Young and Profiting",
@@ -130,7 +130,7 @@
       "handle": "@AlexHormozi",
       "source_type": "Business podcast",
       "channel_id": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "recent_video_count": 21
+      "recent_video_count": 22
     },
     {
       "name": "Startups for the Rest of Us",
@@ -144,7 +144,7 @@
       "handle": "@ycombinator",
       "source_type": "Business podcast",
       "channel_id": "UCcefcZRL2oaA_uBNeo5UOWg",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "The Logan Bartlett Show",
@@ -158,21 +158,21 @@
       "handle": "UCGX7nGXpz-CmO_Arg-cgJ7A",
       "source_type": "Business podcast",
       "channel_id": "UCGX7nGXpz-CmO_Arg-cgJ7A",
-      "recent_video_count": 30
+      "recent_video_count": 33
     },
     {
       "name": "The Jordan Harbinger Show",
       "handle": "UCGLcx_fFZ3GlLXO5anHSm9w",
       "source_type": "Business podcast",
       "channel_id": "UCGLcx_fFZ3GlLXO5anHSm9w",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "The Iced Coffee Hour",
       "handle": "UCMSYZVlQmyG8_2MkIKzg0kw",
       "source_type": "Business podcast",
       "channel_id": "UCMSYZVlQmyG8_2MkIKzg0kw",
-      "recent_video_count": 10
+      "recent_video_count": 8
     },
     {
       "name": "The Money Mondays",
@@ -193,7 +193,7 @@
       "handle": "UCncFI0XEvTu7k4er6BgVN9g",
       "source_type": "Business podcast",
       "channel_id": "UCncFI0XEvTu7k4er6BgVN9g",
-      "recent_video_count": 21
+      "recent_video_count": 26
     },
     {
       "name": "Smart Passive Income",
@@ -214,28 +214,28 @@
       "handle": "UC4g1niWj3_eXiBPERvatsFA",
       "source_type": "Business podcast",
       "channel_id": "UC4g1niWj3_eXiBPERvatsFA",
-      "recent_video_count": 7
+      "recent_video_count": 6
     },
     {
       "name": "The Best One Yet",
       "handle": "UCly3md3CbnTFJP83lVUEcjw",
       "source_type": "Business podcast",
       "channel_id": "UCly3md3CbnTFJP83lVUEcjw",
-      "recent_video_count": 11
+      "recent_video_count": 7
     },
     {
       "name": "Marketing Against the Grain",
       "handle": "UCGtXqPiNV8YC0GMUzY-EUFg",
       "source_type": "Business podcast",
       "channel_id": "UCGtXqPiNV8YC0GMUzY-EUFg",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "Marketing School",
       "handle": "UCTJmkA2-u7Kyblm5_P6tKdA",
       "source_type": "Business podcast",
       "channel_id": "UCTJmkA2-u7Kyblm5_P6tKdA",
-      "recent_video_count": 14
+      "recent_video_count": 15
     },
     {
       "name": "The Colin and Samir Show",
@@ -249,7 +249,7 @@
       "playlist_id": "PLkL7BvJXiqSQu3i72hSrG4vUkDuaneHuB",
       "source_type": "Business podcast",
       "channel_id": "UCIaH-gZIVC432YRjNVvnyCA",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "The School of Greatness",
@@ -284,7 +284,7 @@
       "playlist_id": "PLZgCX3KJ3XGCNSt9ynclginAZzAvgmzk3",
       "source_type": "Business podcast",
       "channel_id": "UCBRpqrzuuqE8TZcWw75JSdw",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Masters in Business",
@@ -350,7 +350,7 @@
       "recent_video_count": 0
     }
   ],
-  "candidate_count": 252,
+  "candidate_count": 259,
   "results": [
     {
       "video_id": "12IVOM1pccw",
@@ -359,7 +359,7 @@
       "channel_title": "The Diary Of A CEO",
       "source_type": "Business podcast",
       "published_at": "2026-12-14T08:00:28Z",
-      "view_count": 3029521,
+      "view_count": 5489318,
       "duration_minutes": 137,
       "url": "https://www.youtube.com/watch?v=12IVOM1pccw"
     },
@@ -370,31 +370,20 @@
       "channel_title": "All-In Podcast",
       "source_type": "Business podcast",
       "published_at": "2026-12-12T02:02:43Z",
-      "view_count": 704141,
+      "view_count": 759909,
       "duration_minutes": 84,
       "url": "https://www.youtube.com/watch?v=6wnC6cTiHW0"
     },
     {
-      "video_id": "A7QqUh0TKpM",
-      "title": "Dow Tanks 1,587 Points, AOC Drops 2028 Bid & Netanyahu Ousted | PBD #905",
+      "video_id": "t8Wlg-jqNi8",
+      "title": "Sam Shamoun on the Rise of Islam, Biblical Israel & the Future of Christianity | PBD Podcast #907",
       "channel_id": "UCGX7nGXpz-CmO_Arg-cgJ7A",
       "channel_title": "PBD Podcast",
       "source_type": "Business podcast",
-      "published_at": "2026-12-10T23:06:17Z",
-      "view_count": 347550,
-      "duration_minutes": 55,
-      "url": "https://www.youtube.com/watch?v=A7QqUh0TKpM"
-    },
-    {
-      "video_id": "u7UukWM2lNw",
-      "title": "Why Elon’s SpaceX-Tesla Merger Fell Apart",
-      "channel_id": "UCBHGZpDF2fsqPIPi0pNyuTg",
-      "channel_title": "Pivot with Kara Swisher and Scott Galloway",
-      "source_type": "Business podcast",
-      "published_at": "2026-12-08T14:00:35Z",
-      "view_count": 308032,
-      "duration_minutes": 59,
-      "url": "https://www.youtube.com/watch?v=u7UukWM2lNw"
+      "published_at": "2026-12-15T16:00:02Z",
+      "view_count": 463530,
+      "duration_minutes": 108,
+      "url": "https://www.youtube.com/watch?v=t8Wlg-jqNi8"
     },
     {
       "video_id": "55moRB9mYnI",
@@ -403,9 +392,31 @@
       "channel_title": "My First Million",
       "source_type": "Business podcast",
       "published_at": "2026-12-11T22:16:35Z",
-      "view_count": 282251,
+      "view_count": 378591,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=55moRB9mYnI"
+    },
+    {
+      "video_id": "2JLUd6GUXyc",
+      "title": "Mayor Mamdani Calls Out Elon Musk and Jeff Bezos in His Plan to Tax the Rich",
+      "channel_id": "UCBHGZpDF2fsqPIPi0pNyuTg",
+      "channel_title": "Pivot with Kara Swisher and Scott Galloway",
+      "source_type": "Business podcast",
+      "published_at": "2026-12-11T14:00:27Z",
+      "view_count": 316752,
+      "duration_minutes": 66,
+      "url": "https://www.youtube.com/watch?v=2JLUd6GUXyc"
+    },
+    {
+      "video_id": "tHSsOquoU5U",
+      "title": "Business Isn't Hard. It's Misunderstood.",
+      "channel_id": "UCUyDOdBWhC1MCxEjC46d-zw",
+      "channel_title": "Alex Hormozi",
+      "source_type": "Business podcast",
+      "published_at": "2026-12-14T14:00:05Z",
+      "view_count": 312410,
+      "duration_minutes": 38,
+      "url": "https://www.youtube.com/watch?v=tHSsOquoU5U"
     },
     {
       "video_id": "fTyvUGFzVfg",
@@ -414,7 +425,7 @@
       "channel_title": "The Prof G Pod – Scott Galloway",
       "source_type": "Business podcast",
       "published_at": "2026-12-10T21:00:16Z",
-      "view_count": 248263,
+      "view_count": 252667,
       "duration_minutes": 46,
       "url": "https://www.youtube.com/watch?v=fTyvUGFzVfg"
     },
@@ -425,7 +436,7 @@
       "channel_title": "The Iced Coffee Hour",
       "source_type": "Business podcast",
       "published_at": "2026-12-13T17:00:05Z",
-      "view_count": 175742,
+      "view_count": 228846,
       "duration_minutes": 125,
       "url": "https://www.youtube.com/watch?v=A08lp20THL0"
     },
@@ -436,7 +447,7 @@
       "channel_title": "Greg Isenberg",
       "source_type": "Business podcast",
       "published_at": "2026-12-09T20:30:09Z",
-      "view_count": 171660,
+      "view_count": 187221,
       "duration_minutes": 40,
       "url": "https://www.youtube.com/watch?v=oYPrhYiPaMY"
     },
@@ -447,20 +458,9 @@
       "channel_title": "The Compound",
       "source_type": "Business podcast",
       "published_at": "2026-12-11T11:00:29Z",
-      "view_count": 170672,
+      "view_count": 178345,
       "duration_minutes": 50,
       "url": "https://www.youtube.com/watch?v=IArSNbAXrVU"
-    },
-    {
-      "video_id": "tHSsOquoU5U",
-      "title": "Business Isn't Hard. It's Misunderstood.",
-      "channel_id": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "channel_title": "Alex Hormozi",
-      "source_type": "Business podcast",
-      "published_at": "2026-12-14T14:00:05Z",
-      "view_count": 127871,
-      "duration_minutes": 38,
-      "url": "https://www.youtube.com/watch?v=tHSsOquoU5U"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "slug": "science-future-technology",
   "title": "Science and future technology",
-  "generated_at": "2026-12-15T05:45:44.326925Z",
+  "generated_at": "2026-12-16T19:11:07.244022Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,7 +11,7 @@
       "handle": "@kurzgesagt",
       "source_type": "Independent creator",
       "channel_id": "UCsXVk37bltHxD1rDPwtNM8Q",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Veritasium",
@@ -39,14 +39,14 @@
       "handle": "@RealEngineering",
       "source_type": "Independent creator",
       "channel_id": "UCR1IuLEqb6UEA_zQ81kwXfg",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Practical Engineering",
       "handle": "@PracticalEngineeringChannel",
       "source_type": "Independent creator",
       "channel_id": "UCMOqf8ab-42UUQIdVoKwjlQ",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Mark Rober",
@@ -60,14 +60,14 @@
       "handle": "@hacksmith",
       "source_type": "Official company",
       "channel_id": "UCjgpFI5dU-D1-kh9H1muoxQ",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Boston Dynamics",
       "handle": "@BostonDynamics",
       "source_type": "Official company",
       "channel_id": "UC7vVhkEfw4nOGp8TyDk7RcQ",
-      "recent_video_count": 1
+      "recent_video_count": 3
     },
     {
       "name": "NASA",
@@ -81,7 +81,7 @@
       "handle": "@EuropeanSpaceAgency",
       "source_type": "Government",
       "channel_id": "UCIBaDdAbGlFDeS33shmlD0A",
-      "recent_video_count": 12
+      "recent_video_count": 13
     },
     {
       "name": "Cleo Abram",
@@ -118,7 +118,7 @@
       "handle": "@fermilab",
       "source_type": "Research institution",
       "channel_id": "UCD5B6VoXv41fJ-IW8Wrhz9A",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Applied Science",
@@ -160,7 +160,7 @@
       "handle": "UCYO_jab_esuFRV4b17AJtAw",
       "source_type": "Additional curated source",
       "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "SciShow",
@@ -181,7 +181,7 @@
       "handle": "UCeiYXex_fwgYDonaTcSIk6w",
       "source_type": "Additional curated source",
       "channel_id": "UCeiYXex_fwgYDonaTcSIk6w",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "NileRed",
@@ -216,7 +216,7 @@
       "handle": "UCj1VqrHhDte54oLgPG4xpuQ",
       "source_type": "Additional curated source",
       "channel_id": "UCj1VqrHhDte54oLgPG4xpuQ",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "William Osman",
@@ -230,7 +230,7 @@
       "handle": "UCJ0-OtVpF0wOKEqT2Z1HEtA",
       "source_type": "Additional curated source",
       "channel_id": "UCJ0-OtVpF0wOKEqT2Z1HEtA",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "GreatScott!",
@@ -265,7 +265,7 @@
       "handle": "UC4QZ_LsYcvcq7qOsOhpAX4A",
       "source_type": "Additional curated source",
       "channel_id": "UC4QZ_LsYcvcq7qOsOhpAX4A",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Sabine Hossenfelder",
@@ -286,7 +286,7 @@
       "handle": "UCYNbYGl89UUowy8oXkipC-Q",
       "source_type": "Additional curated source",
       "channel_id": "UCYNbYGl89UUowy8oXkipC-Q",
-      "recent_video_count": 6
+      "recent_video_count": 3
     },
     {
       "name": "Astrum",
@@ -300,28 +300,28 @@
       "handle": "UCqoAEDirJPjEUFcF2FklnBA",
       "source_type": "Additional curated source",
       "channel_id": "UCqoAEDirJPjEUFcF2FklnBA",
-      "recent_video_count": 3
+      "recent_video_count": 5
     },
     {
       "name": "Fraser Cain",
       "handle": "UCogrSQkBJn1KF0N9I4oM7eQ",
       "source_type": "Additional curated source",
       "channel_id": "UCogrSQkBJn1KF0N9I4oM7eQ",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "The Royal Institution",
       "handle": "UCYeF244yNGuFefuFKqxIAXw",
       "source_type": "Additional curated source",
       "channel_id": "UCYeF244yNGuFefuFKqxIAXw",
-      "recent_video_count": 8
+      "recent_video_count": 10
     },
     {
       "name": "New Scientist",
       "handle": "UCt5OA3LingpZBeEyPYmputQ",
       "source_type": "Additional curated source",
       "channel_id": "UCt5OA3LingpZBeEyPYmputQ",
-      "recent_video_count": 11
+      "recent_video_count": 10
     },
     {
       "name": "SpaceX",
@@ -342,7 +342,7 @@
       "handle": "UCxzC4EngIsMrPmbm6Nxvb-A",
       "source_type": "Additional curated source",
       "channel_id": "UCxzC4EngIsMrPmbm6Nxvb-A",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "Primal Space",
@@ -359,7 +359,7 @@
       "recent_video_count": 1
     }
   ],
-  "candidate_count": 99,
+  "candidate_count": 102,
   "results": [
     {
       "video_id": "nFXdIX-gfaY",
@@ -368,31 +368,9 @@
       "channel_title": "StarTalk",
       "source_type": "Additional curated source",
       "published_at": "2026-12-10T23:55:40Z",
-      "view_count": 2672324,
+      "view_count": 2937104,
       "duration_minutes": 21,
       "url": "https://www.youtube.com/watch?v=nFXdIX-gfaY"
-    },
-    {
-      "video_id": "G1hi8wvhDjk",
-      "title": "Zapheap Episode 1: Power Pullers!",
-      "channel_id": "UCzz4CoEgSgWNs9ZAvRMhW2A",
-      "channel_title": "Everything Electric CARS",
-      "source_type": "Editorial/media",
-      "published_at": "2026-12-08T17:00:00Z",
-      "view_count": 1821543,
-      "duration_minutes": 52,
-      "url": "https://www.youtube.com/watch?v=G1hi8wvhDjk"
-    },
-    {
-      "video_id": "yn0CqeYfmTM",
-      "title": "Something Strange Is Going On With Quantum Computing",
-      "channel_id": "UC1yNl2E66ZzKApQdRuTQ4tw",
-      "channel_title": "Sabine Hossenfelder",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-08T16:00:22Z",
-      "view_count": 1667186,
-      "duration_minutes": 7,
-      "url": "https://www.youtube.com/watch?v=yn0CqeYfmTM"
     },
     {
       "video_id": "Qltb4iDnizw",
@@ -401,9 +379,20 @@
       "channel_title": "Steve Mould",
       "source_type": "Additional curated source",
       "published_at": "2026-12-10T19:09:50Z",
-      "view_count": 1439529,
+      "view_count": 1565430,
       "duration_minutes": 12,
       "url": "https://www.youtube.com/watch?v=Qltb4iDnizw"
+    },
+    {
+      "video_id": "dHW0eJA9cwA",
+      "title": "The Earth Is Crashing Into Something",
+      "channel_id": "UC415bOPUcGSamy543abLmRA",
+      "channel_title": "Cleo Abram",
+      "source_type": "Editorial/media",
+      "published_at": "2026-12-14T15:17:22Z",
+      "view_count": 1417808,
+      "duration_minutes": 1,
+      "url": "https://www.youtube.com/watch?v=dHW0eJA9cwA"
     },
     {
       "video_id": "mkxTZFecvJU",
@@ -412,9 +401,20 @@
       "channel_title": "PBS Space Time",
       "source_type": "Editorial/media",
       "published_at": "2026-12-10T21:15:34Z",
-      "view_count": 1022351,
+      "view_count": 1064941,
       "duration_minutes": 18,
       "url": "https://www.youtube.com/watch?v=mkxTZFecvJU"
+    },
+    {
+      "video_id": "WH4E2UaiTiQ",
+      "title": "The Secret Pipe Saving Europe’s Most Fairytale Lake",
+      "channel_id": "UCMOqf8ab-42UUQIdVoKwjlQ",
+      "channel_title": "Practical Engineering",
+      "source_type": "Independent creator",
+      "published_at": "2026-12-15T14:00:01Z",
+      "view_count": 960749,
+      "duration_minutes": 22,
+      "url": "https://www.youtube.com/watch?v=WH4E2UaiTiQ"
     },
     {
       "video_id": "A2jVyZbmw7A",
@@ -423,7 +423,7 @@
       "channel_title": "Real Engineering",
       "source_type": "Independent creator",
       "published_at": "2026-12-12T16:04:26Z",
-      "view_count": 774630,
+      "view_count": 876306,
       "duration_minutes": 13,
       "url": "https://www.youtube.com/watch?v=A2jVyZbmw7A"
     },
@@ -434,31 +434,20 @@
       "channel_title": "MinuteEarth",
       "source_type": "Additional curated source",
       "published_at": "2026-12-11T18:01:05Z",
-      "view_count": 621061,
+      "view_count": 764918,
       "duration_minutes": 3,
       "url": "https://www.youtube.com/watch?v=C7NEj5te4L4"
     },
     {
-      "video_id": "8kQpRqnscqQ",
-      "title": "First Mind-Blowing Images from Roman Space Telescope",
-      "channel_id": "UCciQ8wFcVoIIMi-lfu8-cjQ",
-      "channel_title": "Anton Petrov",
+      "video_id": "H2EDzTcl9B8",
+      "title": "Physicists Say They've Figured Out Dark Energy",
+      "channel_id": "UC1yNl2E66ZzKApQdRuTQ4tw",
+      "channel_title": "Sabine Hossenfelder",
       "source_type": "Additional curated source",
-      "published_at": "2026-12-11T22:00:14Z",
-      "view_count": 567922,
-      "duration_minutes": 21,
-      "url": "https://www.youtube.com/watch?v=8kQpRqnscqQ"
-    },
-    {
-      "video_id": "bfFz14OKeaE",
-      "title": "Why Nobody Can Prove Cargo Sails Actually Save Fuel",
-      "channel_id": "UCjtUS7-SZTi6pXjUbzGHQCg",
-      "channel_title": "Undecided with Matt Ferrell",
-      "source_type": "Independent creator",
-      "published_at": "2026-12-08T13:16:56Z",
-      "view_count": 566208,
-      "duration_minutes": 15,
-      "url": "https://www.youtube.com/watch?v=bfFz14OKeaE"
+      "published_at": "2026-12-12T16:00:35Z",
+      "view_count": 668570,
+      "duration_minutes": 6,
+      "url": "https://www.youtube.com/watch?v=H2EDzTcl9B8"
     },
     {
       "video_id": "R8VM2NlWVZQ",
@@ -467,9 +456,20 @@
       "channel_title": "The Action Lab",
       "source_type": "Additional curated source",
       "published_at": "2026-12-12T16:02:38Z",
-      "view_count": 521583,
+      "view_count": 596631,
       "duration_minutes": 13,
       "url": "https://www.youtube.com/watch?v=R8VM2NlWVZQ"
+    },
+    {
+      "video_id": "8kQpRqnscqQ",
+      "title": "First Mind-Blowing Images from Roman Space Telescope",
+      "channel_id": "UCciQ8wFcVoIIMi-lfu8-cjQ",
+      "channel_title": "Anton Petrov",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-11T22:00:14Z",
+      "view_count": 592148,
+      "duration_minutes": 21,
+      "url": "https://www.youtube.com/watch?v=8kQpRqnscqQ"
     }
   ]
 }
