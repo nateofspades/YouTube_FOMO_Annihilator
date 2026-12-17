@@ -1,7 +1,7 @@
 {
   "slug": "ai-podcasts",
   "title": "AI podcasts",
-  "generated_at": "2026-12-16T19:11:07.244022Z",
+  "generated_at": "2026-12-17T15:27:12.558791Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,35 +11,35 @@
       "handle": "UCJIfeSCssxSC_Dhc5s7woww",
       "source_type": "AI podcast",
       "channel_id": "UCJIfeSCssxSC_Dhc5s7woww",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Dwarkesh Patel",
       "handle": "UCXl4i9dYBrFOabk0xGmbkRA",
       "source_type": "AI podcast",
       "channel_id": "UCXl4i9dYBrFOabk0xGmbkRA",
-      "recent_video_count": 5
+      "recent_video_count": 6
     },
     {
       "name": "Latent Space",
       "handle": "UCxBcwypKK-W3GHd_RZ9FZrQ",
       "source_type": "AI podcast",
       "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
-      "recent_video_count": 3
+      "recent_video_count": 5
     },
     {
       "name": "Cognitive Revolution",
       "handle": "UCjNRVMBVI30Sak_p6HRWhIA",
       "source_type": "AI podcast",
       "channel_id": "UCjNRVMBVI30Sak_p6HRWhIA",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "No Priors",
       "handle": "UCSI7h9hydQ40K5MJHnCrQvw",
       "source_type": "AI podcast",
       "channel_id": "UCSI7h9hydQ40K5MJHnCrQvw",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "The TWIML AI Podcast",
@@ -102,14 +102,14 @@
       "handle": "UCKelCK4ZaO6HeEI1KQjqzWA",
       "source_type": "AI podcast",
       "channel_id": "UCKelCK4ZaO6HeEI1KQjqzWA",
-      "recent_video_count": 5
+      "recent_video_count": 6
     },
     {
       "name": "Hard Fork",
       "handle": "UCZcR2SVWaGWNlMqPxvQS3vw",
       "source_type": "AI podcast",
       "channel_id": "UCZcR2SVWaGWNlMqPxvQS3vw",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "Machine Learning Street Talk",
@@ -144,7 +144,7 @@
       "handle": "UCG6qpjVnBTTT8wLGBygANOQ",
       "source_type": "AI podcast",
       "channel_id": "UCG6qpjVnBTTT8wLGBygANOQ",
-      "recent_video_count": 8
+      "recent_video_count": 11
     },
     {
       "name": "Interconnects",
@@ -186,7 +186,7 @@
       "handle": "UCRYY7IEbkHLH_ScJCu9eWDQ",
       "source_type": "AI podcast",
       "channel_id": "UCRYY7IEbkHLH_ScJCu9eWDQ",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "Software Engineering Daily",
@@ -214,7 +214,7 @@
       "handle": "UCXOtILmQEo3pL_1bJfUOFWw",
       "source_type": "AI podcast",
       "channel_id": "UCXOtILmQEo3pL_1bJfUOFWw",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "BG2Pod",
@@ -228,14 +228,14 @@
       "handle": "UC-DRzaGnL_vtBUpCFH5M0tg",
       "source_type": "AI podcast",
       "channel_id": "UC-DRzaGnL_vtBUpCFH5M0tg",
-      "recent_video_count": 22
+      "recent_video_count": 20
     },
     {
       "name": "Decoder with Nilay Patel",
       "handle": "UCYRwJnCWfBqFHEHrgc18FFw",
       "source_type": "AI podcast",
       "channel_id": "UCYRwJnCWfBqFHEHrgc18FFw",
-      "recent_video_count": 6
+      "recent_video_count": 8
     },
     {
       "name": "The Vergecast",
@@ -270,14 +270,14 @@
       "playlist_id": "PLZHnYvH1qtOZ3tS6azbUnzVcGa1uTCEKe",
       "source_type": "AI podcast",
       "channel_id": "UCHuiy8bXnmK5nisYHUd1J5g",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "The Data Exchange",
       "playlist_id": "PLnTmH22EvTFTtWJRPTNzosDIDblnSg0PD",
       "source_type": "AI podcast",
       "channel_id": "UCibEcNJENpWRshGjcfMndcw",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "The Changelog",
@@ -326,7 +326,7 @@
       "playlist_id": "PLM4u6XbiXf5rnUvH5NLdV_It2QLgbHBDZ",
       "source_type": "AI podcast",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "recent_video_count": 5
+      "recent_video_count": 6
     },
     {
       "name": "Training Data (Sequoia)",
@@ -343,29 +343,18 @@
       "recent_video_count": 3
     }
   ],
-  "candidate_count": 150,
+  "candidate_count": 156,
   "results": [
     {
-      "video_id": "HSlxgT_ENqM",
-      "title": "Nightmare scenario for future of AI | Daniel Kokotajlo and Lex Fridman",
-      "channel_id": "UCJIfeSCssxSC_Dhc5s7woww",
-      "channel_title": "Lex Clips",
-      "source_type": "AI podcast",
-      "published_at": "2026-12-09T21:00:11Z",
-      "view_count": 180454,
-      "duration_minutes": 22,
-      "url": "https://www.youtube.com/watch?v=HSlxgT_ENqM"
-    },
-    {
-      "video_id": "QGT3zR8XKfg",
-      "title": "The Fix for the AI Race: Make Losing Less Scary",
+      "video_id": "07CPHWmm988",
+      "title": "AI Labs Will Stop Releasing Their Best Models",
       "channel_id": "UCXl4i9dYBrFOabk0xGmbkRA",
       "channel_title": "Dwarkesh Patel",
       "source_type": "AI podcast",
-      "published_at": "2026-12-10T19:18:37Z",
-      "view_count": 100786,
-      "duration_minutes": 1,
-      "url": "https://www.youtube.com/watch?v=QGT3zR8XKfg"
+      "published_at": "2026-12-15T20:15:11Z",
+      "view_count": 107633,
+      "duration_minutes": 2,
+      "url": "https://www.youtube.com/watch?v=07CPHWmm988"
     },
     {
       "video_id": "RN0RgOeBXNE",
@@ -374,9 +363,20 @@
       "channel_title": "a16z",
       "source_type": "AI podcast",
       "published_at": "2026-12-11T15:30:33Z",
-      "view_count": 79429,
+      "view_count": 81374,
       "duration_minutes": 56,
       "url": "https://www.youtube.com/watch?v=RN0RgOeBXNE"
+    },
+    {
+      "video_id": "S-wANWKwqa0",
+      "title": "How this year’s acceleration changes AI timelines",
+      "channel_id": "UCafjal1QYJ3rb0Y9xZk1Ezg",
+      "channel_title": "80,000 Hours",
+      "source_type": "AI podcast",
+      "published_at": "2026-12-16T17:50:38Z",
+      "view_count": 39047,
+      "duration_minutes": 16,
+      "url": "https://www.youtube.com/watch?v=S-wANWKwqa0"
     },
     {
       "video_id": "8dj2yt1O2hg",
@@ -385,20 +385,9 @@
       "channel_title": "The Pragmatic Engineer",
       "source_type": "AI podcast",
       "published_at": "2026-12-11T16:31:02Z",
-      "view_count": 27803,
+      "view_count": 30709,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=8dj2yt1O2hg"
-    },
-    {
-      "video_id": "5TwmuxfwvrQ",
-      "title": "To everyone still working at OpenAI, Anthropic and Google DeepMind (x-post from AI In Context)",
-      "channel_id": "UCafjal1QYJ3rb0Y9xZk1Ezg",
-      "channel_title": "80,000 Hours",
-      "source_type": "AI podcast",
-      "published_at": "2026-12-11T18:38:21Z",
-      "view_count": 21131,
-      "duration_minutes": 25,
-      "url": "https://www.youtube.com/watch?v=5TwmuxfwvrQ"
     },
     {
       "video_id": "NjJZrsYjfjs",
@@ -407,7 +396,7 @@
       "channel_title": "Machine Gods",
       "source_type": "AI podcast",
       "published_at": "2026-12-11T12:00:00Z",
-      "view_count": 16912,
+      "view_count": 17289,
       "duration_minutes": 59,
       "url": "https://www.youtube.com/watch?v=NjJZrsYjfjs"
     },
@@ -418,7 +407,7 @@
       "channel_title": "TBPN",
       "source_type": "AI podcast",
       "published_at": "2026-12-11T21:57:03Z",
-      "view_count": 15360,
+      "view_count": 15531,
       "duration_minutes": 29,
       "url": "https://www.youtube.com/watch?v=LtETzVqKtOQ"
     },
@@ -429,7 +418,7 @@
       "channel_title": "AI For Humans",
       "source_type": "AI podcast",
       "published_at": "2026-12-11T14:45:02Z",
-      "view_count": 13744,
+      "view_count": 14032,
       "duration_minutes": 54,
       "url": "https://www.youtube.com/watch?v=DeUr_uC4fEo"
     },
@@ -440,7 +429,7 @@
       "channel_title": "The AI Daily Brief: Artificial Intelligence News",
       "source_type": "AI podcast",
       "published_at": "2026-12-15T19:00:09Z",
-      "view_count": 9420,
+      "view_count": 11646,
       "duration_minutes": 28,
       "url": "https://www.youtube.com/watch?v=6pXrp2Kvqsw"
     },
@@ -451,9 +440,20 @@
       "channel_title": "Super Data Science: ML & AI Podcast with Jon Krohn",
       "source_type": "AI podcast",
       "published_at": "2026-12-11T12:00:20Z",
-      "view_count": 8900,
+      "view_count": 10705,
       "duration_minutes": 31,
       "url": "https://www.youtube.com/watch?v=Uocs0WeODuI"
+    },
+    {
+      "video_id": "K-7ml6dpVJo",
+      "title": "How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI",
+      "channel_id": "UCSI7h9hydQ40K5MJHnCrQvw",
+      "channel_title": "No Priors: AI, Machine Learning, Tech, & Startups",
+      "source_type": "AI podcast",
+      "published_at": "2026-12-12T02:05:05Z",
+      "view_count": 8382,
+      "duration_minutes": 49,
+      "url": "https://www.youtube.com/watch?v=K-7ml6dpVJo"
     }
   ]
 }

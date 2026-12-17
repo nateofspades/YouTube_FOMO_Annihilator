@@ -1,7 +1,7 @@
 {
   "slug": "emerging-businesses-startups",
   "title": "Emerging businesses and startups",
-  "generated_at": "2026-12-16T19:11:07.244022Z",
+  "generated_at": "2026-12-17T15:27:12.558791Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -53,7 +53,7 @@
       "handle": "@20vc",
       "source_type": "Venture capital",
       "channel_id": "UCf0PBRjhf0rF8fWBIxTuoWA",
-      "recent_video_count": 11
+      "recent_video_count": 10
     },
     {
       "name": "Acquired",
@@ -74,7 +74,7 @@
       "handle": "@myfirstmillionpod",
       "source_type": "Independent creator",
       "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
-      "recent_video_count": 11
+      "recent_video_count": 10
     },
     {
       "name": "MicroConf",
@@ -130,7 +130,7 @@
       "handle": "UC6hlQ0x6kPbAGjYkoz53cvA",
       "source_type": "Official company",
       "channel_id": "UC6hlQ0x6kPbAGjYkoz53cvA",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "Startup Grind",
@@ -165,7 +165,7 @@
       "handle": "UC-DRzaGnL_vtBUpCFH5M0tg",
       "source_type": "Additional curated source",
       "channel_id": "UC-DRzaGnL_vtBUpCFH5M0tg",
-      "recent_video_count": 22
+      "recent_video_count": 20
     },
     {
       "name": "The Logan Bartlett Show",
@@ -200,7 +200,7 @@
       "handle": "UCrM7B7SL_g1edFOnmj-SDKg",
       "source_type": "Additional curated source",
       "channel_id": "UCrM7B7SL_g1edFOnmj-SDKg",
-      "recent_video_count": 43
+      "recent_video_count": 41
     },
     {
       "name": "PitchBook",
@@ -249,7 +249,7 @@
       "handle": "UCwBTFE_6Bsb_EtmXlW2aTlg",
       "source_type": "Additional curated source",
       "channel_id": "UCwBTFE_6Bsb_EtmXlW2aTlg",
-      "recent_video_count": 9
+      "recent_video_count": 7
     },
     {
       "name": "General Catalyst",
@@ -305,7 +305,7 @@
       "handle": "UCJ4E393uI8mWRlSqgoeUKKw",
       "source_type": "Additional curated source",
       "channel_id": "UCJ4E393uI8mWRlSqgoeUKKw",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Rob Walling",
@@ -340,7 +340,7 @@
       "handle": "UCA-mWX9CvCTVFWRMb9bKc9w",
       "source_type": "Additional curated source",
       "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-      "recent_video_count": 18
+      "recent_video_count": 17
     },
     {
       "name": "Codie Sanchez",
@@ -350,7 +350,7 @@
       "recent_video_count": 8
     }
   ],
-  "candidate_count": 231,
+  "candidate_count": 222,
   "results": [
     {
       "video_id": "55moRB9mYnI",
@@ -359,20 +359,9 @@
       "channel_title": "My First Million",
       "source_type": "Independent creator",
       "published_at": "2026-12-11T22:16:35Z",
-      "view_count": 378418,
+      "view_count": 403624,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=55moRB9mYnI"
-    },
-    {
-      "video_id": "oYPrhYiPaMY",
-      "title": "Build a 1-Person Business with AI Agents",
-      "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
-      "channel_title": "Greg Isenberg",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-09T20:30:09Z",
-      "view_count": 187221,
-      "duration_minutes": 40,
-      "url": "https://www.youtube.com/watch?v=oYPrhYiPaMY"
     },
     {
       "video_id": "AabK-NTWK5s",
@@ -381,9 +370,31 @@
       "channel_title": "David Senra",
       "source_type": "Independent creator",
       "published_at": "2026-12-13T13:00:16Z",
-      "view_count": 163683,
+      "view_count": 174090,
       "duration_minutes": 90,
       "url": "https://www.youtube.com/watch?v=AabK-NTWK5s"
+    },
+    {
+      "video_id": "Xikq6YiDmbE",
+      "title": "The brilliant scam of the cheap streaming box",
+      "channel_id": "UC4bq21IPPbpu0Qrsl7LW0sw",
+      "channel_title": "Slidebean",
+      "source_type": "Official company",
+      "published_at": "2026-12-16T16:30:19Z",
+      "view_count": 139325,
+      "duration_minutes": 32,
+      "url": "https://www.youtube.com/watch?v=Xikq6YiDmbE"
+    },
+    {
+      "video_id": "Y5j_E1g_5r8",
+      "title": "GPT-6.3 Astra is Unbelievable",
+      "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
+      "channel_title": "Greg Isenberg",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-12T04:20:30Z",
+      "view_count": 113289,
+      "duration_minutes": 24,
+      "url": "https://www.youtube.com/watch?v=Y5j_E1g_5r8"
     },
     {
       "video_id": "RN0RgOeBXNE",
@@ -392,9 +403,20 @@
       "channel_title": "a16z",
       "source_type": "Venture capital",
       "published_at": "2026-12-11T15:30:33Z",
-      "view_count": 79429,
+      "view_count": 81366,
       "duration_minutes": 56,
       "url": "https://www.youtube.com/watch?v=RN0RgOeBXNE"
+    },
+    {
+      "video_id": "pkek7RCaRfE",
+      "title": "How to make 2027 the best year of your life",
+      "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+      "channel_title": "Dan Martell",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-16T15:00:26Z",
+      "view_count": 77003,
+      "duration_minutes": 29,
+      "url": "https://www.youtube.com/watch?v=pkek7RCaRfE"
     },
     {
       "video_id": "k8-Y6mQtKB0",
@@ -403,20 +425,9 @@
       "channel_title": "Bloomberg Tech",
       "source_type": "Additional curated source",
       "published_at": "2026-12-14T18:53:48Z",
-      "view_count": 57453,
+      "view_count": 63632,
       "duration_minutes": 3,
       "url": "https://www.youtube.com/watch?v=k8-Y6mQtKB0"
-    },
-    {
-      "video_id": "asPA1ke_c8c",
-      "title": "A grounding conversation on what AI is not changing | Jeff Patton",
-      "channel_id": "UC6t1O76G0jYXOAoYCm153dA",
-      "channel_title": "Lenny's Podcast",
-      "source_type": "Independent creator",
-      "published_at": "2026-12-13T13:30:32Z",
-      "view_count": 51920,
-      "duration_minutes": 77,
-      "url": "https://www.youtube.com/watch?v=asPA1ke_c8c"
     },
     {
       "video_id": "prbLCtQIYio",
@@ -425,9 +436,20 @@
       "channel_title": "Codie Sanchez",
       "source_type": "Additional curated source",
       "published_at": "2026-12-15T18:00:12Z",
-      "view_count": 46466,
+      "view_count": 55316,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=prbLCtQIYio"
+    },
+    {
+      "video_id": "asPA1ke_c8c",
+      "title": "88 minutes on the basics of building anything | A necessary reminder with Jeff Patton",
+      "channel_id": "UC6t1O76G0jYXOAoYCm153dA",
+      "channel_title": "Lenny's Podcast",
+      "source_type": "Independent creator",
+      "published_at": "2026-12-13T13:30:32Z",
+      "view_count": 54808,
+      "duration_minutes": 77,
+      "url": "https://www.youtube.com/watch?v=asPA1ke_c8c"
     },
     {
       "video_id": "GLy02ZFyDKU",
@@ -436,31 +458,9 @@
       "channel_title": "Starter Story",
       "source_type": "Additional curated source",
       "published_at": "2026-12-13T18:00:05Z",
-      "view_count": 31653,
+      "view_count": 32775,
       "duration_minutes": 14,
       "url": "https://www.youtube.com/watch?v=GLy02ZFyDKU"
-    },
-    {
-      "video_id": "Ygv9N0p7CL8",
-      "title": "OpenAI Burns $45BN with Flat Revenue | Cognition Raises $3BN at $78BN | Tesla–SpaceX Merger Off",
-      "channel_id": "UCf0PBRjhf0rF8fWBIxTuoWA",
-      "channel_title": "20VC with Harry Stebbings",
-      "source_type": "Venture capital",
-      "published_at": "2026-12-10T15:00:22Z",
-      "view_count": 23881,
-      "duration_minutes": 86,
-      "url": "https://www.youtube.com/watch?v=Ygv9N0p7CL8"
-    },
-    {
-      "video_id": "cg-hhrSNXtg",
-      "title": "How DoorDash Is Building For The Agentic Era",
-      "channel_id": "UCcefcZRL2oaA_uBNeo5UOWg",
-      "channel_title": "Y Combinator",
-      "source_type": "Accelerator",
-      "published_at": "2026-12-15T15:00:13Z",
-      "view_count": 15025,
-      "duration_minutes": 29,
-      "url": "https://www.youtube.com/watch?v=cg-hhrSNXtg"
     }
   ]
 }

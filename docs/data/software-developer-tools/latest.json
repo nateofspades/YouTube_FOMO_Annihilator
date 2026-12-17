@@ -1,7 +1,7 @@
 {
   "slug": "software-developer-tools",
   "title": "Software and developer tools",
-  "generated_at": "2026-12-16T19:11:07.244022Z",
+  "generated_at": "2026-12-17T15:27:12.558791Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -18,14 +18,14 @@
       "handle": "@GoogleDevelopers",
       "source_type": "Official company",
       "channel_id": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
-      "recent_video_count": 5
+      "recent_video_count": 6
     },
     {
       "name": "Microsoft Developer",
       "handle": "@MicrosoftDeveloper",
       "source_type": "Official company",
       "channel_id": "UCsMica-v34Irf9KVTh6xx-g",
-      "recent_video_count": 9
+      "recent_video_count": 7
     },
     {
       "name": "AWS Developers",
@@ -39,7 +39,7 @@
       "handle": "@googlecloudtech",
       "source_type": "Official company",
       "channel_id": "UCJS9pqu9BzkAMNTmzNMNhvg",
-      "recent_video_count": 19
+      "recent_video_count": 17
     },
     {
       "name": "Cloudflare",
@@ -60,7 +60,7 @@
       "handle": "@cncf",
       "source_type": "Research institution",
       "channel_id": "UCvqbFHwN-nwalWPjPUKpvTA",
-      "recent_video_count": 14
+      "recent_video_count": 13
     },
     {
       "name": "GitLab",
@@ -74,7 +74,7 @@
       "handle": "@JetBrainsTV",
       "source_type": "Official company",
       "channel_id": "UCGp4UBwpTNegd_4nCpuBcow",
-      "recent_video_count": 12
+      "recent_video_count": 13
     },
     {
       "name": "Fireship",
@@ -160,7 +160,7 @@
       "handle": "UCW5YeuERMmlnqo4oq8vwUpg",
       "source_type": "Additional curated source",
       "channel_id": "UCW5YeuERMmlnqo4oq8vwUpg",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "Academind",
@@ -174,7 +174,7 @@
       "handle": "UCJZv4d5rbIKd4QHMPkcABCw",
       "source_type": "Additional curated source",
       "channel_id": "UCJZv4d5rbIKd4QHMPkcABCw",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "The Coding Train",
@@ -202,7 +202,7 @@
       "handle": "UC2KfmYEM4KCuA1ZurravgYw",
       "source_type": "Additional curated source",
       "channel_id": "UC2KfmYEM4KCuA1ZurravgYw",
-      "recent_video_count": 5
+      "recent_video_count": 6
     },
     {
       "name": "CodeAesthetic",
@@ -258,7 +258,7 @@
       "handle": "UCmXmlB4-HJytD7wek0Uo97A",
       "source_type": "Additional curated source",
       "channel_id": "UCmXmlB4-HJytD7wek0Uo97A",
-      "recent_video_count": 7
+      "recent_video_count": 6
     },
     {
       "name": "ArjanCodes",
@@ -286,7 +286,7 @@
       "handle": "UCSWj8mqQCcrcBlXPi4ThRDQ",
       "source_type": "Additional curated source",
       "channel_id": "UCSWj8mqQCcrcBlXPi4ThRDQ",
-      "recent_video_count": 9
+      "recent_video_count": 8
     },
     {
       "name": "Bret Fisher Docker and DevOps",
@@ -321,7 +321,7 @@
       "handle": "UCRPMAqdtSgd0Ipeef7iFsKw",
       "source_type": "Additional curated source",
       "channel_id": "UCRPMAqdtSgd0Ipeef7iFsKw",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "CodeOpinion",
@@ -335,21 +335,21 @@
       "handle": "UC9-y-6csu5WGm29I7JiwpnA",
       "source_type": "Additional curated source",
       "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
-      "recent_video_count": 6
+      "recent_video_count": 7
     },
     {
       "name": "Low Level Learning",
       "handle": "UC6biysICWOJ-C3P4Tyeggzg",
       "source_type": "Additional curated source",
       "channel_id": "UC6biysICWOJ-C3P4Tyeggzg",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "Syntax",
       "handle": "UCyU5wkjgQYGRB0hIHMwm2Sg",
       "source_type": "Additional curated source",
       "channel_id": "UCyU5wkjgQYGRB0hIHMwm2Sg",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "Supabase",
@@ -368,7 +368,7 @@
       "channel_title": "Fireship",
       "source_type": "Independent creator",
       "published_at": "2026-12-14T17:44:23Z",
-      "view_count": 1919323,
+      "view_count": 2130752,
       "duration_minutes": 6,
       "url": "https://www.youtube.com/watch?v=kQf7sUyjQ_o"
     },
@@ -379,20 +379,20 @@
       "channel_title": "Computerphile",
       "source_type": "Additional curated source",
       "published_at": "2026-12-10T19:59:25Z",
-      "view_count": 340738,
+      "view_count": 343271,
       "duration_minutes": 20,
       "url": "https://www.youtube.com/watch?v=Id6T3Bv5BKc"
     },
     {
-      "video_id": "FGd_XePbvM8",
-      "title": "5 Cool Things You Can Build with Nano Banana 3",
+      "video_id": "fUG4HaMqnek",
+      "title": "Introducing Gemini Live Duplex 1",
       "channel_id": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
       "channel_title": "Google for Developers",
       "source_type": "Official company",
-      "published_at": "2026-12-11T00:00:04Z",
-      "view_count": 97702,
+      "published_at": "2026-12-16T20:02:35Z",
+      "view_count": 135204,
       "duration_minutes": 2,
-      "url": "https://www.youtube.com/watch?v=FGd_XePbvM8"
+      "url": "https://www.youtube.com/watch?v=fUG4HaMqnek"
     },
     {
       "video_id": "cb5SlJOBBOQ",
@@ -401,7 +401,7 @@
       "channel_title": "KodeKloud",
       "source_type": "Additional curated source",
       "published_at": "2026-12-11T13:07:35Z",
-      "view_count": 68435,
+      "view_count": 70479,
       "duration_minutes": 3,
       "url": "https://www.youtube.com/watch?v=cb5SlJOBBOQ"
     },
@@ -412,9 +412,42 @@
       "channel_title": "Amigoscode",
       "source_type": "Additional curated source",
       "published_at": "2026-12-15T17:30:25Z",
-      "view_count": 43470,
+      "view_count": 61288,
       "duration_minutes": 26,
       "url": "https://www.youtube.com/watch?v=SfBbzs_2O8k"
+    },
+    {
+      "video_id": "oUxt3qG3QvE",
+      "title": "Poteto's secret to quality AI Code",
+      "channel_id": "UCyU5wkjgQYGRB0hIHMwm2Sg",
+      "channel_title": "Syntax",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-16T12:00:17Z",
+      "view_count": 49195,
+      "duration_minutes": 29,
+      "url": "https://www.youtube.com/watch?v=oUxt3qG3QvE"
+    },
+    {
+      "video_id": "jqU62d1ldPs",
+      "title": "DevFest 12 hour live stream",
+      "channel_id": "UCJS9pqu9BzkAMNTmzNMNhvg",
+      "channel_title": "Google Cloud Tech",
+      "source_type": "Official company",
+      "published_at": "2026-12-16T23:30:00Z",
+      "view_count": 45539,
+      "duration_minutes": 715,
+      "url": "https://www.youtube.com/watch?v=jqU62d1ldPs"
+    },
+    {
+      "video_id": "paUPGVfRgb4",
+      "title": "If AI Cracks RSA-2048, Here’s What Breaks First",
+      "channel_id": "UC8butISFwT-Wl7EV0hUK0BQ",
+      "channel_title": "freeCodeCamp.org",
+      "source_type": "Research institution",
+      "published_at": "2026-12-16T15:54:39Z",
+      "view_count": 40118,
+      "duration_minutes": 18,
+      "url": "https://www.youtube.com/watch?v=paUPGVfRgb4"
     },
     {
       "video_id": "J6kttoGEiA4",
@@ -423,7 +456,7 @@
       "channel_title": "JavaScript Mastery",
       "source_type": "Additional curated source",
       "published_at": "2026-12-11T13:00:38Z",
-      "view_count": 32390,
+      "view_count": 33818,
       "duration_minutes": 160,
       "url": "https://www.youtube.com/watch?v=J6kttoGEiA4"
     },
@@ -434,42 +467,9 @@
       "channel_title": "ArjanCodes",
       "source_type": "Additional curated source",
       "published_at": "2026-12-11T16:00:13Z",
-      "view_count": 29804,
+      "view_count": 30508,
       "duration_minutes": 15,
       "url": "https://www.youtube.com/watch?v=3xVXpgFz02I"
-    },
-    {
-      "video_id": "jqU62d1ldPs",
-      "title": "DevFest 12 hour live stream",
-      "channel_id": "UCJS9pqu9BzkAMNTmzNMNhvg",
-      "channel_title": "Google Cloud Tech",
-      "source_type": "Official company",
-      "published_at": "2026-12-11T17:25:31Z",
-      "view_count": 29432,
-      "duration_minutes": 0,
-      "url": "https://www.youtube.com/watch?v=jqU62d1ldPs"
-    },
-    {
-      "video_id": "OB3tJUiIeOE",
-      "title": "GPT 6.3 Astra should not be trusted ⟡ 2026 State of AI ⟡ Nano Banana Audio? ⌁ Syntax Weekly ⌁",
-      "channel_id": "UCyU5wkjgQYGRB0hIHMwm2Sg",
-      "channel_title": "Syntax",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-14T19:33:10Z",
-      "view_count": 29365,
-      "duration_minutes": 87,
-      "url": "https://www.youtube.com/watch?v=OB3tJUiIeOE"
-    },
-    {
-      "video_id": "BGAVxG5_ybs",
-      "title": "GitHub Copilot Day live: new releases, real workflows, and live coding",
-      "channel_id": "UC7c3Kb6jYCRj4JOHHZTxKsQ",
-      "channel_title": "GitHub",
-      "source_type": "Official company",
-      "published_at": "2026-12-15T20:30:37Z",
-      "view_count": 21587,
-      "duration_minutes": 271,
-      "url": "https://www.youtube.com/watch?v=BGAVxG5_ybs"
     }
   ]
 }
