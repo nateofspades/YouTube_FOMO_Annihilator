@@ -1,7 +1,7 @@
 {
   "slug": "ai",
   "title": "AI news",
-  "generated_at": "2026-12-17T15:27:12.558791Z",
+  "generated_at": "2026-12-18T15:26:56.926289Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 2,
@@ -11,14 +11,14 @@
       "handle": "@aiexplained-official",
       "source_type": "AI-focused channel",
       "channel_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Matt Wolfe",
       "handle": "@mreflow",
       "source_type": "AI-focused channel",
       "channel_id": "UChpleBmo18P08aKCIgti38g",
-      "recent_video_count": 8
+      "recent_video_count": 9
     },
     {
       "name": "TheAIGRID",
@@ -46,7 +46,7 @@
       "handle": "@aiadvantage",
       "source_type": "AI-focused channel",
       "channel_id": "UCHhYXsLBEVVnbvsq57n1MTQ",
-      "recent_video_count": 6
+      "recent_video_count": 7
     },
     {
       "name": "Aitrepreneur",
@@ -74,14 +74,14 @@
       "handle": "@openai",
       "source_type": "AI-focused channel",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "recent_video_count": 36
+      "recent_video_count": 40
     },
     {
       "name": "Anthropic",
       "handle": "@anthropic-ai",
       "source_type": "AI-focused channel",
       "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "Hugging Face",
@@ -102,14 +102,14 @@
       "handle": "UCKelCK4ZaO6HeEI1KQjqzWA",
       "source_type": "AI-focused channel",
       "channel_id": "UCKelCK4ZaO6HeEI1KQjqzWA",
-      "recent_video_count": 5
+      "recent_video_count": 7
     },
     {
       "name": "Nate B Jones",
       "handle": "UC0C-17n9iuUQPylguM1d-lQ",
       "source_type": "AI-focused channel",
       "channel_id": "UC0C-17n9iuUQPylguM1d-lQ",
-      "recent_video_count": 5
+      "recent_video_count": 6
     },
     {
       "name": "AI Search",
@@ -123,14 +123,14 @@
       "handle": "UCwSozl89jl2zUDzQ4jGJD3g",
       "source_type": "AI-focused channel",
       "channel_id": "UCwSozl89jl2zUDzQ4jGJD3g",
-      "recent_video_count": 6
+      "recent_video_count": 8
     },
     {
       "name": "Matthew Berman",
       "handle": "UCawZsQWqfGSbCI5yjkdVkTA",
       "source_type": "AI-focused channel",
       "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "recent_video_count": 18
+      "recent_video_count": 19
     },
     {
       "name": "Fireship",
@@ -144,7 +144,7 @@
       "handle": "UCKWaEZ-_VweaEx1j62do_vQ",
       "source_type": "AI-focused channel",
       "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
-      "recent_video_count": 8
+      "recent_video_count": 7
     },
     {
       "name": "Theo - t3.gg",
@@ -172,14 +172,14 @@
       "handle": "UCeeFfhMcJa1kjtfZAGskOCA",
       "source_type": "AI-focused channel",
       "channel_id": "UCeeFfhMcJa1kjtfZAGskOCA",
-      "recent_video_count": 6
+      "recent_video_count": 4
     },
     {
       "name": "CNET",
       "handle": "UCOmcA3f_RrH6b9NmcNa4tdg",
       "source_type": "AI-focused channel",
       "channel_id": "UCOmcA3f_RrH6b9NmcNa4tdg",
-      "recent_video_count": 23
+      "recent_video_count": 20
     },
     {
       "name": "The Verge",
@@ -193,14 +193,14 @@
       "handle": "UCrM7B7SL_g1edFOnmj-SDKg",
       "source_type": "AI-focused channel",
       "channel_id": "UCrM7B7SL_g1edFOnmj-SDKg",
-      "recent_video_count": 41
+      "recent_video_count": 34
     },
     {
       "name": "CNBC Television",
       "handle": "UCrp_UI8XtuYfpiqluWLD7Lw",
       "source_type": "AI-focused channel",
       "channel_id": "UCrp_UI8XtuYfpiqluWLD7Lw",
-      "recent_video_count": 230
+      "recent_video_count": 235
     },
     {
       "name": "TechCrunch",
@@ -242,7 +242,7 @@
       "handle": "UCUzGQrN-lyyc0BWTYoJM_Sg",
       "source_type": "AI-focused channel",
       "channel_id": "UCUzGQrN-lyyc0BWTYoJM_Sg",
-      "recent_video_count": 7
+      "recent_video_count": 6
     },
     {
       "name": "Dr Alan D. Thompson",
@@ -291,7 +291,7 @@
       "handle": "UCK8sQmJBp8GCxrOtXWBpyEA",
       "source_type": "AI-focused channel",
       "channel_id": "UCK8sQmJBp8GCxrOtXWBpyEA",
-      "recent_video_count": 9
+      "recent_video_count": 11
     },
     {
       "name": "Meta AI",
@@ -333,7 +333,7 @@
       "handle": "UCLKPca3kwwd-B59HNr-_lvA",
       "source_type": "AI-focused channel",
       "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
-      "recent_video_count": 14
+      "recent_video_count": 12
     },
     {
       "name": "David Shapiro",
@@ -350,19 +350,8 @@
       "recent_video_count": 9
     }
   ],
-  "candidate_count": 515,
+  "candidate_count": 518,
   "results": [
-    {
-      "video_id": "suIHOhNhgao",
-      "title": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_title": "OpenAI",
-      "source_type": "AI-focused channel",
-      "published_at": "2026-12-14T19:31:56Z",
-      "view_count": 3216618,
-      "duration_minutes": 23,
-      "url": "https://www.youtube.com/watch?v=suIHOhNhgao"
-    },
     {
       "video_id": "24IxGmElMHE",
       "title": "In 2026, Dune fans sandwalked to Search, making Dune: Part Three a top trending movie #YearInSearch",
@@ -370,9 +359,20 @@
       "channel_title": "Google",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-14T20:00:00Z",
-      "view_count": 2689867,
+      "view_count": 3926912,
       "duration_minutes": 0,
       "url": "https://www.youtube.com/watch?v=24IxGmElMHE"
+    },
+    {
+      "video_id": "suIHOhNhgao",
+      "title": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_title": "OpenAI",
+      "source_type": "AI-focused channel",
+      "published_at": "2026-12-14T19:31:56Z",
+      "view_count": 3389286,
+      "duration_minutes": 23,
+      "url": "https://www.youtube.com/watch?v=suIHOhNhgao"
     },
     {
       "video_id": "kQf7sUyjQ_o",
@@ -381,7 +381,7 @@
       "channel_title": "Fireship",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-14T17:44:23Z",
-      "view_count": 2130752,
+      "view_count": 2314769,
       "duration_minutes": 6,
       "url": "https://www.youtube.com/watch?v=kQf7sUyjQ_o"
     },
@@ -392,7 +392,7 @@
       "channel_title": "TechLinked",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-15T01:19:49Z",
-      "view_count": 656737,
+      "view_count": 676667,
       "duration_minutes": 12,
       "url": "https://www.youtube.com/watch?v=wuY2I_Ll_iA"
     },
@@ -403,7 +403,7 @@
       "channel_title": "Matthew Berman",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-13T20:26:40Z",
-      "view_count": 478065,
+      "view_count": 493875,
       "duration_minutes": 19,
       "url": "https://www.youtube.com/watch?v=ykamGE8Eghg"
     },
@@ -414,7 +414,7 @@
       "channel_title": "Theo - t3․gg",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-11T19:21:30Z",
-      "view_count": 434209,
+      "view_count": 436519,
       "duration_minutes": 23,
       "url": "https://www.youtube.com/watch?v=yvVo3eq0UKE"
     },
@@ -425,7 +425,7 @@
       "channel_title": "The AI Advantage",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-13T00:29:45Z",
-      "view_count": 402063,
+      "view_count": 404481,
       "duration_minutes": 463,
       "url": "https://www.youtube.com/watch?v=IUGKH0sVM1k"
     },
@@ -436,7 +436,7 @@
       "channel_title": "TheAIGRID",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-13T23:15:20Z",
-      "view_count": 381179,
+      "view_count": 401251,
       "duration_minutes": 31,
       "url": "https://www.youtube.com/watch?v=KTdwmDSdLws"
     },
@@ -447,7 +447,7 @@
       "channel_title": "AI Search",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-15T03:26:06Z",
-      "view_count": 341666,
+      "view_count": 380083,
       "duration_minutes": 28,
       "url": "https://www.youtube.com/watch?v=26Tp2ACyhsw"
     },
@@ -458,7 +458,7 @@
       "channel_title": "Two Minute Papers",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-16T10:26:22Z",
-      "view_count": 300322,
+      "view_count": 358808,
       "duration_minutes": 8,
       "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A"
     }

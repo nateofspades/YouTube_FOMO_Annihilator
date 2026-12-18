@@ -1,7 +1,7 @@
 {
   "slug": "emerging-businesses-startups",
   "title": "Emerging businesses and startups",
-  "generated_at": "2026-12-17T15:27:12.558791Z",
+  "generated_at": "2026-12-18T15:26:56.926289Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -25,7 +25,7 @@
       "handle": "@a16z",
       "source_type": "Venture capital",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "recent_video_count": 10
+      "recent_video_count": 9
     },
     {
       "name": "Sequoia Capital",
@@ -46,7 +46,7 @@
       "handle": "@LennysPodcast",
       "source_type": "Independent creator",
       "channel_id": "UC6t1O76G0jYXOAoYCm153dA",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "20VC",
@@ -67,14 +67,14 @@
       "handle": "@mastersofscale_",
       "source_type": "Editorial/media",
       "channel_id": "UCiemDAS1bXMBTx3jIIOukFg",
-      "recent_video_count": 11
+      "recent_video_count": 10
     },
     {
       "name": "My First Million",
       "handle": "@myfirstmillionpod",
       "source_type": "Independent creator",
       "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
-      "recent_video_count": 10
+      "recent_video_count": 9
     },
     {
       "name": "MicroConf",
@@ -88,14 +88,14 @@
       "handle": "@Saastr",
       "source_type": "Founder community",
       "channel_id": "UCwOILzAcxK5CM2M7oRBuWSg",
-      "recent_video_count": 7
+      "recent_video_count": 8
     },
     {
       "name": "Slidebean",
       "handle": "@Slidebean",
       "source_type": "Official company",
       "channel_id": "UC4bq21IPPbpu0Qrsl7LW0sw",
-      "recent_video_count": 3
+      "recent_video_count": 5
     },
     {
       "name": "Bessemer Venture Partners",
@@ -130,7 +130,7 @@
       "handle": "UC6hlQ0x6kPbAGjYkoz53cvA",
       "source_type": "Official company",
       "channel_id": "UC6hlQ0x6kPbAGjYkoz53cvA",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "Startup Grind",
@@ -144,7 +144,7 @@
       "handle": "@DavidSenra",
       "source_type": "Independent creator",
       "channel_id": "UCy2FPslt0LLPsIV0iukvHpQ",
-      "recent_video_count": 5
+      "recent_video_count": 6
     },
     {
       "name": "Starter Story",
@@ -158,14 +158,14 @@
       "handle": "UCPjNBjflYl0-HQtUvOx0Ibw",
       "source_type": "Additional curated source",
       "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
-      "recent_video_count": 9
+      "recent_video_count": 11
     },
     {
       "name": "TBPN",
       "handle": "UC-DRzaGnL_vtBUpCFH5M0tg",
       "source_type": "Additional curated source",
       "channel_id": "UC-DRzaGnL_vtBUpCFH5M0tg",
-      "recent_video_count": 20
+      "recent_video_count": 23
     },
     {
       "name": "The Logan Bartlett Show",
@@ -186,7 +186,7 @@
       "handle": "UCNFGSWVOdVWEe9XJNnfTdyQ",
       "source_type": "Additional curated source",
       "channel_id": "UCNFGSWVOdVWEe9XJNnfTdyQ",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "CNBC Make It",
@@ -200,14 +200,14 @@
       "handle": "UCrM7B7SL_g1edFOnmj-SDKg",
       "source_type": "Additional curated source",
       "channel_id": "UCrM7B7SL_g1edFOnmj-SDKg",
-      "recent_video_count": 41
+      "recent_video_count": 34
     },
     {
       "name": "PitchBook",
       "handle": "UC4rBao48na0v__j3Xvu0T-g",
       "source_type": "Additional curated source",
       "channel_id": "UC4rBao48na0v__j3Xvu0T-g",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Crunchbase",
@@ -228,7 +228,7 @@
       "handle": "UClebMzrpRNTWVfZXw2jfsSw",
       "source_type": "Additional curated source",
       "channel_id": "UClebMzrpRNTWVfZXw2jfsSw",
-      "recent_video_count": 7
+      "recent_video_count": 16
     },
     {
       "name": "500 Global",
@@ -242,14 +242,14 @@
       "handle": "UC_oji6l_-xwhmZqCxRGuAXw",
       "source_type": "Additional curated source",
       "channel_id": "UC_oji6l_-xwhmZqCxRGuAXw",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "Lightspeed Venture Partners",
       "handle": "UCwBTFE_6Bsb_EtmXlW2aTlg",
       "source_type": "Additional curated source",
       "channel_id": "UCwBTFE_6Bsb_EtmXlW2aTlg",
-      "recent_video_count": 7
+      "recent_video_count": 9
     },
     {
       "name": "General Catalyst",
@@ -277,7 +277,7 @@
       "handle": "UCZ7x7yDBbEFCGztD8BYvRhA",
       "source_type": "Additional curated source",
       "channel_id": "UCZ7x7yDBbEFCGztD8BYvRhA",
-      "recent_video_count": 3
+      "recent_video_count": 1
     },
     {
       "name": "Insight Partners",
@@ -347,10 +347,10 @@
       "handle": "UC5fI3kxC-ewZ6ZXEYgznM7g",
       "source_type": "Additional curated source",
       "channel_id": "UC5fI3kxC-ewZ6ZXEYgznM7g",
-      "recent_video_count": 8
+      "recent_video_count": 7
     }
   ],
-  "candidate_count": 222,
+  "candidate_count": 230,
   "results": [
     {
       "video_id": "55moRB9mYnI",
@@ -359,20 +359,9 @@
       "channel_title": "My First Million",
       "source_type": "Independent creator",
       "published_at": "2026-12-11T22:16:35Z",
-      "view_count": 403624,
+      "view_count": 447672,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=55moRB9mYnI"
-    },
-    {
-      "video_id": "AabK-NTWK5s",
-      "title": "The Future of Software & The Power Of One Person | DHH & Tobi Lütke",
-      "channel_id": "UCy2FPslt0LLPsIV0iukvHpQ",
-      "channel_title": "David Senra",
-      "source_type": "Independent creator",
-      "published_at": "2026-12-13T13:00:16Z",
-      "view_count": 174090,
-      "duration_minutes": 90,
-      "url": "https://www.youtube.com/watch?v=AabK-NTWK5s"
     },
     {
       "video_id": "Xikq6YiDmbE",
@@ -381,9 +370,31 @@
       "channel_title": "Slidebean",
       "source_type": "Official company",
       "published_at": "2026-12-16T16:30:19Z",
-      "view_count": 139325,
+      "view_count": 208087,
       "duration_minutes": 32,
       "url": "https://www.youtube.com/watch?v=Xikq6YiDmbE"
+    },
+    {
+      "video_id": "AabK-NTWK5s",
+      "title": "The Future of Software & The Power Of One Person | DHH & Tobi Lütke",
+      "channel_id": "UCy2FPslt0LLPsIV0iukvHpQ",
+      "channel_title": "David Senra",
+      "source_type": "Independent creator",
+      "published_at": "2026-12-13T13:00:16Z",
+      "view_count": 182449,
+      "duration_minutes": 90,
+      "url": "https://www.youtube.com/watch?v=AabK-NTWK5s"
+    },
+    {
+      "video_id": "pkek7RCaRfE",
+      "title": "How to make 2027 the best year of your life",
+      "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+      "channel_title": "Dan Martell",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-16T15:00:26Z",
+      "view_count": 124425,
+      "duration_minutes": 29,
+      "url": "https://www.youtube.com/watch?v=pkek7RCaRfE"
     },
     {
       "video_id": "Y5j_E1g_5r8",
@@ -392,7 +403,7 @@
       "channel_title": "Greg Isenberg",
       "source_type": "Additional curated source",
       "published_at": "2026-12-12T04:20:30Z",
-      "view_count": 113289,
+      "view_count": 115930,
       "duration_minutes": 24,
       "url": "https://www.youtube.com/watch?v=Y5j_E1g_5r8"
     },
@@ -403,20 +414,9 @@
       "channel_title": "a16z",
       "source_type": "Venture capital",
       "published_at": "2026-12-11T15:30:33Z",
-      "view_count": 81366,
+      "view_count": 83229,
       "duration_minutes": 56,
       "url": "https://www.youtube.com/watch?v=RN0RgOeBXNE"
-    },
-    {
-      "video_id": "pkek7RCaRfE",
-      "title": "How to make 2027 the best year of your life",
-      "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-      "channel_title": "Dan Martell",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-16T15:00:26Z",
-      "view_count": 77003,
-      "duration_minutes": 29,
-      "url": "https://www.youtube.com/watch?v=pkek7RCaRfE"
     },
     {
       "video_id": "k8-Y6mQtKB0",
@@ -425,7 +425,7 @@
       "channel_title": "Bloomberg Tech",
       "source_type": "Additional curated source",
       "published_at": "2026-12-14T18:53:48Z",
-      "view_count": 63632,
+      "view_count": 66135,
       "duration_minutes": 3,
       "url": "https://www.youtube.com/watch?v=k8-Y6mQtKB0"
     },
@@ -436,7 +436,7 @@
       "channel_title": "Codie Sanchez",
       "source_type": "Additional curated source",
       "published_at": "2026-12-15T18:00:12Z",
-      "view_count": 55316,
+      "view_count": 61686,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=prbLCtQIYio"
     },
@@ -447,7 +447,7 @@
       "channel_title": "Lenny's Podcast",
       "source_type": "Independent creator",
       "published_at": "2026-12-13T13:30:32Z",
-      "view_count": 54808,
+      "view_count": 57567,
       "duration_minutes": 77,
       "url": "https://www.youtube.com/watch?v=asPA1ke_c8c"
     },
@@ -458,7 +458,7 @@
       "channel_title": "Starter Story",
       "source_type": "Additional curated source",
       "published_at": "2026-12-13T18:00:05Z",
-      "view_count": 32775,
+      "view_count": 33762,
       "duration_minutes": 14,
       "url": "https://www.youtube.com/watch?v=GLy02ZFyDKU"
     }

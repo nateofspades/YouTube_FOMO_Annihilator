@@ -1,7 +1,7 @@
 {
   "slug": "science-future-technology",
   "title": "Science and future technology",
-  "generated_at": "2026-12-17T15:27:12.558791Z",
+  "generated_at": "2026-12-18T15:26:56.926289Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -25,7 +25,7 @@
       "handle": "@pbsspacetime",
       "source_type": "Editorial/media",
       "channel_id": "UC7_gcs09iThXybpVgjHZ_7g",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "SmarterEveryDay",
@@ -53,14 +53,14 @@
       "handle": "@MarkRober",
       "source_type": "Independent creator",
       "channel_id": "UCY1kMZp36IQSyNx_9h4mpCg",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "Hacksmith Industries",
       "handle": "@hacksmith",
       "source_type": "Official company",
       "channel_id": "UCjgpFI5dU-D1-kh9H1muoxQ",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Boston Dynamics",
@@ -74,14 +74,14 @@
       "handle": "@NASA",
       "source_type": "Government",
       "channel_id": "UCLA_DiR1FfKNvjuUpBHmylQ",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "European Space Agency",
       "handle": "@EuropeanSpaceAgency",
       "source_type": "Government",
       "channel_id": "UCIBaDdAbGlFDeS33shmlD0A",
-      "recent_video_count": 10
+      "recent_video_count": 9
     },
     {
       "name": "Cleo Abram",
@@ -146,7 +146,7 @@
       "handle": "@BranchEducation",
       "source_type": "Independent creator",
       "channel_id": "UCdp4_l1vPmpN-gDbUwhaRUQ",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Vsauce",
@@ -160,7 +160,7 @@
       "handle": "UCYO_jab_esuFRV4b17AJtAw",
       "source_type": "Additional curated source",
       "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
-      "recent_video_count": 3
+      "recent_video_count": 1
     },
     {
       "name": "SciShow",
@@ -202,7 +202,7 @@
       "handle": "UCEIwxahdLz7bap-VDs9h35A",
       "source_type": "Additional curated source",
       "channel_id": "UCEIwxahdLz7bap-VDs9h35A",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Technology Connections",
@@ -230,7 +230,7 @@
       "handle": "UCJ0-OtVpF0wOKEqT2Z1HEtA",
       "source_type": "Additional curated source",
       "channel_id": "UCJ0-OtVpF0wOKEqT2Z1HEtA",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "GreatScott!",
@@ -272,7 +272,7 @@
       "handle": "UC1yNl2E66ZzKApQdRuTQ4tw",
       "source_type": "Additional curated source",
       "channel_id": "UC1yNl2E66ZzKApQdRuTQ4tw",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "Anton Petrov",
@@ -300,14 +300,14 @@
       "handle": "UCqoAEDirJPjEUFcF2FklnBA",
       "source_type": "Additional curated source",
       "channel_id": "UCqoAEDirJPjEUFcF2FklnBA",
-      "recent_video_count": 6
+      "recent_video_count": 4
     },
     {
       "name": "Fraser Cain",
       "handle": "UCogrSQkBJn1KF0N9I4oM7eQ",
       "source_type": "Additional curated source",
       "channel_id": "UCogrSQkBJn1KF0N9I4oM7eQ",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "The Royal Institution",
@@ -321,7 +321,7 @@
       "handle": "UCt5OA3LingpZBeEyPYmputQ",
       "source_type": "Additional curated source",
       "channel_id": "UCt5OA3LingpZBeEyPYmputQ",
-      "recent_video_count": 11
+      "recent_video_count": 10
     },
     {
       "name": "SpaceX",
@@ -356,22 +356,11 @@
       "handle": "UCsooa4yRKGN_zEE8iknghZA",
       "source_type": "Additional curated source",
       "channel_id": "UCsooa4yRKGN_zEE8iknghZA",
-      "recent_video_count": 1
+      "recent_video_count": 2
     }
   ],
-  "candidate_count": 105,
+  "candidate_count": 95,
   "results": [
-    {
-      "video_id": "nFXdIX-gfaY",
-      "title": "It’s Not a Matter Of If, But When...",
-      "channel_id": "UCqoAEDirJPjEUFcF2FklnBA",
-      "channel_title": "StarTalk",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-10T23:55:40Z",
-      "view_count": 3060358,
-      "duration_minutes": 21,
-      "url": "https://www.youtube.com/watch?v=nFXdIX-gfaY"
-    },
     {
       "video_id": "dHW0eJA9cwA",
       "title": "The Earth Is Crashing Into Something",
@@ -379,20 +368,9 @@
       "channel_title": "Cleo Abram",
       "source_type": "Editorial/media",
       "published_at": "2026-12-14T15:17:22Z",
-      "view_count": 1684585,
+      "view_count": 1893566,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=dHW0eJA9cwA"
-    },
-    {
-      "video_id": "Qltb4iDnizw",
-      "title": "A Pump With No Moving Parts",
-      "channel_id": "UCEIwxahdLz7bap-VDs9h35A",
-      "channel_title": "Steve Mould",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-10T19:09:50Z",
-      "view_count": 1606766,
-      "duration_minutes": 12,
-      "url": "https://www.youtube.com/watch?v=Qltb4iDnizw"
     },
     {
       "video_id": "WH4E2UaiTiQ",
@@ -401,20 +379,9 @@
       "channel_title": "Practical Engineering",
       "source_type": "Independent creator",
       "published_at": "2026-12-15T14:00:01Z",
-      "view_count": 1146452,
+      "view_count": 1242662,
       "duration_minutes": 22,
       "url": "https://www.youtube.com/watch?v=WH4E2UaiTiQ"
-    },
-    {
-      "video_id": "mkxTZFecvJU",
-      "title": "This Atom Is About To Change Our Understanding of Physics",
-      "channel_id": "UC7_gcs09iThXybpVgjHZ_7g",
-      "channel_title": "PBS Space Time",
-      "source_type": "Editorial/media",
-      "published_at": "2026-12-10T21:15:34Z",
-      "view_count": 1084737,
-      "duration_minutes": 18,
-      "url": "https://www.youtube.com/watch?v=mkxTZFecvJU"
     },
     {
       "video_id": "A2jVyZbmw7A",
@@ -423,7 +390,7 @@
       "channel_title": "Real Engineering",
       "source_type": "Independent creator",
       "published_at": "2026-12-12T16:04:26Z",
-      "view_count": 906928,
+      "view_count": 937649,
       "duration_minutes": 13,
       "url": "https://www.youtube.com/watch?v=A2jVyZbmw7A"
     },
@@ -434,9 +401,20 @@
       "channel_title": "MinuteEarth",
       "source_type": "Additional curated source",
       "published_at": "2026-12-11T18:01:05Z",
-      "view_count": 815428,
+      "view_count": 863547,
       "duration_minutes": 3,
       "url": "https://www.youtube.com/watch?v=C7NEj5te4L4"
+    },
+    {
+      "video_id": "vPKpaM4msQU",
+      "title": "Jupiter's Moon Europa Is Nothing Like We Expected",
+      "channel_id": "UC-9b7aDP6ZN0coj9-xFnrtw",
+      "channel_title": "Astrum",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-16T17:00:14Z",
+      "view_count": 826672,
+      "duration_minutes": 27,
+      "url": "https://www.youtube.com/watch?v=vPKpaM4msQU"
     },
     {
       "video_id": "H2EDzTcl9B8",
@@ -445,7 +423,7 @@
       "channel_title": "Sabine Hossenfelder",
       "source_type": "Additional curated source",
       "published_at": "2026-12-12T16:00:35Z",
-      "view_count": 681448,
+      "view_count": 690617,
       "duration_minutes": 6,
       "url": "https://www.youtube.com/watch?v=H2EDzTcl9B8"
     },
@@ -456,9 +434,31 @@
       "channel_title": "The Action Lab",
       "source_type": "Additional curated source",
       "published_at": "2026-12-12T16:02:38Z",
-      "view_count": 622113,
+      "view_count": 647872,
       "duration_minutes": 13,
       "url": "https://www.youtube.com/watch?v=R8VM2NlWVZQ"
+    },
+    {
+      "video_id": "sUb-LtVA0J0",
+      "title": "Zapheap Episode 2: Off-Roaders (ft. Colin Furze)",
+      "channel_id": "UCzz4CoEgSgWNs9ZAvRMhW2A",
+      "channel_title": "Everything Electric CARS",
+      "source_type": "Editorial/media",
+      "published_at": "2026-12-15T17:00:01Z",
+      "view_count": 615759,
+      "duration_minutes": 49,
+      "url": "https://www.youtube.com/watch?v=sUb-LtVA0J0"
+    },
+    {
+      "video_id": "x30_deipx-w",
+      "title": "The Wells Fargo Banking Scandal",
+      "channel_id": "UC4QZ_LsYcvcq7qOsOhpAX4A",
+      "channel_title": "ColdFusion",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-16T16:16:22Z",
+      "view_count": 611784,
+      "duration_minutes": 19,
+      "url": "https://www.youtube.com/watch?v=x30_deipx-w"
     },
     {
       "video_id": "8kQpRqnscqQ",
@@ -467,7 +467,7 @@
       "channel_title": "Anton Petrov",
       "source_type": "Additional curated source",
       "published_at": "2026-12-11T22:00:14Z",
-      "view_count": 601099,
+      "view_count": 608853,
       "duration_minutes": 21,
       "url": "https://www.youtube.com/watch?v=8kQpRqnscqQ"
     }

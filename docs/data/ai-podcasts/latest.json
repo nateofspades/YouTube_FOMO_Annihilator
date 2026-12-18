@@ -1,7 +1,7 @@
 {
   "slug": "ai-podcasts",
   "title": "AI podcasts",
-  "generated_at": "2026-12-17T15:27:12.558791Z",
+  "generated_at": "2026-12-18T15:26:56.926289Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -18,7 +18,7 @@
       "handle": "UCXl4i9dYBrFOabk0xGmbkRA",
       "source_type": "AI podcast",
       "channel_id": "UCXl4i9dYBrFOabk0xGmbkRA",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "Latent Space",
@@ -46,7 +46,7 @@
       "handle": "UC7kjWIK1H8tfmFlzZO-wHMw",
       "source_type": "AI podcast",
       "channel_id": "UC7kjWIK1H8tfmFlzZO-wHMw",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Practical AI",
@@ -88,7 +88,7 @@
       "handle": "UCgx8lqX3QsHgH0bQq7-EHVg",
       "source_type": "AI podcast",
       "channel_id": "UCgx8lqX3QsHgH0bQq7-EHVg",
-      "recent_video_count": 10
+      "recent_video_count": 9
     },
     {
       "name": "AI Agents Podcast",
@@ -102,7 +102,7 @@
       "handle": "UCKelCK4ZaO6HeEI1KQjqzWA",
       "source_type": "AI podcast",
       "channel_id": "UCKelCK4ZaO6HeEI1KQjqzWA",
-      "recent_video_count": 6
+      "recent_video_count": 7
     },
     {
       "name": "Hard Fork",
@@ -116,14 +116,14 @@
       "handle": "UCMLtBahI5DMrt0NPvDSoIRQ",
       "source_type": "AI podcast",
       "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "recent_video_count": 17
+      "recent_video_count": 9
     },
     {
       "name": "Eye on AI",
       "handle": "UC-o9u9QL4zXzBwjvT1gmzNg",
       "source_type": "AI podcast",
       "channel_id": "UC-o9u9QL4zXzBwjvT1gmzNg",
-      "recent_video_count": 4
+      "recent_video_count": 6
     },
     {
       "name": "AI For Humans",
@@ -144,7 +144,7 @@
       "handle": "UCG6qpjVnBTTT8wLGBygANOQ",
       "source_type": "AI podcast",
       "channel_id": "UCG6qpjVnBTTT8wLGBygANOQ",
-      "recent_video_count": 11
+      "recent_video_count": 10
     },
     {
       "name": "Interconnects",
@@ -165,7 +165,7 @@
       "handle": "UCaKiCexVhZ459j9sZ2e7XdQ",
       "source_type": "AI podcast",
       "channel_id": "UCaKiCexVhZ459j9sZ2e7XdQ",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "Data Skeptic",
@@ -186,7 +186,7 @@
       "handle": "UCRYY7IEbkHLH_ScJCu9eWDQ",
       "source_type": "AI podcast",
       "channel_id": "UCRYY7IEbkHLH_ScJCu9eWDQ",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Software Engineering Daily",
@@ -207,7 +207,7 @@
       "handle": "UCKPSmMfDsXTKrCZApukcJ7A",
       "source_type": "AI podcast",
       "channel_id": "UCKPSmMfDsXTKrCZApukcJ7A",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "ChinaTalk",
@@ -228,21 +228,21 @@
       "handle": "UC-DRzaGnL_vtBUpCFH5M0tg",
       "source_type": "AI podcast",
       "channel_id": "UC-DRzaGnL_vtBUpCFH5M0tg",
-      "recent_video_count": 20
+      "recent_video_count": 23
     },
     {
       "name": "Decoder with Nilay Patel",
       "handle": "UCYRwJnCWfBqFHEHrgc18FFw",
       "source_type": "AI podcast",
       "channel_id": "UCYRwJnCWfBqFHEHrgc18FFw",
-      "recent_video_count": 8
+      "recent_video_count": 9
     },
     {
       "name": "The Vergecast",
       "handle": "UCVHdvAX5-R8y5l9xp6nroBQ",
       "source_type": "AI podcast",
       "channel_id": "UCVHdvAX5-R8y5l9xp6nroBQ",
-      "recent_video_count": 9
+      "recent_video_count": 8
     },
     {
       "name": "AXRP",
@@ -256,7 +256,7 @@
       "handle": "UCXi7Hg2nSB40ujzM2CMtF-Q",
       "source_type": "AI podcast",
       "channel_id": "UCXi7Hg2nSB40ujzM2CMtF-Q",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "Gradient Dissent",
@@ -319,7 +319,7 @@
       "playlist_id": "PLqYmG7hTraZBiUr6_Qf8YTS2Oqy3OGZEj",
       "source_type": "AI podcast",
       "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "a16z Show",
@@ -340,10 +340,10 @@
       "playlist_id": "PL-BRtcBm4Yj4aKn72p4PjyqHh0ZQFdI1A",
       "source_type": "AI podcast",
       "channel_id": "UCafjal1QYJ3rb0Y9xZk1Ezg",
-      "recent_video_count": 3
+      "recent_video_count": 4
     }
   ],
-  "candidate_count": 156,
+  "candidate_count": 154,
   "results": [
     {
       "video_id": "07CPHWmm988",
@@ -352,7 +352,7 @@
       "channel_title": "Dwarkesh Patel",
       "source_type": "AI podcast",
       "published_at": "2026-12-15T20:15:11Z",
-      "view_count": 107633,
+      "view_count": 116492,
       "duration_minutes": 2,
       "url": "https://www.youtube.com/watch?v=07CPHWmm988"
     },
@@ -363,9 +363,31 @@
       "channel_title": "a16z",
       "source_type": "AI podcast",
       "published_at": "2026-12-11T15:30:33Z",
-      "view_count": 81374,
+      "view_count": 83229,
       "duration_minutes": 56,
       "url": "https://www.youtube.com/watch?v=RN0RgOeBXNE"
+    },
+    {
+      "video_id": "l3FJZzTTXl0",
+      "title": "A look back at AI in 2026 with Hannah Fry",
+      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "channel_title": "Google DeepMind",
+      "source_type": "AI podcast",
+      "published_at": "2026-12-17T18:00:28Z",
+      "view_count": 73310,
+      "duration_minutes": 30,
+      "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0"
+    },
+    {
+      "video_id": "YgsgyhA4LpU",
+      "title": "AI agents look a lot like malware, says Signal’s Meredith Whittaker",
+      "channel_id": "UCYRwJnCWfBqFHEHrgc18FFw",
+      "channel_title": "Decoder with Nilay Patel",
+      "source_type": "AI podcast",
+      "published_at": "2026-12-17T14:00:37Z",
+      "view_count": 72320,
+      "duration_minutes": 66,
+      "url": "https://www.youtube.com/watch?v=YgsgyhA4LpU"
     },
     {
       "video_id": "S-wANWKwqa0",
@@ -374,31 +396,20 @@
       "channel_title": "80,000 Hours",
       "source_type": "AI podcast",
       "published_at": "2026-12-16T17:50:38Z",
-      "view_count": 39047,
+      "view_count": 53855,
       "duration_minutes": 16,
       "url": "https://www.youtube.com/watch?v=S-wANWKwqa0"
     },
     {
-      "video_id": "8dj2yt1O2hg",
-      "title": "Anthropic got rid of coding interviews",
+      "video_id": "ASQOSHacnS8",
+      "title": "Building AI agents with Angie Jones",
       "channel_id": "UCPbwhExawYrn9xxI21TFfyw",
       "channel_title": "The Pragmatic Engineer",
       "source_type": "AI podcast",
-      "published_at": "2026-12-11T16:31:02Z",
-      "view_count": 30709,
-      "duration_minutes": 1,
-      "url": "https://www.youtube.com/watch?v=8dj2yt1O2hg"
-    },
-    {
-      "video_id": "NjJZrsYjfjs",
-      "title": "AI shopping is everywhere. Is it any good?",
-      "channel_id": "UCgx8lqX3QsHgH0bQq7-EHVg",
-      "channel_title": "Machine Gods",
-      "source_type": "AI podcast",
-      "published_at": "2026-12-11T12:00:00Z",
-      "view_count": 17289,
-      "duration_minutes": 59,
-      "url": "https://www.youtube.com/watch?v=NjJZrsYjfjs"
+      "published_at": "2026-12-16T16:56:31Z",
+      "view_count": 44094,
+      "duration_minutes": 84,
+      "url": "https://www.youtube.com/watch?v=ASQOSHacnS8"
     },
     {
       "video_id": "LtETzVqKtOQ",
@@ -407,20 +418,20 @@
       "channel_title": "TBPN",
       "source_type": "AI podcast",
       "published_at": "2026-12-11T21:57:03Z",
-      "view_count": 15531,
+      "view_count": 15652,
       "duration_minutes": 29,
       "url": "https://www.youtube.com/watch?v=LtETzVqKtOQ"
     },
     {
-      "video_id": "DeUr_uC4fEo",
-      "title": "We Tested Nano Banana 3. It Fixed The Worst Thing About AI Images.",
-      "channel_id": "UCghJTNTO9kcDeUFXMuSDGLQ",
-      "channel_title": "AI For Humans",
+      "video_id": "knmrVgwz4io",
+      "title": "AI promised to cure diseases. Where are the cures?",
+      "channel_id": "UCgx8lqX3QsHgH0bQq7-EHVg",
+      "channel_title": "Machine Gods",
       "source_type": "AI podcast",
-      "published_at": "2026-12-11T14:45:02Z",
-      "view_count": 14032,
+      "published_at": "2026-12-16T12:00:00Z",
+      "view_count": 13840,
       "duration_minutes": 54,
-      "url": "https://www.youtube.com/watch?v=DeUr_uC4fEo"
+      "url": "https://www.youtube.com/watch?v=knmrVgwz4io"
     },
     {
       "video_id": "6pXrp2Kvqsw",
@@ -429,31 +440,20 @@
       "channel_title": "The AI Daily Brief: Artificial Intelligence News",
       "source_type": "AI podcast",
       "published_at": "2026-12-15T19:00:09Z",
-      "view_count": 11646,
+      "view_count": 12734,
       "duration_minutes": 28,
       "url": "https://www.youtube.com/watch?v=6pXrp2Kvqsw"
     },
     {
-      "video_id": "Uocs0WeODuI",
-      "title": "The Blueprint for the Secure Agentic Enterprise (Ep. 1052 with Okta’s Harish Peri",
-      "channel_id": "UCMbtqTGdSsxYYhhTpV4lSTQ",
-      "channel_title": "Super Data Science: ML & AI Podcast with Jon Krohn",
-      "source_type": "AI podcast",
-      "published_at": "2026-12-11T12:00:20Z",
-      "view_count": 10705,
-      "duration_minutes": 31,
-      "url": "https://www.youtube.com/watch?v=Uocs0WeODuI"
-    },
-    {
-      "video_id": "K-7ml6dpVJo",
-      "title": "How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI",
+      "video_id": "mWmSEsssR9Y",
+      "title": "What's Next in AI for 2027? RSI, Biology, Robotics & Cybersecurity",
       "channel_id": "UCSI7h9hydQ40K5MJHnCrQvw",
       "channel_title": "No Priors: AI, Machine Learning, Tech, & Startups",
       "source_type": "AI podcast",
-      "published_at": "2026-12-12T02:05:05Z",
-      "view_count": 8382,
-      "duration_minutes": 49,
-      "url": "https://www.youtube.com/watch?v=K-7ml6dpVJo"
+      "published_at": "2026-12-17T11:00:15Z",
+      "view_count": 12414,
+      "duration_minutes": 28,
+      "url": "https://www.youtube.com/watch?v=mWmSEsssR9Y"
     }
   ]
 }
