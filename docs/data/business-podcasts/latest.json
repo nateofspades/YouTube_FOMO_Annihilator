@@ -1,7 +1,7 @@
 {
   "slug": "business-podcasts",
   "title": "Business podcasts",
-  "generated_at": "2026-12-18T15:26:56.926289Z",
+  "generated_at": "2026-12-19T14:45:34.254237Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -18,7 +18,7 @@
       "handle": "@MyFirstMillionPod",
       "source_type": "Business podcast",
       "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
-      "recent_video_count": 9
+      "recent_video_count": 8
     },
     {
       "name": "Acquired",
@@ -46,7 +46,7 @@
       "handle": "@founderspodcast1",
       "source_type": "Business podcast",
       "channel_id": "UCQ-rrUCsJLNjFdPtKq0YOfA",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Lenny's Podcast",
@@ -60,7 +60,7 @@
       "handle": "@MastersofScale_",
       "source_type": "Business podcast",
       "channel_id": "UCiemDAS1bXMBTx3jIIOukFg",
-      "recent_video_count": 10
+      "recent_video_count": 9
     },
     {
       "name": "Invest Like The Best",
@@ -81,21 +81,21 @@
       "handle": "@startups",
       "source_type": "Business podcast",
       "channel_id": "UCkkhmBWfS7pILYIk0izkc3A",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "20VC with Harry Stebbings",
       "handle": "@20VC",
       "source_type": "Business podcast",
       "channel_id": "UCf0PBRjhf0rF8fWBIxTuoWA",
-      "recent_video_count": 10
+      "recent_video_count": 9
     },
     {
       "name": "a16z",
       "handle": "@a16z",
       "source_type": "Business podcast",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "recent_video_count": 9
+      "recent_video_count": 10
     },
     {
       "name": "The Prof G Pod – Scott Galloway",
@@ -109,14 +109,14 @@
       "handle": "@pivot",
       "source_type": "Business podcast",
       "channel_id": "UCBHGZpDF2fsqPIPi0pNyuTg",
-      "recent_video_count": 10
+      "recent_video_count": 9
     },
     {
       "name": "Tim Ferriss",
       "handle": "@timferriss",
       "source_type": "Business podcast",
       "channel_id": "UCznv7Vf9nBdJYvBagFdAHWw",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "Young and Profiting",
@@ -158,7 +158,7 @@
       "handle": "UCGX7nGXpz-CmO_Arg-cgJ7A",
       "source_type": "Business podcast",
       "channel_id": "UCGX7nGXpz-CmO_Arg-cgJ7A",
-      "recent_video_count": 32
+      "recent_video_count": 29
     },
     {
       "name": "The Jordan Harbinger Show",
@@ -193,7 +193,7 @@
       "handle": "UCncFI0XEvTu7k4er6BgVN9g",
       "source_type": "Business podcast",
       "channel_id": "UCncFI0XEvTu7k4er6BgVN9g",
-      "recent_video_count": 30
+      "recent_video_count": 32
     },
     {
       "name": "Smart Passive Income",
@@ -214,7 +214,7 @@
       "handle": "UC4g1niWj3_eXiBPERvatsFA",
       "source_type": "Business podcast",
       "channel_id": "UC4g1niWj3_eXiBPERvatsFA",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "The Best One Yet",
@@ -235,7 +235,7 @@
       "handle": "UCTJmkA2-u7Kyblm5_P6tKdA",
       "source_type": "Business podcast",
       "channel_id": "UCTJmkA2-u7Kyblm5_P6tKdA",
-      "recent_video_count": 17
+      "recent_video_count": 14
     },
     {
       "name": "The Colin and Samir Show",
@@ -249,7 +249,7 @@
       "playlist_id": "PLkL7BvJXiqSQu3i72hSrG4vUkDuaneHuB",
       "source_type": "Business podcast",
       "channel_id": "UCIaH-gZIVC432YRjNVvnyCA",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "The School of Greatness",
@@ -340,7 +340,7 @@
       "playlist_id": "PLj561ehA3vjbTzFM3ToFMzjgk2eStZF4X",
       "source_type": "Business podcast",
       "channel_id": "UCzOAAJUiSO2uyu1xyxw__2Q",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "HBR IdeaCast",
@@ -350,7 +350,7 @@
       "recent_video_count": 0
     }
   ],
-  "candidate_count": 248,
+  "candidate_count": 242,
   "results": [
     {
       "video_id": "12IVOM1pccw",
@@ -359,7 +359,7 @@
       "channel_title": "The Diary Of A CEO",
       "source_type": "Business podcast",
       "published_at": "2026-12-14T08:00:28Z",
-      "view_count": 6599764,
+      "view_count": 6943179,
       "duration_minutes": 137,
       "url": "https://www.youtube.com/watch?v=12IVOM1pccw"
     },
@@ -370,31 +370,9 @@
       "channel_title": "PBD Podcast",
       "source_type": "Business podcast",
       "published_at": "2026-12-15T16:00:02Z",
-      "view_count": 846700,
+      "view_count": 923253,
       "duration_minutes": 108,
       "url": "https://www.youtube.com/watch?v=t8Wlg-jqNi8"
-    },
-    {
-      "video_id": "6wnC6cTiHW0",
-      "title": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
-      "channel_id": "UCESLZhusAkFfsNsApnjF_Cg",
-      "channel_title": "All-In Podcast",
-      "source_type": "Business podcast",
-      "published_at": "2026-12-12T02:02:43Z",
-      "view_count": 789075,
-      "duration_minutes": 84,
-      "url": "https://www.youtube.com/watch?v=6wnC6cTiHW0"
-    },
-    {
-      "video_id": "55moRB9mYnI",
-      "title": "Warren Buffett Broke Every Health Rule and Made It to 96",
-      "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
-      "channel_title": "My First Million",
-      "source_type": "Business podcast",
-      "published_at": "2026-12-11T22:16:35Z",
-      "view_count": 447808,
-      "duration_minutes": 1,
-      "url": "https://www.youtube.com/watch?v=55moRB9mYnI"
     },
     {
       "video_id": "tHSsOquoU5U",
@@ -403,7 +381,7 @@
       "channel_title": "Alex Hormozi",
       "source_type": "Business podcast",
       "published_at": "2026-12-14T14:00:05Z",
-      "view_count": 419930,
+      "view_count": 468950,
       "duration_minutes": 38,
       "url": "https://www.youtube.com/watch?v=tHSsOquoU5U"
     },
@@ -414,9 +392,20 @@
       "channel_title": "Pivot with Kara Swisher and Scott Galloway",
       "source_type": "Business podcast",
       "published_at": "2026-12-15T14:00:29Z",
-      "view_count": 323910,
+      "view_count": 326339,
       "duration_minutes": 53,
       "url": "https://www.youtube.com/watch?v=EF4Wuafu9MQ"
+    },
+    {
+      "video_id": "cvQpGNXe4kw",
+      "title": "Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight",
+      "channel_id": "UCESLZhusAkFfsNsApnjF_Cg",
+      "channel_title": "All-In Podcast",
+      "source_type": "Business podcast",
+      "published_at": "2026-12-16T17:00:35Z",
+      "view_count": 310874,
+      "duration_minutes": 67,
+      "url": "https://www.youtube.com/watch?v=cvQpGNXe4kw"
     },
     {
       "video_id": "A08lp20THL0",
@@ -425,7 +414,7 @@
       "channel_title": "The Iced Coffee Hour",
       "source_type": "Business podcast",
       "published_at": "2026-12-13T17:00:05Z",
-      "view_count": 259233,
+      "view_count": 269654,
       "duration_minutes": 125,
       "url": "https://www.youtube.com/watch?v=A08lp20THL0"
     },
@@ -436,7 +425,7 @@
       "channel_title": "Invest Like The Best",
       "source_type": "Business podcast",
       "published_at": "2026-12-15T13:00:08Z",
-      "view_count": 171457,
+      "view_count": 191280,
       "duration_minutes": 119,
       "url": "https://www.youtube.com/watch?v=YYp8i_GjTSA"
     },
@@ -447,20 +436,31 @@
       "channel_title": "The Prof G Pod – Scott Galloway",
       "source_type": "Business podcast",
       "published_at": "2026-12-16T12:00:11Z",
-      "view_count": 138856,
+      "view_count": 145832,
       "duration_minutes": 30,
       "url": "https://www.youtube.com/watch?v=LDhw3awWbQw"
     },
     {
-      "video_id": "Y5j_E1g_5r8",
-      "title": "GPT-6.3 Astra is Unbelievable",
+      "video_id": "N7Nb4sI-64Y",
+      "title": "Why AI Insiders Are Quietly Moving Their Money",
+      "channel_id": "UCnYMOamNKLGVlJgRUbamveA",
+      "channel_title": "Tom Bilyeu",
+      "source_type": "Business podcast",
+      "published_at": "2026-12-15T14:00:04Z",
+      "view_count": 113693,
+      "duration_minutes": 80,
+      "url": "https://www.youtube.com/watch?v=N7Nb4sI-64Y"
+    },
+    {
+      "video_id": "-TKvXpmISKE",
+      "title": "Start 1 Person AI Agency in 2027 ($100k/mo+)",
       "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
       "channel_title": "Greg Isenberg",
       "source_type": "Business podcast",
-      "published_at": "2026-12-12T04:20:30Z",
-      "view_count": 115942,
-      "duration_minutes": 24,
-      "url": "https://www.youtube.com/watch?v=Y5j_E1g_5r8"
+      "published_at": "2026-12-14T18:30:27Z",
+      "view_count": 105045,
+      "duration_minutes": 70,
+      "url": "https://www.youtube.com/watch?v=-TKvXpmISKE"
     }
   ]
 }

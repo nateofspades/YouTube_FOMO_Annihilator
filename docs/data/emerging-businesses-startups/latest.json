@@ -1,7 +1,7 @@
 {
   "slug": "emerging-businesses-startups",
   "title": "Emerging businesses and startups",
-  "generated_at": "2026-12-18T15:26:56.926289Z",
+  "generated_at": "2026-12-19T14:45:34.254237Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -25,7 +25,7 @@
       "handle": "@a16z",
       "source_type": "Venture capital",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "recent_video_count": 9
+      "recent_video_count": 10
     },
     {
       "name": "Sequoia Capital",
@@ -53,7 +53,7 @@
       "handle": "@20vc",
       "source_type": "Venture capital",
       "channel_id": "UCf0PBRjhf0rF8fWBIxTuoWA",
-      "recent_video_count": 10
+      "recent_video_count": 9
     },
     {
       "name": "Acquired",
@@ -67,14 +67,14 @@
       "handle": "@mastersofscale_",
       "source_type": "Editorial/media",
       "channel_id": "UCiemDAS1bXMBTx3jIIOukFg",
-      "recent_video_count": 10
+      "recent_video_count": 9
     },
     {
       "name": "My First Million",
       "handle": "@myfirstmillionpod",
       "source_type": "Independent creator",
       "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
-      "recent_video_count": 9
+      "recent_video_count": 8
     },
     {
       "name": "MicroConf",
@@ -130,7 +130,7 @@
       "handle": "UC6hlQ0x6kPbAGjYkoz53cvA",
       "source_type": "Official company",
       "channel_id": "UC6hlQ0x6kPbAGjYkoz53cvA",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "Startup Grind",
@@ -158,14 +158,14 @@
       "handle": "UCPjNBjflYl0-HQtUvOx0Ibw",
       "source_type": "Additional curated source",
       "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
-      "recent_video_count": 11
+      "recent_video_count": 13
     },
     {
       "name": "TBPN",
       "handle": "UC-DRzaGnL_vtBUpCFH5M0tg",
       "source_type": "Additional curated source",
       "channel_id": "UC-DRzaGnL_vtBUpCFH5M0tg",
-      "recent_video_count": 23
+      "recent_video_count": 21
     },
     {
       "name": "The Logan Bartlett Show",
@@ -200,7 +200,7 @@
       "handle": "UCrM7B7SL_g1edFOnmj-SDKg",
       "source_type": "Additional curated source",
       "channel_id": "UCrM7B7SL_g1edFOnmj-SDKg",
-      "recent_video_count": 34
+      "recent_video_count": 33
     },
     {
       "name": "PitchBook",
@@ -228,7 +228,7 @@
       "handle": "UClebMzrpRNTWVfZXw2jfsSw",
       "source_type": "Additional curated source",
       "channel_id": "UClebMzrpRNTWVfZXw2jfsSw",
-      "recent_video_count": 16
+      "recent_video_count": 17
     },
     {
       "name": "500 Global",
@@ -242,14 +242,14 @@
       "handle": "UC_oji6l_-xwhmZqCxRGuAXw",
       "source_type": "Additional curated source",
       "channel_id": "UC_oji6l_-xwhmZqCxRGuAXw",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "Lightspeed Venture Partners",
       "handle": "UCwBTFE_6Bsb_EtmXlW2aTlg",
       "source_type": "Additional curated source",
       "channel_id": "UCwBTFE_6Bsb_EtmXlW2aTlg",
-      "recent_video_count": 9
+      "recent_video_count": 7
     },
     {
       "name": "General Catalyst",
@@ -277,7 +277,7 @@
       "handle": "UCZ7x7yDBbEFCGztD8BYvRhA",
       "source_type": "Additional curated source",
       "channel_id": "UCZ7x7yDBbEFCGztD8BYvRhA",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Insight Partners",
@@ -350,19 +350,8 @@
       "recent_video_count": 7
     }
   ],
-  "candidate_count": 230,
+  "candidate_count": 225,
   "results": [
-    {
-      "video_id": "55moRB9mYnI",
-      "title": "Warren Buffett Broke Every Health Rule and Made It to 96",
-      "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
-      "channel_title": "My First Million",
-      "source_type": "Independent creator",
-      "published_at": "2026-12-11T22:16:35Z",
-      "view_count": 447672,
-      "duration_minutes": 1,
-      "url": "https://www.youtube.com/watch?v=55moRB9mYnI"
-    },
     {
       "video_id": "Xikq6YiDmbE",
       "title": "The brilliant scam of the cheap streaming box",
@@ -370,7 +359,7 @@
       "channel_title": "Slidebean",
       "source_type": "Official company",
       "published_at": "2026-12-16T16:30:19Z",
-      "view_count": 208087,
+      "view_count": 252682,
       "duration_minutes": 32,
       "url": "https://www.youtube.com/watch?v=Xikq6YiDmbE"
     },
@@ -381,7 +370,7 @@
       "channel_title": "David Senra",
       "source_type": "Independent creator",
       "published_at": "2026-12-13T13:00:16Z",
-      "view_count": 182449,
+      "view_count": 189158,
       "duration_minutes": 90,
       "url": "https://www.youtube.com/watch?v=AabK-NTWK5s"
     },
@@ -392,31 +381,42 @@
       "channel_title": "Dan Martell",
       "source_type": "Additional curated source",
       "published_at": "2026-12-16T15:00:26Z",
-      "view_count": 124425,
+      "view_count": 149602,
       "duration_minutes": 29,
       "url": "https://www.youtube.com/watch?v=pkek7RCaRfE"
     },
     {
-      "video_id": "Y5j_E1g_5r8",
-      "title": "GPT-6.3 Astra is Unbelievable",
+      "video_id": "-TKvXpmISKE",
+      "title": "Start 1 Person AI Agency in 2027 ($100k/mo+)",
       "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
       "channel_title": "Greg Isenberg",
       "source_type": "Additional curated source",
-      "published_at": "2026-12-12T04:20:30Z",
-      "view_count": 115930,
-      "duration_minutes": 24,
-      "url": "https://www.youtube.com/watch?v=Y5j_E1g_5r8"
+      "published_at": "2026-12-14T18:30:27Z",
+      "view_count": 105045,
+      "duration_minutes": 70,
+      "url": "https://www.youtube.com/watch?v=-TKvXpmISKE"
     },
     {
-      "video_id": "RN0RgOeBXNE",
-      "title": "The Two Things That Changed in AI This Year",
+      "video_id": "iaYjDfAbkaA",
+      "title": "How Carl Icahn Found the People Who Actually Contributed",
+      "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
+      "channel_title": "My First Million",
+      "source_type": "Independent creator",
+      "published_at": "2026-12-16T00:51:20Z",
+      "view_count": 94965,
+      "duration_minutes": 1,
+      "url": "https://www.youtube.com/watch?v=iaYjDfAbkaA"
+    },
+    {
+      "video_id": "GYrXuzZLoP4",
+      "title": "Where 11 a16z Investors See the Biggest Opportunities in AI",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
       "channel_title": "a16z",
       "source_type": "Venture capital",
-      "published_at": "2026-12-11T15:30:33Z",
-      "view_count": 83229,
-      "duration_minutes": 56,
-      "url": "https://www.youtube.com/watch?v=RN0RgOeBXNE"
+      "published_at": "2026-12-16T14:55:08Z",
+      "view_count": 81403,
+      "duration_minutes": 24,
+      "url": "https://www.youtube.com/watch?v=GYrXuzZLoP4"
     },
     {
       "video_id": "k8-Y6mQtKB0",
@@ -425,7 +425,7 @@
       "channel_title": "Bloomberg Tech",
       "source_type": "Additional curated source",
       "published_at": "2026-12-14T18:53:48Z",
-      "view_count": 66135,
+      "view_count": 67146,
       "duration_minutes": 3,
       "url": "https://www.youtube.com/watch?v=k8-Y6mQtKB0"
     },
@@ -436,7 +436,7 @@
       "channel_title": "Codie Sanchez",
       "source_type": "Additional curated source",
       "published_at": "2026-12-15T18:00:12Z",
-      "view_count": 61686,
+      "view_count": 64997,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=prbLCtQIYio"
     },
@@ -447,20 +447,20 @@
       "channel_title": "Lenny's Podcast",
       "source_type": "Independent creator",
       "published_at": "2026-12-13T13:30:32Z",
-      "view_count": 57567,
+      "view_count": 59502,
       "duration_minutes": 77,
       "url": "https://www.youtube.com/watch?v=asPA1ke_c8c"
     },
     {
-      "video_id": "GLy02ZFyDKU",
-      "title": "How I Built 5 Tiny Apps ($12K/Month)",
-      "channel_id": "UChhw6DlKKTQ9mYSpTfXUYqA",
-      "channel_title": "Starter Story",
+      "video_id": "Yk6K9hBuvbE",
+      "title": "Why Sovereign AI Isn't Just a European Idea | Arthur Mensch, Mistral",
+      "channel_id": "UCwBTFE_6Bsb_EtmXlW2aTlg",
+      "channel_title": "Lightspeed",
       "source_type": "Additional curated source",
-      "published_at": "2026-12-13T18:00:05Z",
-      "view_count": 33762,
-      "duration_minutes": 14,
-      "url": "https://www.youtube.com/watch?v=GLy02ZFyDKU"
+      "published_at": "2026-12-16T14:45:36Z",
+      "view_count": 51807,
+      "duration_minutes": 46,
+      "url": "https://www.youtube.com/watch?v=Yk6K9hBuvbE"
     }
   ]
 }

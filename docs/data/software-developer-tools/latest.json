@@ -1,7 +1,7 @@
 {
   "slug": "software-developer-tools",
   "title": "Software and developer tools",
-  "generated_at": "2026-12-18T15:26:56.926289Z",
+  "generated_at": "2026-12-19T14:45:34.254237Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,21 +11,21 @@
       "handle": "@GitHub",
       "source_type": "Official company",
       "channel_id": "UC7c3Kb6jYCRj4JOHHZTxKsQ",
-      "recent_video_count": 11
+      "recent_video_count": 9
     },
     {
       "name": "Google for Developers",
       "handle": "@GoogleDevelopers",
       "source_type": "Official company",
       "channel_id": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
-      "recent_video_count": 6
+      "recent_video_count": 4
     },
     {
       "name": "Microsoft Developer",
       "handle": "@MicrosoftDeveloper",
       "source_type": "Official company",
       "channel_id": "UCsMica-v34Irf9KVTh6xx-g",
-      "recent_video_count": 8
+      "recent_video_count": 7
     },
     {
       "name": "AWS Developers",
@@ -39,7 +39,7 @@
       "handle": "@googlecloudtech",
       "source_type": "Official company",
       "channel_id": "UCJS9pqu9BzkAMNTmzNMNhvg",
-      "recent_video_count": 18
+      "recent_video_count": 17
     },
     {
       "name": "Cloudflare",
@@ -95,7 +95,7 @@
       "handle": "@TraversyMedia",
       "source_type": "Independent creator",
       "channel_id": "UC29ju8bIPH5as8OGnQzwJyA",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "Web Dev Simplified",
@@ -216,7 +216,7 @@
       "handle": "UCmEzz-dPBVrsy4ZluSsYHDg",
       "source_type": "Additional curated source",
       "channel_id": "UCmEzz-dPBVrsy4ZluSsYHDg",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Jack Herrington",
@@ -258,7 +258,7 @@
       "handle": "UCmXmlB4-HJytD7wek0Uo97A",
       "source_type": "Additional curated source",
       "channel_id": "UCmXmlB4-HJytD7wek0Uo97A",
-      "recent_video_count": 6
+      "recent_video_count": 7
     },
     {
       "name": "ArjanCodes",
@@ -321,7 +321,7 @@
       "handle": "UCRPMAqdtSgd0Ipeef7iFsKw",
       "source_type": "Additional curated source",
       "channel_id": "UCRPMAqdtSgd0Ipeef7iFsKw",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "CodeOpinion",
@@ -359,7 +359,7 @@
       "recent_video_count": 1
     }
   ],
-  "candidate_count": 135,
+  "candidate_count": 131,
   "results": [
     {
       "video_id": "kQf7sUyjQ_o",
@@ -368,9 +368,20 @@
       "channel_title": "Fireship",
       "source_type": "Independent creator",
       "published_at": "2026-12-14T17:44:23Z",
-      "view_count": 2314769,
+      "view_count": 2425502,
       "duration_minutes": 6,
       "url": "https://www.youtube.com/watch?v=kQf7sUyjQ_o"
+    },
+    {
+      "video_id": "XF7UVD4OTqU",
+      "title": "\"Recreate this button or you're fired\"",
+      "channel_id": "UCmEzz-dPBVrsy4ZluSsYHDg",
+      "channel_title": "Hyperplexed",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-18T18:10:36Z",
+      "view_count": 221556,
+      "duration_minutes": 8,
+      "url": "https://www.youtube.com/watch?v=XF7UVD4OTqU"
     },
     {
       "video_id": "fUG4HaMqnek",
@@ -379,31 +390,20 @@
       "channel_title": "Google for Developers",
       "source_type": "Official company",
       "published_at": "2026-12-16T20:02:35Z",
-      "view_count": 182370,
+      "view_count": 193399,
       "duration_minutes": 2,
       "url": "https://www.youtube.com/watch?v=fUG4HaMqnek"
     },
     {
-      "video_id": "ePvpdsQUFqQ",
-      "title": "Why Distributed Systems Crash Under Load (The Microsoft Bug) - Computerphile",
+      "video_id": "GjPUCgL7YdA",
+      "title": "Root Access in One Second: Linux Dirty Wrap - Computerphile",
       "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
       "channel_title": "Computerphile",
       "source_type": "Additional curated source",
-      "published_at": "2026-12-16T14:00:33Z",
-      "view_count": 91536,
-      "duration_minutes": 23,
-      "url": "https://www.youtube.com/watch?v=ePvpdsQUFqQ"
-    },
-    {
-      "video_id": "SfBbzs_2O8k",
-      "title": "The Art Of Winning as a Software Engineer",
-      "channel_id": "UC2KfmYEM4KCuA1ZurravgYw",
-      "channel_title": "Amigoscode",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-15T17:30:25Z",
-      "view_count": 71857,
-      "duration_minutes": 26,
-      "url": "https://www.youtube.com/watch?v=SfBbzs_2O8k"
+      "published_at": "2026-12-18T15:15:01Z",
+      "view_count": 112756,
+      "duration_minutes": 13,
+      "url": "https://www.youtube.com/watch?v=GjPUCgL7YdA"
     },
     {
       "video_id": "oUxt3qG3QvE",
@@ -412,9 +412,31 @@
       "channel_title": "Syntax",
       "source_type": "Additional curated source",
       "published_at": "2026-12-16T12:00:17Z",
-      "view_count": 69711,
+      "view_count": 90450,
       "duration_minutes": 29,
       "url": "https://www.youtube.com/watch?v=oUxt3qG3QvE"
+    },
+    {
+      "video_id": "SfBbzs_2O8k",
+      "title": "The Art Of Winning as a Software Engineer",
+      "channel_id": "UC2KfmYEM4KCuA1ZurravgYw",
+      "channel_title": "Amigoscode",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-15T17:30:25Z",
+      "view_count": 78294,
+      "duration_minutes": 26,
+      "url": "https://www.youtube.com/watch?v=SfBbzs_2O8k"
+    },
+    {
+      "video_id": "otF2zoef_b4",
+      "title": "How to review AI-generated code (6-Step Guide)",
+      "channel_id": "UCJS9pqu9BzkAMNTmzNMNhvg",
+      "channel_title": "Google Cloud Tech",
+      "source_type": "Official company",
+      "published_at": "2026-12-12T20:00:27Z",
+      "view_count": 58937,
+      "duration_minutes": 9,
+      "url": "https://www.youtube.com/watch?v=otF2zoef_b4"
     },
     {
       "video_id": "paUPGVfRgb4",
@@ -423,20 +445,9 @@
       "channel_title": "freeCodeCamp.org",
       "source_type": "Research institution",
       "published_at": "2026-12-16T15:54:39Z",
-      "view_count": 51733,
+      "view_count": 57094,
       "duration_minutes": 18,
       "url": "https://www.youtube.com/watch?v=paUPGVfRgb4"
-    },
-    {
-      "video_id": "jqU62d1ldPs",
-      "title": "DevFest 12 hour live stream",
-      "channel_id": "UCJS9pqu9BzkAMNTmzNMNhvg",
-      "channel_title": "Google Cloud Tech",
-      "source_type": "Official company",
-      "published_at": "2026-12-16T23:30:00Z",
-      "view_count": 50018,
-      "duration_minutes": 715,
-      "url": "https://www.youtube.com/watch?v=jqU62d1ldPs"
     },
     {
       "video_id": "Q-vCfijvj2w",
@@ -445,7 +456,7 @@
       "channel_title": "Traversy Media",
       "source_type": "Independent creator",
       "published_at": "2026-12-17T16:24:32Z",
-      "view_count": 42939,
+      "view_count": 54301,
       "duration_minutes": 12,
       "url": "https://www.youtube.com/watch?v=Q-vCfijvj2w"
     },
@@ -456,20 +467,9 @@
       "channel_title": "JetBrains",
       "source_type": "Official company",
       "published_at": "2026-12-15T15:00:20Z",
-      "view_count": 36294,
+      "view_count": 44603,
       "duration_minutes": 80,
       "url": "https://www.youtube.com/watch?v=-2K4OPYI3Ho"
-    },
-    {
-      "video_id": "3xVXpgFz02I",
-      "title": "What If Python Was Designed for AI Agents?",
-      "channel_id": "UCVhQ2NnY5Rskt6UjCUkJ_DA",
-      "channel_title": "ArjanCodes",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-11T16:00:13Z",
-      "view_count": 31145,
-      "duration_minutes": 15,
-      "url": "https://www.youtube.com/watch?v=3xVXpgFz02I"
     }
   ]
 }
