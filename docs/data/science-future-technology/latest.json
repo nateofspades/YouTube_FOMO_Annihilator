@@ -1,7 +1,7 @@
 {
   "slug": "science-future-technology",
   "title": "Science and future technology",
-  "generated_at": "2026-12-19T14:45:34.254237Z",
+  "generated_at": "2026-12-20T14:54:56.148833Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -32,14 +32,14 @@
       "handle": "@smartereveryday",
       "source_type": "Independent creator",
       "channel_id": "UC6107grRI4m0o2-emgoDnAA",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Real Engineering",
       "handle": "@RealEngineering",
       "source_type": "Independent creator",
       "channel_id": "UCR1IuLEqb6UEA_zQ81kwXfg",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "Practical Engineering",
@@ -81,14 +81,14 @@
       "handle": "@EuropeanSpaceAgency",
       "source_type": "Government",
       "channel_id": "UCIBaDdAbGlFDeS33shmlD0A",
-      "recent_video_count": 8
+      "recent_video_count": 7
     },
     {
       "name": "Cleo Abram",
       "handle": "@CleoAbram",
       "source_type": "Editorial/media",
       "channel_id": "UC415bOPUcGSamy543abLmRA",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "Undecided",
@@ -132,7 +132,7 @@
       "handle": "@periodicvideos",
       "source_type": "Editorial/media",
       "channel_id": "UCtESv1e7ntJaLJYKIO1FoYw",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Two Bit da Vinci",
@@ -181,7 +181,7 @@
       "handle": "UCeiYXex_fwgYDonaTcSIk6w",
       "source_type": "Additional curated source",
       "channel_id": "UCeiYXex_fwgYDonaTcSIk6w",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "NileRed",
@@ -300,14 +300,14 @@
       "handle": "UCqoAEDirJPjEUFcF2FklnBA",
       "source_type": "Additional curated source",
       "channel_id": "UCqoAEDirJPjEUFcF2FklnBA",
-      "recent_video_count": 5
+      "recent_video_count": 6
     },
     {
       "name": "Fraser Cain",
       "handle": "UCogrSQkBJn1KF0N9I4oM7eQ",
       "source_type": "Additional curated source",
       "channel_id": "UCogrSQkBJn1KF0N9I4oM7eQ",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "The Royal Institution",
@@ -321,14 +321,14 @@
       "handle": "UCt5OA3LingpZBeEyPYmputQ",
       "source_type": "Additional curated source",
       "channel_id": "UCt5OA3LingpZBeEyPYmputQ",
-      "recent_video_count": 9
+      "recent_video_count": 7
     },
     {
       "name": "SpaceX",
       "handle": "UCtI0Hodo5o5dUb67FeUjDeA",
       "source_type": "Additional curated source",
       "channel_id": "UCtI0Hodo5o5dUb67FeUjDeA",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Everyday Astronaut",
@@ -359,7 +359,7 @@
       "recent_video_count": 2
     }
   ],
-  "candidate_count": 92,
+  "candidate_count": 97,
   "results": [
     {
       "video_id": "dHW0eJA9cwA",
@@ -368,9 +368,20 @@
       "channel_title": "Cleo Abram",
       "source_type": "Editorial/media",
       "published_at": "2026-12-14T15:17:22Z",
-      "view_count": 2006674,
+      "view_count": 2083075,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=dHW0eJA9cwA"
+    },
+    {
+      "video_id": "ySV9CaDPTak",
+      "title": "Starship - Don't Panic",
+      "channel_id": "UCtI0Hodo5o5dUb67FeUjDeA",
+      "channel_title": "SpaceX",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-19T15:01:17Z",
+      "view_count": 1611211,
+      "duration_minutes": 28,
+      "url": "https://www.youtube.com/watch?v=ySV9CaDPTak"
     },
     {
       "video_id": "WH4E2UaiTiQ",
@@ -379,7 +390,7 @@
       "channel_title": "Practical Engineering",
       "source_type": "Independent creator",
       "published_at": "2026-12-15T14:00:01Z",
-      "view_count": 1289445,
+      "view_count": 1319687,
       "duration_minutes": 22,
       "url": "https://www.youtube.com/watch?v=WH4E2UaiTiQ"
     },
@@ -390,42 +401,9 @@
       "channel_title": "Astrum",
       "source_type": "Additional curated source",
       "published_at": "2026-12-16T17:00:14Z",
-      "view_count": 1006081,
+      "view_count": 1107721,
       "duration_minutes": 27,
       "url": "https://www.youtube.com/watch?v=vPKpaM4msQU"
-    },
-    {
-      "video_id": "A2jVyZbmw7A",
-      "title": "The Insane Engineering of Nokia 3310",
-      "channel_id": "UCR1IuLEqb6UEA_zQ81kwXfg",
-      "channel_title": "Real Engineering",
-      "source_type": "Independent creator",
-      "published_at": "2026-12-12T16:04:26Z",
-      "view_count": 964852,
-      "duration_minutes": 13,
-      "url": "https://www.youtube.com/watch?v=A2jVyZbmw7A"
-    },
-    {
-      "video_id": "H2EDzTcl9B8",
-      "title": "Physicists Say They've Figured Out Dark Energy",
-      "channel_id": "UC1yNl2E66ZzKApQdRuTQ4tw",
-      "channel_title": "Sabine Hossenfelder",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-12T16:00:35Z",
-      "view_count": 697668,
-      "duration_minutes": 6,
-      "url": "https://www.youtube.com/watch?v=H2EDzTcl9B8"
-    },
-    {
-      "video_id": "R8VM2NlWVZQ",
-      "title": "Seeing Through Walls Using Nothing but Wi-Fi",
-      "channel_id": "UC1VLQPn9cYSqx8plbk9RxxQ",
-      "channel_title": "The Action Lab",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-12T16:02:38Z",
-      "view_count": 670765,
-      "duration_minutes": 13,
-      "url": "https://www.youtube.com/watch?v=R8VM2NlWVZQ"
     },
     {
       "video_id": "sUb-LtVA0J0",
@@ -434,7 +412,7 @@
       "channel_title": "Everything Electric CARS",
       "source_type": "Editorial/media",
       "published_at": "2026-12-15T17:00:01Z",
-      "view_count": 664414,
+      "view_count": 699355,
       "duration_minutes": 49,
       "url": "https://www.youtube.com/watch?v=sUb-LtVA0J0"
     },
@@ -445,7 +423,7 @@
       "channel_title": "ColdFusion",
       "source_type": "Additional curated source",
       "published_at": "2026-12-16T16:16:22Z",
-      "view_count": 653974,
+      "view_count": 678805,
       "duration_minutes": 19,
       "url": "https://www.youtube.com/watch?v=x30_deipx-w"
     },
@@ -456,9 +434,20 @@
       "channel_title": "Anton Petrov",
       "source_type": "Additional curated source",
       "published_at": "2026-12-14T22:00:33Z",
-      "view_count": 610082,
+      "view_count": 629073,
       "duration_minutes": 16,
       "url": "https://www.youtube.com/watch?v=DMjavoNRdVI"
+    },
+    {
+      "video_id": "wuKlZtYJzCA",
+      "title": "It Took 2 HELICOPTERS and 4 YEARS to make this video (U.S. Coast Guard) - Smarter Every Day 319",
+      "channel_id": "UC6107grRI4m0o2-emgoDnAA",
+      "channel_title": "SmarterEveryDay",
+      "source_type": "Independent creator",
+      "published_at": "2026-12-19T15:01:27Z",
+      "view_count": 569757,
+      "duration_minutes": 38,
+      "url": "https://www.youtube.com/watch?v=wuKlZtYJzCA"
     },
     {
       "video_id": "QazQbr7aFWo",
@@ -467,9 +456,20 @@
       "channel_title": "Veritasium",
       "source_type": "Independent creator",
       "published_at": "2026-12-15T14:00:07Z",
-      "view_count": 522869,
+      "view_count": 541690,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=QazQbr7aFWo"
+    },
+    {
+      "video_id": "kmv2qQkKdAo",
+      "title": "This Is The Beginning Of AI Civilization",
+      "channel_id": "UC1yNl2E66ZzKApQdRuTQ4tw",
+      "channel_title": "Sabine Hossenfelder",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-13T16:00:25Z",
+      "view_count": 524068,
+      "duration_minutes": 7,
+      "url": "https://www.youtube.com/watch?v=kmv2qQkKdAo"
     }
   ]
 }

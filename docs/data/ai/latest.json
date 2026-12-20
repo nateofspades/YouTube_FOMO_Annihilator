@@ -1,7 +1,7 @@
 {
   "slug": "ai",
   "title": "AI news",
-  "generated_at": "2026-12-19T14:45:34.254237Z",
+  "generated_at": "2026-12-20T14:54:56.148833Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 2,
@@ -46,7 +46,7 @@
       "handle": "@aiadvantage",
       "source_type": "AI-focused channel",
       "channel_id": "UCHhYXsLBEVVnbvsq57n1MTQ",
-      "recent_video_count": 7
+      "recent_video_count": 6
     },
     {
       "name": "Aitrepreneur",
@@ -74,7 +74,7 @@
       "handle": "@openai",
       "source_type": "AI-focused channel",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "recent_video_count": 42
+      "recent_video_count": 44
     },
     {
       "name": "Anthropic",
@@ -109,7 +109,7 @@
       "handle": "UC0C-17n9iuUQPylguM1d-lQ",
       "source_type": "AI-focused channel",
       "channel_id": "UC0C-17n9iuUQPylguM1d-lQ",
-      "recent_video_count": 6
+      "recent_video_count": 7
     },
     {
       "name": "AI Search",
@@ -130,7 +130,7 @@
       "handle": "UCawZsQWqfGSbCI5yjkdVkTA",
       "source_type": "AI-focused channel",
       "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "recent_video_count": 17
+      "recent_video_count": 16
     },
     {
       "name": "Fireship",
@@ -151,7 +151,7 @@
       "handle": "UCbRP3c757lWg9M-U7TyEkXA",
       "source_type": "AI-focused channel",
       "channel_id": "UCbRP3c757lWg9M-U7TyEkXA",
-      "recent_video_count": 7
+      "recent_video_count": 8
     },
     {
       "name": "AI For Humans",
@@ -179,7 +179,7 @@
       "handle": "UCOmcA3f_RrH6b9NmcNa4tdg",
       "source_type": "AI-focused channel",
       "channel_id": "UCOmcA3f_RrH6b9NmcNa4tdg",
-      "recent_video_count": 22
+      "recent_video_count": 21
     },
     {
       "name": "The Verge",
@@ -228,7 +228,7 @@
       "handle": "UC8LUzR34nNX8KH3Edd0un1g",
       "source_type": "AI-focused channel",
       "channel_id": "UC8LUzR34nNX8KH3Edd0un1g",
-      "recent_video_count": 5
+      "recent_video_count": 6
     },
     {
       "name": "The AI Epiphany",
@@ -333,7 +333,7 @@
       "handle": "UCLKPca3kwwd-B59HNr-_lvA",
       "source_type": "AI-focused channel",
       "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
-      "recent_video_count": 10
+      "recent_video_count": 8
     },
     {
       "name": "David Shapiro",
@@ -347,10 +347,10 @@
       "handle": "UCdHpbfqjELZmhqY3k0ELGcQ",
       "source_type": "AI-focused channel",
       "channel_id": "UCdHpbfqjELZmhqY3k0ELGcQ",
-      "recent_video_count": 10
+      "recent_video_count": 9
     }
   ],
-  "candidate_count": 518,
+  "candidate_count": 517,
   "results": [
     {
       "video_id": "24IxGmElMHE",
@@ -359,7 +359,7 @@
       "channel_title": "Google",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-14T20:00:00Z",
-      "view_count": 4993822,
+      "view_count": 6083782,
       "duration_minutes": 0,
       "url": "https://www.youtube.com/watch?v=24IxGmElMHE"
     },
@@ -370,7 +370,7 @@
       "channel_title": "OpenAI",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-14T19:31:56Z",
-      "view_count": 3503299,
+      "view_count": 3577550,
       "duration_minutes": 23,
       "url": "https://www.youtube.com/watch?v=suIHOhNhgao"
     },
@@ -381,7 +381,7 @@
       "channel_title": "Fireship",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-14T17:44:23Z",
-      "view_count": 2425303,
+      "view_count": 2487541,
       "duration_minutes": 6,
       "url": "https://www.youtube.com/watch?v=kQf7sUyjQ_o"
     },
@@ -392,7 +392,7 @@
       "channel_title": "TechLinked",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-15T01:19:49Z",
-      "view_count": 684761,
+      "view_count": 688567,
       "duration_minutes": 12,
       "url": "https://www.youtube.com/watch?v=wuY2I_Ll_iA"
     },
@@ -403,20 +403,9 @@
       "channel_title": "Matthew Berman",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-13T20:26:40Z",
-      "view_count": 501506,
+      "view_count": 510518,
       "duration_minutes": 19,
       "url": "https://www.youtube.com/watch?v=ykamGE8Eghg"
-    },
-    {
-      "video_id": "KTdwmDSdLws",
-      "title": "Anthropic’s Model 7 Just Crossed a TERRIFYING Line",
-      "channel_id": "UCbY9xX3_jW5c2fjlZVBI4cg",
-      "channel_title": "TheAIGRID",
-      "source_type": "AI-focused channel",
-      "published_at": "2026-12-13T23:15:20Z",
-      "view_count": 414396,
-      "duration_minutes": 31,
-      "url": "https://www.youtube.com/watch?v=KTdwmDSdLws"
     },
     {
       "video_id": "26Tp2ACyhsw",
@@ -425,20 +414,20 @@
       "channel_title": "AI Search",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-15T03:26:06Z",
-      "view_count": 409887,
+      "view_count": 421590,
       "duration_minutes": 28,
       "url": "https://www.youtube.com/watch?v=26Tp2ACyhsw"
     },
     {
-      "video_id": "IUGKH0sVM1k",
-      "title": "AI Advantage LIVE with Tony Robbins, Dean Graziosi & Special Guests",
-      "channel_id": "UCHhYXsLBEVVnbvsq57n1MTQ",
-      "channel_title": "The AI Advantage",
+      "video_id": "KTdwmDSdLws",
+      "title": "Anthropic’s Model 7 Just Crossed a TERRIFYING Line",
+      "channel_id": "UCbY9xX3_jW5c2fjlZVBI4cg",
+      "channel_title": "TheAIGRID",
       "source_type": "AI-focused channel",
-      "published_at": "2026-12-13T00:29:45Z",
-      "view_count": 405971,
-      "duration_minutes": 463,
-      "url": "https://www.youtube.com/watch?v=IUGKH0sVM1k"
+      "published_at": "2026-12-13T23:15:20Z",
+      "view_count": 421484,
+      "duration_minutes": 31,
+      "url": "https://www.youtube.com/watch?v=KTdwmDSdLws"
     },
     {
       "video_id": "UJMrCTgJi0I",
@@ -447,7 +436,7 @@
       "channel_title": "Theo - t3․gg",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-15T13:00:20Z",
-      "view_count": 387116,
+      "view_count": 390157,
       "duration_minutes": 25,
       "url": "https://www.youtube.com/watch?v=UJMrCTgJi0I"
     },
@@ -458,9 +447,20 @@
       "channel_title": "Two Minute Papers",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-16T10:26:22Z",
-      "view_count": 377808,
+      "view_count": 386227,
       "duration_minutes": 8,
       "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A"
+    },
+    {
+      "video_id": "gDcIGyv1BKI",
+      "title": "Proving passive 3D quantum memory with Gemini 4 and Lean",
+      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "channel_title": "Google DeepMind",
+      "source_type": "AI-focused channel",
+      "published_at": "2026-12-16T10:28:33Z",
+      "view_count": 331118,
+      "duration_minutes": 3,
+      "url": "https://www.youtube.com/watch?v=gDcIGyv1BKI"
     }
   ]
 }
