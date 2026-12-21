@@ -1,7 +1,7 @@
 {
   "slug": "software-developer-tools",
   "title": "Software and developer tools",
-  "generated_at": "2026-12-20T14:54:56.148833Z",
+  "generated_at": "2026-12-21T18:17:23.710125Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,7 +11,7 @@
       "handle": "@GitHub",
       "source_type": "Official company",
       "channel_id": "UC7c3Kb6jYCRj4JOHHZTxKsQ",
-      "recent_video_count": 8
+      "recent_video_count": 9
     },
     {
       "name": "Google for Developers",
@@ -25,21 +25,21 @@
       "handle": "@MicrosoftDeveloper",
       "source_type": "Official company",
       "channel_id": "UCsMica-v34Irf9KVTh6xx-g",
-      "recent_video_count": 7
+      "recent_video_count": 6
     },
     {
       "name": "AWS Developers",
       "handle": "@awsdevelopers",
       "source_type": "Official company",
       "channel_id": "UCT-nPlVzJI-ccQXlxjSvJmw",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "Google Cloud Tech",
       "handle": "@googlecloudtech",
       "source_type": "Official company",
       "channel_id": "UCJS9pqu9BzkAMNTmzNMNhvg",
-      "recent_video_count": 18
+      "recent_video_count": 21
     },
     {
       "name": "Cloudflare",
@@ -74,14 +74,14 @@
       "handle": "@JetBrainsTV",
       "source_type": "Official company",
       "channel_id": "UCGp4UBwpTNegd_4nCpuBcow",
-      "recent_video_count": 17
+      "recent_video_count": 18
     },
     {
       "name": "Fireship",
       "handle": "@Fireship",
       "source_type": "Independent creator",
       "channel_id": "UCsBjURrPoezykLs9EqgamOA",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "freeCodeCamp.org",
@@ -125,7 +125,7 @@
       "handle": "@TechWorldwithNana",
       "source_type": "Independent creator",
       "channel_id": "UCdngmbVKX1Tgre699-XLlUA",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Hussein Nasser",
@@ -160,7 +160,7 @@
       "handle": "UCW5YeuERMmlnqo4oq8vwUpg",
       "source_type": "Additional curated source",
       "channel_id": "UCW5YeuERMmlnqo4oq8vwUpg",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "Academind",
@@ -202,7 +202,7 @@
       "handle": "UC2KfmYEM4KCuA1ZurravgYw",
       "source_type": "Additional curated source",
       "channel_id": "UC2KfmYEM4KCuA1ZurravgYw",
-      "recent_video_count": 6
+      "recent_video_count": 7
     },
     {
       "name": "CodeAesthetic",
@@ -286,7 +286,7 @@
       "handle": "UCSWj8mqQCcrcBlXPi4ThRDQ",
       "source_type": "Additional curated source",
       "channel_id": "UCSWj8mqQCcrcBlXPi4ThRDQ",
-      "recent_video_count": 7
+      "recent_video_count": 9
     },
     {
       "name": "Bret Fisher Docker and DevOps",
@@ -321,7 +321,7 @@
       "handle": "UCRPMAqdtSgd0Ipeef7iFsKw",
       "source_type": "Additional curated source",
       "channel_id": "UCRPMAqdtSgd0Ipeef7iFsKw",
-      "recent_video_count": 4
+      "recent_video_count": 1
     },
     {
       "name": "CodeOpinion",
@@ -335,21 +335,21 @@
       "handle": "UC9-y-6csu5WGm29I7JiwpnA",
       "source_type": "Additional curated source",
       "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
-      "recent_video_count": 6
+      "recent_video_count": 7
     },
     {
       "name": "Low Level Learning",
       "handle": "UC6biysICWOJ-C3P4Tyeggzg",
       "source_type": "Additional curated source",
       "channel_id": "UC6biysICWOJ-C3P4Tyeggzg",
-      "recent_video_count": 1
+      "recent_video_count": 4
     },
     {
       "name": "Syntax",
       "handle": "UCyU5wkjgQYGRB0hIHMwm2Sg",
       "source_type": "Additional curated source",
       "channel_id": "UCyU5wkjgQYGRB0hIHMwm2Sg",
-      "recent_video_count": 8
+      "recent_video_count": 9
     },
     {
       "name": "Supabase",
@@ -359,29 +359,29 @@
       "recent_video_count": 1
     }
   ],
-  "candidate_count": 139,
+  "candidate_count": 146,
   "results": [
     {
-      "video_id": "kQf7sUyjQ_o",
-      "title": "OpenAI just crashed Anthropic's trillion-dollar party...",
+      "video_id": "gDui2Yjezmo",
+      "title": "Jensen's worst month just got even worse...",
       "channel_id": "UCsBjURrPoezykLs9EqgamOA",
       "channel_title": "Fireship",
       "source_type": "Independent creator",
-      "published_at": "2026-12-14T17:44:23Z",
-      "view_count": 2487720,
+      "published_at": "2026-12-16T21:15:00Z",
+      "view_count": 1809014,
       "duration_minutes": 6,
-      "url": "https://www.youtube.com/watch?v=kQf7sUyjQ_o"
+      "url": "https://www.youtube.com/watch?v=gDui2Yjezmo"
     },
     {
-      "video_id": "XF7UVD4OTqU",
-      "title": "\"Recreate this button or you're fired\"",
-      "channel_id": "UCmEzz-dPBVrsy4ZluSsYHDg",
-      "channel_title": "Hyperplexed",
+      "video_id": "DlWI9qUow4c",
+      "title": "PHP situation just got worse (sort of)",
+      "channel_id": "UC6biysICWOJ-C3P4Tyeggzg",
+      "channel_title": "Low Level",
       "source_type": "Additional curated source",
-      "published_at": "2026-12-18T18:10:36Z",
-      "view_count": 606926,
-      "duration_minutes": 8,
-      "url": "https://www.youtube.com/watch?v=XF7UVD4OTqU"
+      "published_at": "2026-12-18T17:46:50Z",
+      "view_count": 289276,
+      "duration_minutes": 14,
+      "url": "https://www.youtube.com/watch?v=DlWI9qUow4c"
     },
     {
       "video_id": "fUG4HaMqnek",
@@ -390,7 +390,7 @@
       "channel_title": "Google for Developers",
       "source_type": "Official company",
       "published_at": "2026-12-16T20:02:35Z",
-      "view_count": 196843,
+      "view_count": 199704,
       "duration_minutes": 2,
       "url": "https://www.youtube.com/watch?v=fUG4HaMqnek"
     },
@@ -401,7 +401,7 @@
       "channel_title": "Computerphile",
       "source_type": "Additional curated source",
       "published_at": "2026-12-18T15:15:01Z",
-      "view_count": 139587,
+      "view_count": 155867,
       "duration_minutes": 13,
       "url": "https://www.youtube.com/watch?v=GjPUCgL7YdA"
     },
@@ -412,53 +412,9 @@
       "channel_title": "Syntax",
       "source_type": "Additional curated source",
       "published_at": "2026-12-16T12:00:17Z",
-      "view_count": 106989,
+      "view_count": 133707,
       "duration_minutes": 29,
       "url": "https://www.youtube.com/watch?v=oUxt3qG3QvE"
-    },
-    {
-      "video_id": "SfBbzs_2O8k",
-      "title": "The Art Of Winning as a Software Engineer",
-      "channel_id": "UC2KfmYEM4KCuA1ZurravgYw",
-      "channel_title": "Amigoscode",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-15T17:30:25Z",
-      "view_count": 81207,
-      "duration_minutes": 26,
-      "url": "https://www.youtube.com/watch?v=SfBbzs_2O8k"
-    },
-    {
-      "video_id": "paUPGVfRgb4",
-      "title": "What if we actually crack RSA-2048 encryption? How screwed would we really be?",
-      "channel_id": "UC8butISFwT-Wl7EV0hUK0BQ",
-      "channel_title": "freeCodeCamp.org",
-      "source_type": "Research institution",
-      "published_at": "2026-12-16T15:54:39Z",
-      "view_count": 60491,
-      "duration_minutes": 18,
-      "url": "https://www.youtube.com/watch?v=paUPGVfRgb4"
-    },
-    {
-      "video_id": "Q-vCfijvj2w",
-      "title": "Are Humans Really The Bottleneck In AI Coding?",
-      "channel_id": "UC29ju8bIPH5as8OGnQzwJyA",
-      "channel_title": "Traversy Media",
-      "source_type": "Independent creator",
-      "published_at": "2026-12-17T16:24:32Z",
-      "view_count": 58971,
-      "duration_minutes": 12,
-      "url": "https://www.youtube.com/watch?v=Q-vCfijvj2w"
-    },
-    {
-      "video_id": "jqU62d1ldPs",
-      "title": "DevFest 12 hour live stream",
-      "channel_id": "UCJS9pqu9BzkAMNTmzNMNhvg",
-      "channel_title": "Google Cloud Tech",
-      "source_type": "Official company",
-      "published_at": "2026-12-16T23:30:00Z",
-      "view_count": 53969,
-      "duration_minutes": 715,
-      "url": "https://www.youtube.com/watch?v=jqU62d1ldPs"
     },
     {
       "video_id": "Kdpm6qEBFAE",
@@ -467,9 +423,53 @@
       "channel_title": "JavaScript Mastery",
       "source_type": "Additional curated source",
       "published_at": "2026-12-16T12:20:41Z",
-      "view_count": 52529,
+      "view_count": 122515,
       "duration_minutes": 21,
       "url": "https://www.youtube.com/watch?v=Kdpm6qEBFAE"
+    },
+    {
+      "video_id": "SfBbzs_2O8k",
+      "title": "The Art Of Winning as a Software Engineer",
+      "channel_id": "UC2KfmYEM4KCuA1ZurravgYw",
+      "channel_title": "Amigoscode",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-15T17:30:25Z",
+      "view_count": 84941,
+      "duration_minutes": 26,
+      "url": "https://www.youtube.com/watch?v=SfBbzs_2O8k"
+    },
+    {
+      "video_id": "-2K4OPYI3Ho",
+      "title": "\"The GitHub Era Is Over\" — Andreas Kling on Building a Browser With Rust, AI & $500K a Year",
+      "channel_id": "UCGp4UBwpTNegd_4nCpuBcow",
+      "channel_title": "JetBrains",
+      "source_type": "Official company",
+      "published_at": "2026-12-15T15:00:20Z",
+      "view_count": 68099,
+      "duration_minutes": 80,
+      "url": "https://www.youtube.com/watch?v=-2K4OPYI3Ho"
+    },
+    {
+      "video_id": "paUPGVfRgb4",
+      "title": "What if we actually crack RSA-2048 encryption? How screwed would we really be?",
+      "channel_id": "UC8butISFwT-Wl7EV0hUK0BQ",
+      "channel_title": "freeCodeCamp.org",
+      "source_type": "Research institution",
+      "published_at": "2026-12-16T15:54:39Z",
+      "view_count": 64536,
+      "duration_minutes": 18,
+      "url": "https://www.youtube.com/watch?v=paUPGVfRgb4"
+    },
+    {
+      "video_id": "rwg_FHx0fJg",
+      "title": "I'm Finally Saying Goodbye to VS Code (Hello, T3 Code)",
+      "channel_id": "UCVhQ2NnY5Rskt6UjCUkJ_DA",
+      "channel_title": "ArjanCodes",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-18T16:00:35Z",
+      "view_count": 64387,
+      "duration_minutes": 13,
+      "url": "https://www.youtube.com/watch?v=rwg_FHx0fJg"
     }
   ]
 }

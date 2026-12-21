@@ -1,7 +1,7 @@
 {
   "slug": "ai",
   "title": "AI news",
-  "generated_at": "2026-12-20T14:54:56.148833Z",
+  "generated_at": "2026-12-21T18:17:23.710125Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 2,
@@ -18,7 +18,7 @@
       "handle": "@mreflow",
       "source_type": "AI-focused channel",
       "channel_id": "UChpleBmo18P08aKCIgti38g",
-      "recent_video_count": 9
+      "recent_video_count": 7
     },
     {
       "name": "TheAIGRID",
@@ -46,7 +46,7 @@
       "handle": "@aiadvantage",
       "source_type": "AI-focused channel",
       "channel_id": "UCHhYXsLBEVVnbvsq57n1MTQ",
-      "recent_video_count": 6
+      "recent_video_count": 10
     },
     {
       "name": "Aitrepreneur",
@@ -60,7 +60,7 @@
       "handle": "@TwoMinutePapers",
       "source_type": "AI-focused channel",
       "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "Google DeepMind",
@@ -74,7 +74,7 @@
       "handle": "@openai",
       "source_type": "AI-focused channel",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "recent_video_count": 44
+      "recent_video_count": 47
     },
     {
       "name": "Anthropic",
@@ -95,7 +95,7 @@
       "handle": "UCqcbQf6yw5KzRoDDcZ_wBSw",
       "source_type": "AI-focused channel",
       "channel_id": "UCqcbQf6yw5KzRoDDcZ_wBSw",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "The AI Daily Brief",
@@ -123,7 +123,7 @@
       "handle": "UCwSozl89jl2zUDzQ4jGJD3g",
       "source_type": "AI-focused channel",
       "channel_id": "UCwSozl89jl2zUDzQ4jGJD3g",
-      "recent_video_count": 7
+      "recent_video_count": 8
     },
     {
       "name": "Matthew Berman",
@@ -137,7 +137,7 @@
       "handle": "UCsBjURrPoezykLs9EqgamOA",
       "source_type": "AI-focused channel",
       "channel_id": "UCsBjURrPoezykLs9EqgamOA",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "IBM Technology",
@@ -179,14 +179,14 @@
       "handle": "UCOmcA3f_RrH6b9NmcNa4tdg",
       "source_type": "AI-focused channel",
       "channel_id": "UCOmcA3f_RrH6b9NmcNa4tdg",
-      "recent_video_count": 21
+      "recent_video_count": 19
     },
     {
       "name": "The Verge",
       "handle": "UCddiUEpeqJcYeBxX1IVBKvQ",
       "source_type": "AI-focused channel",
       "channel_id": "UCddiUEpeqJcYeBxX1IVBKvQ",
-      "recent_video_count": 17
+      "recent_video_count": 18
     },
     {
       "name": "Bloomberg Technology",
@@ -200,7 +200,7 @@
       "handle": "UCrp_UI8XtuYfpiqluWLD7Lw",
       "source_type": "AI-focused channel",
       "channel_id": "UCrp_UI8XtuYfpiqluWLD7Lw",
-      "recent_video_count": 239
+      "recent_video_count": 223
     },
     {
       "name": "TechCrunch",
@@ -242,14 +242,14 @@
       "handle": "UCUzGQrN-lyyc0BWTYoJM_Sg",
       "source_type": "AI-focused channel",
       "channel_id": "UCUzGQrN-lyyc0BWTYoJM_Sg",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "Dr Alan D. Thompson",
       "handle": "UC00DrQVoCf9Liv4D0KV0rGw",
       "source_type": "AI-focused channel",
       "channel_id": "UC00DrQVoCf9Liv4D0KV0rGw",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Yannic Kilcher",
@@ -312,7 +312,7 @@
       "handle": "UCYqxnCFtaC4-iC_bwt2bRLg",
       "source_type": "AI-focused channel",
       "channel_id": "UCYqxnCFtaC4-iC_bwt2bRLg",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "Stability AI",
@@ -333,24 +333,24 @@
       "handle": "UCLKPca3kwwd-B59HNr-_lvA",
       "source_type": "AI-focused channel",
       "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
-      "recent_video_count": 8
+      "recent_video_count": 6
     },
     {
       "name": "David Shapiro",
       "handle": "UCvKRFNawVcuz4b9ihUTApCg",
       "source_type": "AI-focused channel",
       "channel_id": "UCvKRFNawVcuz4b9ihUTApCg",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "The Artificial Intelligence Show",
       "handle": "UCdHpbfqjELZmhqY3k0ELGcQ",
       "source_type": "AI-focused channel",
       "channel_id": "UCdHpbfqjELZmhqY3k0ELGcQ",
-      "recent_video_count": 9
+      "recent_video_count": 10
     }
   ],
-  "candidate_count": 517,
+  "candidate_count": 504,
   "results": [
     {
       "video_id": "24IxGmElMHE",
@@ -359,7 +359,7 @@
       "channel_title": "Google",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-14T20:00:00Z",
-      "view_count": 6083782,
+      "view_count": 7333298,
       "duration_minutes": 0,
       "url": "https://www.youtube.com/watch?v=24IxGmElMHE"
     },
@@ -370,20 +370,20 @@
       "channel_title": "OpenAI",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-14T19:31:56Z",
-      "view_count": 3577550,
+      "view_count": 3657861,
       "duration_minutes": 23,
       "url": "https://www.youtube.com/watch?v=suIHOhNhgao"
     },
     {
-      "video_id": "kQf7sUyjQ_o",
-      "title": "OpenAI just crashed Anthropic's trillion-dollar party...",
+      "video_id": "gDui2Yjezmo",
+      "title": "Jensen's worst month just got even worse...",
       "channel_id": "UCsBjURrPoezykLs9EqgamOA",
       "channel_title": "Fireship",
       "source_type": "AI-focused channel",
-      "published_at": "2026-12-14T17:44:23Z",
-      "view_count": 2487541,
+      "published_at": "2026-12-16T21:15:00Z",
+      "view_count": 1809014,
       "duration_minutes": 6,
-      "url": "https://www.youtube.com/watch?v=kQf7sUyjQ_o"
+      "url": "https://www.youtube.com/watch?v=gDui2Yjezmo"
     },
     {
       "video_id": "wuY2I_Ll_iA",
@@ -392,20 +392,20 @@
       "channel_title": "TechLinked",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-15T01:19:49Z",
-      "view_count": 688567,
+      "view_count": 693186,
       "duration_minutes": 12,
       "url": "https://www.youtube.com/watch?v=wuY2I_Ll_iA"
     },
     {
-      "video_id": "ykamGE8Eghg",
-      "title": "Anthropic Is WAY Further Ahead Than We Thought",
+      "video_id": "I_DQY3v5Hfo",
+      "title": "What xQc Gets Right About AI",
       "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
       "channel_title": "Matthew Berman",
       "source_type": "AI-focused channel",
-      "published_at": "2026-12-13T20:26:40Z",
-      "view_count": 510518,
-      "duration_minutes": 19,
-      "url": "https://www.youtube.com/watch?v=ykamGE8Eghg"
+      "published_at": "2026-12-15T06:37:02Z",
+      "view_count": 523518,
+      "duration_minutes": 20,
+      "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo"
     },
     {
       "video_id": "26Tp2ACyhsw",
@@ -414,31 +414,9 @@
       "channel_title": "AI Search",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-15T03:26:06Z",
-      "view_count": 421590,
+      "view_count": 430769,
       "duration_minutes": 28,
       "url": "https://www.youtube.com/watch?v=26Tp2ACyhsw"
-    },
-    {
-      "video_id": "KTdwmDSdLws",
-      "title": "Anthropic’s Model 7 Just Crossed a TERRIFYING Line",
-      "channel_id": "UCbY9xX3_jW5c2fjlZVBI4cg",
-      "channel_title": "TheAIGRID",
-      "source_type": "AI-focused channel",
-      "published_at": "2026-12-13T23:15:20Z",
-      "view_count": 421484,
-      "duration_minutes": 31,
-      "url": "https://www.youtube.com/watch?v=KTdwmDSdLws"
-    },
-    {
-      "video_id": "UJMrCTgJi0I",
-      "title": "This Might Change Computers Forever",
-      "channel_id": "UCbRP3c757lWg9M-U7TyEkXA",
-      "channel_title": "Theo - t3․gg",
-      "source_type": "AI-focused channel",
-      "published_at": "2026-12-15T13:00:20Z",
-      "view_count": 390157,
-      "duration_minutes": 25,
-      "url": "https://www.youtube.com/watch?v=UJMrCTgJi0I"
     },
     {
       "video_id": "WsdgTvE8N4A",
@@ -447,9 +425,20 @@
       "channel_title": "Two Minute Papers",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-16T10:26:22Z",
-      "view_count": 386227,
+      "view_count": 394048,
       "duration_minutes": 8,
       "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A"
+    },
+    {
+      "video_id": "UJMrCTgJi0I",
+      "title": "This Might Change Computers Forever",
+      "channel_id": "UCbRP3c757lWg9M-U7TyEkXA",
+      "channel_title": "Theo - t3․gg",
+      "source_type": "AI-focused channel",
+      "published_at": "2026-12-15T13:00:20Z",
+      "view_count": 393207,
+      "duration_minutes": 25,
+      "url": "https://www.youtube.com/watch?v=UJMrCTgJi0I"
     },
     {
       "video_id": "gDcIGyv1BKI",
@@ -458,9 +447,20 @@
       "channel_title": "Google DeepMind",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-16T10:28:33Z",
-      "view_count": 331118,
+      "view_count": 334405,
       "duration_minutes": 3,
       "url": "https://www.youtube.com/watch?v=gDcIGyv1BKI"
+    },
+    {
+      "video_id": "7GZkLqD6qJg",
+      "title": "Astra-6.3, Model 7, and Hyper-Acceleration",
+      "channel_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
+      "channel_title": "AI Explained",
+      "source_type": "AI-focused channel",
+      "published_at": "2026-12-17T18:39:07Z",
+      "view_count": 328709,
+      "duration_minutes": 42,
+      "url": "https://www.youtube.com/watch?v=7GZkLqD6qJg"
     }
   ]
 }

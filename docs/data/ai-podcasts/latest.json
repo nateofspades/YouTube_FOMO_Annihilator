@@ -1,7 +1,7 @@
 {
   "slug": "ai-podcasts",
   "title": "AI podcasts",
-  "generated_at": "2026-12-20T14:54:56.148833Z",
+  "generated_at": "2026-12-21T18:17:23.710125Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,14 +11,14 @@
       "handle": "UCJIfeSCssxSC_Dhc5s7woww",
       "source_type": "AI podcast",
       "channel_id": "UCJIfeSCssxSC_Dhc5s7woww",
-      "recent_video_count": 0
+      "recent_video_count": 5
     },
     {
       "name": "Dwarkesh Patel",
       "handle": "UCXl4i9dYBrFOabk0xGmbkRA",
       "source_type": "AI podcast",
       "channel_id": "UCXl4i9dYBrFOabk0xGmbkRA",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "Latent Space",
@@ -32,7 +32,7 @@
       "handle": "UCjNRVMBVI30Sak_p6HRWhIA",
       "source_type": "AI podcast",
       "channel_id": "UCjNRVMBVI30Sak_p6HRWhIA",
-      "recent_video_count": 5
+      "recent_video_count": 6
     },
     {
       "name": "No Priors",
@@ -67,7 +67,7 @@
       "handle": "UCdHpbfqjELZmhqY3k0ELGcQ",
       "source_type": "AI podcast",
       "channel_id": "UCdHpbfqjELZmhqY3k0ELGcQ",
-      "recent_video_count": 9
+      "recent_video_count": 10
     },
     {
       "name": "The Gradient",
@@ -116,14 +116,14 @@
       "handle": "UCMLtBahI5DMrt0NPvDSoIRQ",
       "source_type": "AI podcast",
       "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "recent_video_count": 6
+      "recent_video_count": 10
     },
     {
       "name": "Eye on AI",
       "handle": "UC-o9u9QL4zXzBwjvT1gmzNg",
       "source_type": "AI podcast",
       "channel_id": "UC-o9u9QL4zXzBwjvT1gmzNg",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "AI For Humans",
@@ -165,7 +165,7 @@
       "handle": "UCaKiCexVhZ459j9sZ2e7XdQ",
       "source_type": "AI podcast",
       "channel_id": "UCaKiCexVhZ459j9sZ2e7XdQ",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "Data Skeptic",
@@ -179,7 +179,7 @@
       "handle": "UCMbtqTGdSsxYYhhTpV4lSTQ",
       "source_type": "AI podcast",
       "channel_id": "UCMbtqTGdSsxYYhhTpV4lSTQ",
-      "recent_video_count": 9
+      "recent_video_count": 8
     },
     {
       "name": "How I AI",
@@ -235,14 +235,14 @@
       "handle": "UCYRwJnCWfBqFHEHrgc18FFw",
       "source_type": "AI podcast",
       "channel_id": "UCYRwJnCWfBqFHEHrgc18FFw",
-      "recent_video_count": 12
+      "recent_video_count": 13
     },
     {
       "name": "The Vergecast",
       "handle": "UCVHdvAX5-R8y5l9xp6nroBQ",
       "source_type": "AI podcast",
       "channel_id": "UCVHdvAX5-R8y5l9xp6nroBQ",
-      "recent_video_count": 7
+      "recent_video_count": 9
     },
     {
       "name": "AXRP",
@@ -256,7 +256,7 @@
       "handle": "UCXi7Hg2nSB40ujzM2CMtF-Q",
       "source_type": "AI podcast",
       "channel_id": "UCXi7Hg2nSB40ujzM2CMtF-Q",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "Gradient Dissent",
@@ -298,7 +298,7 @@
       "playlist_id": "PLISstAySqk7KNRW1vfsjTqJnm4lXXBgPe",
       "source_type": "AI podcast",
       "channel_id": "UCg3pI4p6OKSFrDVZcwRIx8A",
-      "recent_video_count": 1
+      "recent_video_count": 3
     },
     {
       "name": "The AI Fix",
@@ -343,7 +343,7 @@
       "recent_video_count": 4
     }
   ],
-  "candidate_count": 146,
+  "candidate_count": 160,
   "results": [
     {
       "video_id": "YgsgyhA4LpU",
@@ -352,7 +352,7 @@
       "channel_title": "Decoder with Nilay Patel",
       "source_type": "AI podcast",
       "published_at": "2026-12-17T14:00:37Z",
-      "view_count": 284293,
+      "view_count": 359547,
       "duration_minutes": 66,
       "url": "https://www.youtube.com/watch?v=YgsgyhA4LpU"
     },
@@ -363,20 +363,9 @@
       "channel_title": "Google DeepMind",
       "source_type": "AI podcast",
       "published_at": "2026-12-17T18:00:28Z",
-      "view_count": 156077,
+      "view_count": 193928,
       "duration_minutes": 30,
       "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0"
-    },
-    {
-      "video_id": "07CPHWmm988",
-      "title": "AI Labs Will Stop Releasing Their Best Models",
-      "channel_id": "UCXl4i9dYBrFOabk0xGmbkRA",
-      "channel_title": "Dwarkesh Patel",
-      "source_type": "AI podcast",
-      "published_at": "2026-12-15T20:15:11Z",
-      "view_count": 125579,
-      "duration_minutes": 2,
-      "url": "https://www.youtube.com/watch?v=07CPHWmm988"
     },
     {
       "video_id": "ASQOSHacnS8",
@@ -385,9 +374,20 @@
       "channel_title": "The Pragmatic Engineer",
       "source_type": "AI podcast",
       "published_at": "2026-12-16T16:56:31Z",
-      "view_count": 99919,
+      "view_count": 133989,
       "duration_minutes": 84,
       "url": "https://www.youtube.com/watch?v=ASQOSHacnS8"
+    },
+    {
+      "video_id": "07CPHWmm988",
+      "title": "AI Labs Will Stop Releasing Their Best Models",
+      "channel_id": "UCXl4i9dYBrFOabk0xGmbkRA",
+      "channel_title": "Dwarkesh Patel",
+      "source_type": "AI podcast",
+      "published_at": "2026-12-15T20:15:11Z",
+      "view_count": 131792,
+      "duration_minutes": 2,
+      "url": "https://www.youtube.com/watch?v=07CPHWmm988"
     },
     {
       "video_id": "GYrXuzZLoP4",
@@ -396,7 +396,7 @@
       "channel_title": "a16z",
       "source_type": "AI podcast",
       "published_at": "2026-12-16T14:55:08Z",
-      "view_count": 87407,
+      "view_count": 95082,
       "duration_minutes": 24,
       "url": "https://www.youtube.com/watch?v=GYrXuzZLoP4"
     },
@@ -407,7 +407,7 @@
       "channel_title": "80,000 Hours",
       "source_type": "AI podcast",
       "published_at": "2026-12-16T17:50:38Z",
-      "view_count": 72277,
+      "view_count": 86052,
       "duration_minutes": 16,
       "url": "https://www.youtube.com/watch?v=S-wANWKwqa0"
     },
@@ -418,7 +418,7 @@
       "channel_title": "Cheeky Pint",
       "source_type": "AI podcast",
       "published_at": "2026-12-19T19:00:14Z",
-      "view_count": 35940,
+      "view_count": 73575,
       "duration_minutes": 2,
       "url": "https://www.youtube.com/watch?v=_-22Vx8VCGo"
     },
@@ -429,9 +429,20 @@
       "channel_title": "No Priors: AI, Machine Learning, Tech, & Startups",
       "source_type": "AI podcast",
       "published_at": "2026-12-17T11:00:15Z",
-      "view_count": 28114,
+      "view_count": 35555,
       "duration_minutes": 28,
       "url": "https://www.youtube.com/watch?v=mWmSEsssR9Y"
+    },
+    {
+      "video_id": "zNsBKF2HLs8",
+      "title": "Anthropic engineers are AGI-pilled | Lex Fridman",
+      "channel_id": "UCJIfeSCssxSC_Dhc5s7woww",
+      "channel_title": "Lex Clips",
+      "source_type": "AI podcast",
+      "published_at": "2026-12-21T05:46:59Z",
+      "view_count": 19339,
+      "duration_minutes": 2,
+      "url": "https://www.youtube.com/watch?v=zNsBKF2HLs8"
     },
     {
       "video_id": "knmrVgwz4io",
@@ -440,20 +451,9 @@
       "channel_title": "Machine Gods",
       "source_type": "AI podcast",
       "published_at": "2026-12-16T12:00:00Z",
-      "view_count": 15095,
+      "view_count": 15896,
       "duration_minutes": 54,
       "url": "https://www.youtube.com/watch?v=knmrVgwz4io"
-    },
-    {
-      "video_id": "6pXrp2Kvqsw",
-      "title": "How OpenAI Astra 6.3 Changes AI Building",
-      "channel_id": "UCKelCK4ZaO6HeEI1KQjqzWA",
-      "channel_title": "The AI Daily Brief: Artificial Intelligence News",
-      "source_type": "AI podcast",
-      "published_at": "2026-12-15T19:00:09Z",
-      "view_count": 14438,
-      "duration_minutes": 28,
-      "url": "https://www.youtube.com/watch?v=6pXrp2Kvqsw"
     }
   ]
 }

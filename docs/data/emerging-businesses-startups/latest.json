@@ -1,7 +1,7 @@
 {
   "slug": "emerging-businesses-startups",
   "title": "Emerging businesses and startups",
-  "generated_at": "2026-12-20T14:54:56.148833Z",
+  "generated_at": "2026-12-21T18:17:23.710125Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -46,7 +46,7 @@
       "handle": "@LennysPodcast",
       "source_type": "Independent creator",
       "channel_id": "UC6t1O76G0jYXOAoYCm153dA",
-      "recent_video_count": 5
+      "recent_video_count": 7
     },
     {
       "name": "20VC",
@@ -74,7 +74,7 @@
       "handle": "@myfirstmillionpod",
       "source_type": "Independent creator",
       "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
-      "recent_video_count": 8
+      "recent_video_count": 11
     },
     {
       "name": "MicroConf",
@@ -109,7 +109,7 @@
       "handle": "@Antlerglobal",
       "source_type": "Venture capital",
       "channel_id": "UCNZ4UuDLoboBZimPDKq-0PA",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "Khosla Ventures",
@@ -144,7 +144,7 @@
       "handle": "@DavidSenra",
       "source_type": "Independent creator",
       "channel_id": "UCy2FPslt0LLPsIV0iukvHpQ",
-      "recent_video_count": 8
+      "recent_video_count": 11
     },
     {
       "name": "Starter Story",
@@ -158,7 +158,7 @@
       "handle": "UCPjNBjflYl0-HQtUvOx0Ibw",
       "source_type": "Additional curated source",
       "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
-      "recent_video_count": 11
+      "recent_video_count": 10
     },
     {
       "name": "TBPN",
@@ -193,7 +193,7 @@
       "handle": "UCH5_L3ytGbBziX0CLuYdQ1Q",
       "source_type": "Additional curated source",
       "channel_id": "UCH5_L3ytGbBziX0CLuYdQ1Q",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "Bloomberg Technology",
@@ -228,28 +228,28 @@
       "handle": "UClebMzrpRNTWVfZXw2jfsSw",
       "source_type": "Additional curated source",
       "channel_id": "UClebMzrpRNTWVfZXw2jfsSw",
-      "recent_video_count": 20
+      "recent_video_count": 21
     },
     {
       "name": "500 Global",
       "handle": "UCsFOY-wGT9IOC4Okrq6UBfA",
       "source_type": "Additional curated source",
       "channel_id": "UCsFOY-wGT9IOC4Okrq6UBfA",
-      "recent_video_count": 0
+      "recent_video_count": 12
     },
     {
       "name": "First Round Capital",
       "handle": "UC_oji6l_-xwhmZqCxRGuAXw",
       "source_type": "Additional curated source",
       "channel_id": "UC_oji6l_-xwhmZqCxRGuAXw",
-      "recent_video_count": 3
+      "recent_video_count": 1
     },
     {
       "name": "Lightspeed Venture Partners",
       "handle": "UCwBTFE_6Bsb_EtmXlW2aTlg",
       "source_type": "Additional curated source",
       "channel_id": "UCwBTFE_6Bsb_EtmXlW2aTlg",
-      "recent_video_count": 7
+      "recent_video_count": 5
     },
     {
       "name": "General Catalyst",
@@ -305,14 +305,14 @@
       "handle": "UCJ4E393uI8mWRlSqgoeUKKw",
       "source_type": "Additional curated source",
       "channel_id": "UCJ4E393uI8mWRlSqgoeUKKw",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "Rob Walling",
       "handle": "UCHoBKQDRkJcOY2BO47q5Ruw",
       "source_type": "Additional curated source",
       "channel_id": "UCHoBKQDRkJcOY2BO47q5Ruw",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "TK Kader",
@@ -347,10 +347,10 @@
       "handle": "UC5fI3kxC-ewZ6ZXEYgznM7g",
       "source_type": "Additional curated source",
       "channel_id": "UC5fI3kxC-ewZ6ZXEYgznM7g",
-      "recent_video_count": 6
+      "recent_video_count": 4
     }
   ],
-  "candidate_count": 232,
+  "candidate_count": 248,
   "results": [
     {
       "video_id": "Xikq6YiDmbE",
@@ -359,7 +359,7 @@
       "channel_title": "Slidebean",
       "source_type": "Official company",
       "published_at": "2026-12-16T16:30:19Z",
-      "view_count": 285787,
+      "view_count": 320927,
       "duration_minutes": 32,
       "url": "https://www.youtube.com/watch?v=Xikq6YiDmbE"
     },
@@ -370,7 +370,7 @@
       "channel_title": "Dan Martell",
       "source_type": "Additional curated source",
       "published_at": "2026-12-16T15:00:26Z",
-      "view_count": 164530,
+      "view_count": 186802,
       "duration_minutes": 29,
       "url": "https://www.youtube.com/watch?v=pkek7RCaRfE"
     },
@@ -381,20 +381,9 @@
       "channel_title": "CNBC Make It",
       "source_type": "Additional curated source",
       "published_at": "2026-12-19T15:00:07Z",
-      "view_count": 115446,
+      "view_count": 153411,
       "duration_minutes": 6,
       "url": "https://www.youtube.com/watch?v=wEdomEGmTHo"
-    },
-    {
-      "video_id": "-TKvXpmISKE",
-      "title": "Start 1 Person AI Agency in 2027 ($100k/mo+)",
-      "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
-      "channel_title": "Greg Isenberg",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-14T18:30:27Z",
-      "view_count": 109356,
-      "duration_minutes": 70,
-      "url": "https://www.youtube.com/watch?v=-TKvXpmISKE"
     },
     {
       "video_id": "kUzw26RfbZs",
@@ -403,9 +392,20 @@
       "channel_title": "My First Million",
       "source_type": "Independent creator",
       "published_at": "2026-12-18T14:30:20Z",
-      "view_count": 103002,
+      "view_count": 137087,
       "duration_minutes": 66,
       "url": "https://www.youtube.com/watch?v=kUzw26RfbZs"
+    },
+    {
+      "video_id": "-TKvXpmISKE",
+      "title": "Start 1 Person AI Agency in 2027 ($100k/mo+)",
+      "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
+      "channel_title": "Greg Isenberg",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-14T18:30:27Z",
+      "view_count": 114723,
+      "duration_minutes": 70,
+      "url": "https://www.youtube.com/watch?v=-TKvXpmISKE"
     },
     {
       "video_id": "GYrXuzZLoP4",
@@ -414,20 +414,20 @@
       "channel_title": "a16z",
       "source_type": "Venture capital",
       "published_at": "2026-12-16T14:55:08Z",
-      "view_count": 87407,
+      "view_count": 95070,
       "duration_minutes": 24,
       "url": "https://www.youtube.com/watch?v=GYrXuzZLoP4"
     },
     {
-      "video_id": "k8-Y6mQtKB0",
-      "title": "Apple Readies Major Product Push for iPhone’s 20th Anniversary",
-      "channel_id": "UCrM7B7SL_g1edFOnmj-SDKg",
-      "channel_title": "Bloomberg Tech",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-14T18:53:48Z",
-      "view_count": 67522,
-      "duration_minutes": 3,
-      "url": "https://www.youtube.com/watch?v=k8-Y6mQtKB0"
+      "video_id": "UlNEXLwNpSA",
+      "title": "Inside the Mind of MrBeast",
+      "channel_id": "UCy2FPslt0LLPsIV0iukvHpQ",
+      "channel_title": "David Senra",
+      "source_type": "Independent creator",
+      "published_at": "2026-12-20T13:00:04Z",
+      "view_count": 71206,
+      "duration_minutes": 72,
+      "url": "https://www.youtube.com/watch?v=UlNEXLwNpSA"
     },
     {
       "video_id": "prbLCtQIYio",
@@ -436,9 +436,20 @@
       "channel_title": "Codie Sanchez",
       "source_type": "Additional curated source",
       "published_at": "2026-12-15T18:00:12Z",
-      "view_count": 66824,
+      "view_count": 69420,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=prbLCtQIYio"
+    },
+    {
+      "video_id": "k8-Y6mQtKB0",
+      "title": "Apple Readies Major Product Push for iPhone’s 20th Anniversary",
+      "channel_id": "UCrM7B7SL_g1edFOnmj-SDKg",
+      "channel_title": "Bloomberg Tech",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-14T18:53:48Z",
+      "view_count": 67716,
+      "duration_minutes": 3,
+      "url": "https://www.youtube.com/watch?v=k8-Y6mQtKB0"
     },
     {
       "video_id": "Yk6K9hBuvbE",
@@ -447,20 +458,9 @@
       "channel_title": "Lightspeed",
       "source_type": "Additional curated source",
       "published_at": "2026-12-16T14:45:36Z",
-      "view_count": 59928,
+      "view_count": 62741,
       "duration_minutes": 46,
       "url": "https://www.youtube.com/watch?v=Yk6K9hBuvbE"
-    },
-    {
-      "video_id": "E79gCAIYC0E",
-      "title": "I Built a $1.8M SaaS: Here's My Exact Playbook",
-      "channel_id": "UChhw6DlKKTQ9mYSpTfXUYqA",
-      "channel_title": "Starter Story",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-16T18:00:14Z",
-      "view_count": 39504,
-      "duration_minutes": 13,
-      "url": "https://www.youtube.com/watch?v=E79gCAIYC0E"
     }
   ]
 }

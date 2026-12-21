@@ -1,7 +1,7 @@
 {
   "slug": "science-future-technology",
   "title": "Science and future technology",
-  "generated_at": "2026-12-20T14:54:56.148833Z",
+  "generated_at": "2026-12-21T18:17:23.710125Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -60,7 +60,7 @@
       "handle": "@hacksmith",
       "source_type": "Official company",
       "channel_id": "UCjgpFI5dU-D1-kh9H1muoxQ",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Boston Dynamics",
@@ -74,14 +74,14 @@
       "handle": "@NASA",
       "source_type": "Government",
       "channel_id": "UCLA_DiR1FfKNvjuUpBHmylQ",
-      "recent_video_count": 3
+      "recent_video_count": 5
     },
     {
       "name": "European Space Agency",
       "handle": "@EuropeanSpaceAgency",
       "source_type": "Government",
       "channel_id": "UCIBaDdAbGlFDeS33shmlD0A",
-      "recent_video_count": 7
+      "recent_video_count": 6
     },
     {
       "name": "Cleo Abram",
@@ -181,7 +181,7 @@
       "handle": "UCeiYXex_fwgYDonaTcSIk6w",
       "source_type": "Additional curated source",
       "channel_id": "UCeiYXex_fwgYDonaTcSIk6w",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "NileRed",
@@ -230,7 +230,7 @@
       "handle": "UCJ0-OtVpF0wOKEqT2Z1HEtA",
       "source_type": "Additional curated source",
       "channel_id": "UCJ0-OtVpF0wOKEqT2Z1HEtA",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "GreatScott!",
@@ -272,7 +272,7 @@
       "handle": "UC1yNl2E66ZzKApQdRuTQ4tw",
       "source_type": "Additional curated source",
       "channel_id": "UC1yNl2E66ZzKApQdRuTQ4tw",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "Anton Petrov",
@@ -314,7 +314,7 @@
       "handle": "UCYeF244yNGuFefuFKqxIAXw",
       "source_type": "Additional curated source",
       "channel_id": "UCYeF244yNGuFefuFKqxIAXw",
-      "recent_video_count": 9
+      "recent_video_count": 7
     },
     {
       "name": "New Scientist",
@@ -335,7 +335,7 @@
       "handle": "UC6uKrU_WqJ1R2HMTY3LIx5Q",
       "source_type": "Additional curated source",
       "channel_id": "UC6uKrU_WqJ1R2HMTY3LIx5Q",
-      "recent_video_count": 2
+      "recent_video_count": 4
     },
     {
       "name": "Scott Manley",
@@ -359,19 +359,8 @@
       "recent_video_count": 2
     }
   ],
-  "candidate_count": 97,
+  "candidate_count": 100,
   "results": [
-    {
-      "video_id": "dHW0eJA9cwA",
-      "title": "The Earth Is Crashing Into Something",
-      "channel_id": "UC415bOPUcGSamy543abLmRA",
-      "channel_title": "Cleo Abram",
-      "source_type": "Editorial/media",
-      "published_at": "2026-12-14T15:17:22Z",
-      "view_count": 2083075,
-      "duration_minutes": 1,
-      "url": "https://www.youtube.com/watch?v=dHW0eJA9cwA"
-    },
     {
       "video_id": "ySV9CaDPTak",
       "title": "Starship - Don't Panic",
@@ -379,7 +368,7 @@
       "channel_title": "SpaceX",
       "source_type": "Additional curated source",
       "published_at": "2026-12-19T15:01:17Z",
-      "view_count": 1611211,
+      "view_count": 2391148,
       "duration_minutes": 28,
       "url": "https://www.youtube.com/watch?v=ySV9CaDPTak"
     },
@@ -390,9 +379,20 @@
       "channel_title": "Practical Engineering",
       "source_type": "Independent creator",
       "published_at": "2026-12-15T14:00:01Z",
-      "view_count": 1319687,
+      "view_count": 1352710,
       "duration_minutes": 22,
       "url": "https://www.youtube.com/watch?v=WH4E2UaiTiQ"
+    },
+    {
+      "video_id": "GZ5yON9Bhpk",
+      "title": "Big New Announcement with Dario Amodei (EXCLUSIVE)",
+      "channel_id": "UC415bOPUcGSamy543abLmRA",
+      "channel_title": "Cleo Abram",
+      "source_type": "Editorial/media",
+      "published_at": "2026-12-17T17:09:12Z",
+      "view_count": 1271745,
+      "duration_minutes": 60,
+      "url": "https://www.youtube.com/watch?v=GZ5yON9Bhpk"
     },
     {
       "video_id": "vPKpaM4msQU",
@@ -401,9 +401,42 @@
       "channel_title": "Astrum",
       "source_type": "Additional curated source",
       "published_at": "2026-12-16T17:00:14Z",
-      "view_count": 1107721,
+      "view_count": 1206061,
       "duration_minutes": 27,
       "url": "https://www.youtube.com/watch?v=vPKpaM4msQU"
+    },
+    {
+      "video_id": "4JHyMzjx-o4",
+      "title": "[SCRUBBED] Watch Starship Flight 16 Launch and Booster Catch(?)",
+      "channel_id": "UC6uKrU_WqJ1R2HMTY3LIx5Q",
+      "channel_title": "Everyday Astronaut",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-20T21:28:22Z",
+      "view_count": 1200108,
+      "duration_minutes": 141,
+      "url": "https://www.youtube.com/watch?v=4JHyMzjx-o4"
+    },
+    {
+      "video_id": "wuKlZtYJzCA",
+      "title": "It Took 2 HELICOPTERS and 4 YEARS to make this video (U.S. Coast Guard) - Smarter Every Day 319",
+      "channel_id": "UC6107grRI4m0o2-emgoDnAA",
+      "channel_title": "SmarterEveryDay",
+      "source_type": "Independent creator",
+      "published_at": "2026-12-19T15:01:27Z",
+      "view_count": 977855,
+      "duration_minutes": 38,
+      "url": "https://www.youtube.com/watch?v=wuKlZtYJzCA"
+    },
+    {
+      "video_id": "3edb4xqo-k4",
+      "title": "Why Solar Won't Work on the Moon",
+      "channel_id": "UCR1IuLEqb6UEA_zQ81kwXfg",
+      "channel_title": "Real Engineering",
+      "source_type": "Independent creator",
+      "published_at": "2026-12-19T15:00:10Z",
+      "view_count": 803852,
+      "duration_minutes": 32,
+      "url": "https://www.youtube.com/watch?v=3edb4xqo-k4"
     },
     {
       "video_id": "sUb-LtVA0J0",
@@ -412,7 +445,7 @@
       "channel_title": "Everything Electric CARS",
       "source_type": "Editorial/media",
       "published_at": "2026-12-15T17:00:01Z",
-      "view_count": 699355,
+      "view_count": 730093,
       "duration_minutes": 49,
       "url": "https://www.youtube.com/watch?v=sUb-LtVA0J0"
     },
@@ -423,7 +456,7 @@
       "channel_title": "ColdFusion",
       "source_type": "Additional curated source",
       "published_at": "2026-12-16T16:16:22Z",
-      "view_count": 678805,
+      "view_count": 707606,
       "duration_minutes": 19,
       "url": "https://www.youtube.com/watch?v=x30_deipx-w"
     },
@@ -434,42 +467,9 @@
       "channel_title": "Anton Petrov",
       "source_type": "Additional curated source",
       "published_at": "2026-12-14T22:00:33Z",
-      "view_count": 629073,
+      "view_count": 643852,
       "duration_minutes": 16,
       "url": "https://www.youtube.com/watch?v=DMjavoNRdVI"
-    },
-    {
-      "video_id": "wuKlZtYJzCA",
-      "title": "It Took 2 HELICOPTERS and 4 YEARS to make this video (U.S. Coast Guard) - Smarter Every Day 319",
-      "channel_id": "UC6107grRI4m0o2-emgoDnAA",
-      "channel_title": "SmarterEveryDay",
-      "source_type": "Independent creator",
-      "published_at": "2026-12-19T15:01:27Z",
-      "view_count": 569757,
-      "duration_minutes": 38,
-      "url": "https://www.youtube.com/watch?v=wuKlZtYJzCA"
-    },
-    {
-      "video_id": "QazQbr7aFWo",
-      "title": "Why does everything important run on Linux?",
-      "channel_id": "UCHnyfMqiRRG1u-2MsSQLbXA",
-      "channel_title": "Veritasium",
-      "source_type": "Independent creator",
-      "published_at": "2026-12-15T14:00:07Z",
-      "view_count": 541690,
-      "duration_minutes": 1,
-      "url": "https://www.youtube.com/watch?v=QazQbr7aFWo"
-    },
-    {
-      "video_id": "kmv2qQkKdAo",
-      "title": "This Is The Beginning Of AI Civilization",
-      "channel_id": "UC1yNl2E66ZzKApQdRuTQ4tw",
-      "channel_title": "Sabine Hossenfelder",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-13T16:00:25Z",
-      "view_count": 524068,
-      "duration_minutes": 7,
-      "url": "https://www.youtube.com/watch?v=kmv2qQkKdAo"
     }
   ]
 }

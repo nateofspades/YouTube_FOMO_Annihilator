@@ -1,7 +1,7 @@
 {
   "slug": "business-podcasts",
   "title": "Business podcasts",
-  "generated_at": "2026-12-20T14:54:56.148833Z",
+  "generated_at": "2026-12-21T18:17:23.710125Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,14 +11,14 @@
       "handle": "@TheDiaryOfACEO",
       "source_type": "Business podcast",
       "channel_id": "UCGq-a57w-aPwyi3pW7XLiHw",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "My First Million",
       "handle": "@MyFirstMillionPod",
       "source_type": "Business podcast",
       "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
-      "recent_video_count": 8
+      "recent_video_count": 11
     },
     {
       "name": "Acquired",
@@ -53,7 +53,7 @@
       "handle": "@LennysPodcast",
       "source_type": "Business podcast",
       "channel_id": "UC6t1O76G0jYXOAoYCm153dA",
-      "recent_video_count": 5
+      "recent_video_count": 7
     },
     {
       "name": "Masters of Scale",
@@ -102,7 +102,7 @@
       "handle": "@TheProfGPod",
       "source_type": "Business podcast",
       "channel_id": "UC1E1SVcVyU3ntWMSQEp38Yw",
-      "recent_video_count": 11
+      "recent_video_count": 13
     },
     {
       "name": "Pivot with Kara Swisher and Scott Galloway",
@@ -130,7 +130,7 @@
       "handle": "@AlexHormozi",
       "source_type": "Business podcast",
       "channel_id": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "recent_video_count": 22
+      "recent_video_count": 21
     },
     {
       "name": "Startups for the Rest of Us",
@@ -193,7 +193,7 @@
       "handle": "UCncFI0XEvTu7k4er6BgVN9g",
       "source_type": "Business podcast",
       "channel_id": "UCncFI0XEvTu7k4er6BgVN9g",
-      "recent_video_count": 33
+      "recent_video_count": 29
     },
     {
       "name": "Smart Passive Income",
@@ -214,7 +214,7 @@
       "handle": "UC4g1niWj3_eXiBPERvatsFA",
       "source_type": "Business podcast",
       "channel_id": "UC4g1niWj3_eXiBPERvatsFA",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "The Best One Yet",
@@ -228,14 +228,14 @@
       "handle": "UCGtXqPiNV8YC0GMUzY-EUFg",
       "source_type": "Business podcast",
       "channel_id": "UCGtXqPiNV8YC0GMUzY-EUFg",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "Marketing School",
       "handle": "UCTJmkA2-u7Kyblm5_P6tKdA",
       "source_type": "Business podcast",
       "channel_id": "UCTJmkA2-u7Kyblm5_P6tKdA",
-      "recent_video_count": 13
+      "recent_video_count": 11
     },
     {
       "name": "The Colin and Samir Show",
@@ -256,7 +256,7 @@
       "playlist_id": "PLMG5w22POeeykqONbfGi00m4AqxhnzmWc",
       "source_type": "Business podcast",
       "channel_id": "UCKsP3v2JeT2hWI_HzkxWiMA",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "Impact Theory",
@@ -319,7 +319,7 @@
       "playlist_id": "PLx2VRNuTQZgbxunK7mZD3FY1IhKxCbs5b",
       "source_type": "Business podcast",
       "channel_id": "UChpWgrkJY_i7F6wwI_TOnrg",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "The SaaS Podcast",
@@ -340,7 +340,7 @@
       "playlist_id": "PLj561ehA3vjbTzFM3ToFMzjgk2eStZF4X",
       "source_type": "Business podcast",
       "channel_id": "UCzOAAJUiSO2uyu1xyxw__2Q",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "HBR IdeaCast",
@@ -353,15 +353,15 @@
   "candidate_count": 243,
   "results": [
     {
-      "video_id": "12IVOM1pccw",
-      "title": "No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston",
+      "video_id": "mdYvVIWqg_8",
+      "title": "Coach To The World's Best CEOs: Your Brain Makes You Quit Your Goals, Here's The Fix! | Joe Hudson",
       "channel_id": "UCGq-a57w-aPwyi3pW7XLiHw",
       "channel_title": "The Diary Of A CEO",
       "source_type": "Business podcast",
-      "published_at": "2026-12-14T08:00:28Z",
-      "view_count": 7211793,
-      "duration_minutes": 137,
-      "url": "https://www.youtube.com/watch?v=12IVOM1pccw"
+      "published_at": "2026-12-17T08:00:09Z",
+      "view_count": 1751659,
+      "duration_minutes": 123,
+      "url": "https://www.youtube.com/watch?v=mdYvVIWqg_8"
     },
     {
       "video_id": "t8Wlg-jqNi8",
@@ -370,20 +370,9 @@
       "channel_title": "PBD Podcast",
       "source_type": "Business podcast",
       "published_at": "2026-12-15T16:00:02Z",
-      "view_count": 976297,
+      "view_count": 1042533,
       "duration_minutes": 108,
       "url": "https://www.youtube.com/watch?v=t8Wlg-jqNi8"
-    },
-    {
-      "video_id": "tHSsOquoU5U",
-      "title": "Making Money Isn't Hard. It's Misunderstood.",
-      "channel_id": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "channel_title": "Alex Hormozi",
-      "source_type": "Business podcast",
-      "published_at": "2026-12-14T14:00:05Z",
-      "view_count": 517556,
-      "duration_minutes": 38,
-      "url": "https://www.youtube.com/watch?v=tHSsOquoU5U"
     },
     {
       "video_id": "5MY_uE3aTmk",
@@ -392,7 +381,7 @@
       "channel_title": "All-In Podcast",
       "source_type": "Business podcast",
       "published_at": "2026-12-19T00:54:45Z",
-      "view_count": 465542,
+      "view_count": 584263,
       "duration_minutes": 78,
       "url": "https://www.youtube.com/watch?v=5MY_uE3aTmk"
     },
@@ -403,20 +392,20 @@
       "channel_title": "Pivot with Kara Swisher and Scott Galloway",
       "source_type": "Business podcast",
       "published_at": "2026-12-15T14:00:29Z",
-      "view_count": 327785,
+      "view_count": 329866,
       "duration_minutes": 53,
       "url": "https://www.youtube.com/watch?v=EF4Wuafu9MQ"
     },
     {
-      "video_id": "A08lp20THL0",
-      "title": "Emergency Upload: The Government Is PURPOSELY Crashing The Stock Market! | Andrei Jikh",
+      "video_id": "T-U_YSSLRIw",
+      "title": "“I’m Constantly Broke” - How Togi Made (And Lost) $30 Million In 2026",
       "channel_id": "UCMSYZVlQmyG8_2MkIKzg0kw",
       "channel_title": "The Iced Coffee Hour",
       "source_type": "Business podcast",
-      "published_at": "2026-12-13T17:00:05Z",
-      "view_count": 278156,
-      "duration_minutes": 125,
-      "url": "https://www.youtube.com/watch?v=A08lp20THL0"
+      "published_at": "2026-12-20T17:00:29Z",
+      "view_count": 265528,
+      "duration_minutes": 150,
+      "url": "https://www.youtube.com/watch?v=T-U_YSSLRIw"
     },
     {
       "video_id": "LDhw3awWbQw",
@@ -425,9 +414,31 @@
       "channel_title": "The Prof G Pod – Scott Galloway",
       "source_type": "Business podcast",
       "published_at": "2026-12-16T12:00:11Z",
-      "view_count": 148949,
+      "view_count": 153408,
       "duration_minutes": 30,
       "url": "https://www.youtube.com/watch?v=LDhw3awWbQw"
+    },
+    {
+      "video_id": "D_Np8NOkkXA",
+      "title": "How to Get So Rich in 2027 That It Feels ILLEGAL",
+      "channel_id": "UCUyDOdBWhC1MCxEjC46d-zw",
+      "channel_title": "Alex Hormozi",
+      "source_type": "Business podcast",
+      "published_at": "2026-12-20T15:04:26Z",
+      "view_count": 149485,
+      "duration_minutes": 24,
+      "url": "https://www.youtube.com/watch?v=D_Np8NOkkXA"
+    },
+    {
+      "video_id": "kUzw26RfbZs",
+      "title": "I just made $55M cash. Here’s what I’m doing with it.",
+      "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
+      "channel_title": "My First Million",
+      "source_type": "Business podcast",
+      "published_at": "2026-12-18T14:30:20Z",
+      "view_count": 137145,
+      "duration_minutes": 66,
+      "url": "https://www.youtube.com/watch?v=kUzw26RfbZs"
     },
     {
       "video_id": "N7Nb4sI-64Y",
@@ -436,7 +447,7 @@
       "channel_title": "Tom Bilyeu",
       "source_type": "Business podcast",
       "published_at": "2026-12-15T14:00:04Z",
-      "view_count": 117831,
+      "view_count": 122152,
       "duration_minutes": 80,
       "url": "https://www.youtube.com/watch?v=N7Nb4sI-64Y"
     },
@@ -447,20 +458,9 @@
       "channel_title": "Greg Isenberg",
       "source_type": "Business podcast",
       "published_at": "2026-12-14T18:30:27Z",
-      "view_count": 109356,
+      "view_count": 114728,
       "duration_minutes": 70,
       "url": "https://www.youtube.com/watch?v=-TKvXpmISKE"
-    },
-    {
-      "video_id": "kUzw26RfbZs",
-      "title": "I just made $55M cash. Here’s what I’m doing with it.",
-      "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
-      "channel_title": "My First Million",
-      "source_type": "Business podcast",
-      "published_at": "2026-12-18T14:30:20Z",
-      "view_count": 103086,
-      "duration_minutes": 66,
-      "url": "https://www.youtube.com/watch?v=kUzw26RfbZs"
     }
   ]
 }
