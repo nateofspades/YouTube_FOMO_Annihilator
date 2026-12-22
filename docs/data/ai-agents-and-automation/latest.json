@@ -1,7 +1,7 @@
 {
   "slug": "ai-agents-and-automation",
   "title": "AI agents and automation",
-  "generated_at": "2026-12-21T18:17:23.710125Z",
+  "generated_at": "2026-12-22T16:16:02.159986Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -25,7 +25,7 @@
       "handle": "@matthew_berman",
       "source_type": "AI agent and automation",
       "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "recent_video_count": 16
+      "recent_video_count": 15
     },
     {
       "name": "Cole Medin",
@@ -53,14 +53,14 @@
       "handle": "@krishnaik06",
       "source_type": "AI agent and automation",
       "channel_id": "UCNU_lfiiWBdtULKOw6X0Dig",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "AI Code King",
       "handle": "@AICodeKing",
       "source_type": "AI agent and automation",
       "channel_id": "UC0m81bQuthaQZmFbXEY9QSw",
-      "recent_video_count": 8
+      "recent_video_count": 7
     },
     {
       "name": "IndyDevDan",
@@ -74,21 +74,21 @@
       "handle": "@1littlecoder",
       "source_type": "AI agent and automation",
       "channel_id": "UCpV_X0VrL8-jg3t6wYGS-1g",
-      "recent_video_count": 6
+      "recent_video_count": 7
     },
     {
       "name": "Fireship",
       "handle": "@Fireship",
       "source_type": "AI agent and automation",
       "channel_id": "UCsBjURrPoezykLs9EqgamOA",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "Tech With Tim",
       "handle": "@TechWithTim",
       "source_type": "AI agent and automation",
       "channel_id": "UC4JX40jDee_tINbkjycV4Sg",
-      "recent_video_count": 13
+      "recent_video_count": 10
     },
     {
       "name": "NetworkChuck",
@@ -109,7 +109,7 @@
       "handle": "@howiaipodcast",
       "source_type": "AI agent and automation",
       "channel_id": "UCRYY7IEbkHLH_ScJCu9eWDQ",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "IBM Technology",
@@ -165,7 +165,7 @@
       "handle": "UCMcoud_ZW7cfxeIugBflSBw",
       "source_type": "AI agent and automation",
       "channel_id": "UCMcoud_ZW7cfxeIugBflSBw",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "Sam Witteveen",
@@ -186,7 +186,7 @@
       "handle": "UCiHVTkJtWSdc9N3h0nUGWLg",
       "source_type": "AI agent and automation",
       "channel_id": "UCiHVTkJtWSdc9N3h0nUGWLg",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "Make",
@@ -200,14 +200,14 @@
       "handle": "UCEvsxF4Z12vwpwDUaU02yiA",
       "source_type": "AI agent and automation",
       "channel_id": "UCEvsxF4Z12vwpwDUaU02yiA",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "LangChain",
       "handle": "UCC-lyoTfSrcJzA1ab3APAgw",
       "source_type": "AI agent and automation",
       "channel_id": "UCC-lyoTfSrcJzA1ab3APAgw",
-      "recent_video_count": 6
+      "recent_video_count": 4
     },
     {
       "name": "LlamaIndex",
@@ -235,7 +235,7 @@
       "handle": "UCXZCJLdBC09xxGZ6gcdrc6A",
       "source_type": "AI agent and automation",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "recent_video_count": 47
+      "recent_video_count": 44
     },
     {
       "name": "Anthropic",
@@ -249,7 +249,7 @@
       "handle": "UC6YYHJzM6PhZ2Yey9BQiUaw",
       "source_type": "AI agent and automation",
       "channel_id": "UC6YYHJzM6PhZ2Yey9BQiUaw",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Replit",
@@ -270,21 +270,21 @@
       "handle": "UCLq8gNoee7oXM7MvTdjyQvA",
       "source_type": "AI agent and automation",
       "channel_id": "UCLq8gNoee7oXM7MvTdjyQvA",
-      "recent_video_count": 0
+      "recent_video_count": 21
     },
     {
       "name": "Lovable",
       "handle": "UCds72zs2EzQRmhqbLLCmD4A",
       "source_type": "AI agent and automation",
       "channel_id": "UCds72zs2EzQRmhqbLLCmD4A",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "Simon Willison",
       "handle": "UCPzGwk1N5ea7sV3S2c2x1kg",
       "source_type": "AI agent and automation",
       "channel_id": "UCPzGwk1N5ea7sV3S2c2x1kg",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "Matt Pocock",
@@ -305,7 +305,7 @@
       "handle": "UCxVxcTULO9cFU6SB9qVaisQ",
       "source_type": "AI agent and automation",
       "channel_id": "UCxVxcTULO9cFU6SB9qVaisQ",
-      "recent_video_count": 13
+      "recent_video_count": 14
     },
     {
       "name": "AI Foundations",
@@ -326,7 +326,7 @@
       "handle": "UCLKPca3kwwd-B59HNr-_lvA",
       "source_type": "AI agent and automation",
       "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
-      "recent_video_count": 6
+      "recent_video_count": 4
     },
     {
       "name": "Sabrina Ramonov",
@@ -354,10 +354,10 @@
       "handle": "UCDq7SjbgRKty5TgGafW8Clg",
       "source_type": "AI agent and automation",
       "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
-      "recent_video_count": 6
+      "recent_video_count": 5
     }
   ],
-  "candidate_count": 253,
+  "candidate_count": 262,
   "results": [
     {
       "video_id": "2esNdX4-djY",
@@ -366,7 +366,7 @@
       "channel_title": "IBM Technology",
       "source_type": "AI agent and automation",
       "published_at": "2026-12-21T12:00:04Z",
-      "view_count": 62970,
+      "view_count": 293241,
       "duration_minutes": 18,
       "url": "https://www.youtube.com/watch?v=2esNdX4-djY"
     },
@@ -377,20 +377,9 @@
       "channel_title": "Nate Herk | AI Automation",
       "source_type": "AI agent and automation",
       "published_at": "2026-12-17T14:09:58Z",
-      "view_count": 59624,
+      "view_count": 61041,
       "duration_minutes": 12,
       "url": "https://www.youtube.com/watch?v=0GFJIq8QNbY"
-    },
-    {
-      "video_id": "3RYwYFE9U_I",
-      "title": "How Baku Lets AI Agents Use Blender Without a Screen",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_title": "Matthew Berman",
-      "source_type": "AI agent and automation",
-      "published_at": "2026-12-16T03:05:52Z",
-      "view_count": 40673,
-      "duration_minutes": 1,
-      "url": "https://www.youtube.com/watch?v=3RYwYFE9U_I"
     },
     {
       "video_id": "3yGFUhUpmTs",
@@ -399,31 +388,31 @@
       "channel_title": "Sabrina Ramonov 🍄",
       "source_type": "AI agent and automation",
       "published_at": "2026-12-18T15:30:29Z",
-      "view_count": 40068,
+      "view_count": 50299,
       "duration_minutes": 12,
       "url": "https://www.youtube.com/watch?v=3yGFUhUpmTs"
     },
     {
-      "video_id": "doT2Ngir3KA",
-      "title": "Why AI Agents Break in Production (And How to Make Them Unbreakable)",
-      "channel_id": "UCMwVTLZIRRUyyVrkjDpn4pA",
-      "channel_title": "Cole Medin",
+      "video_id": "3RYwYFE9U_I",
+      "title": "How Baku Lets AI Agents Use Blender Without a Screen",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_title": "Matthew Berman",
       "source_type": "AI agent and automation",
-      "published_at": "2026-12-15T22:23:26Z",
-      "view_count": 9818,
-      "duration_minutes": 42,
-      "url": "https://www.youtube.com/watch?v=doT2Ngir3KA"
+      "published_at": "2026-12-16T03:05:52Z",
+      "view_count": 41038,
+      "duration_minutes": 1,
+      "url": "https://www.youtube.com/watch?v=3RYwYFE9U_I"
     },
     {
-      "video_id": "X6fW8JAmDK0",
-      "title": "I Gave My AI Agent a Job. Now I Can Text It.",
-      "channel_id": "UCMcoud_ZW7cfxeIugBflSBw",
-      "channel_title": "Riley Brown",
+      "video_id": "JUw0z5xuh14",
+      "title": "Most Valuable Skill of 2027: Using GitHub + AI Agents",
+      "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
+      "channel_title": "Greg Isenberg",
       "source_type": "AI agent and automation",
-      "published_at": "2026-12-14T22:40:48Z",
-      "view_count": 5860,
-      "duration_minutes": 2,
-      "url": "https://www.youtube.com/watch?v=X6fW8JAmDK0"
+      "published_at": "2026-12-21T21:21:04Z",
+      "view_count": 37277,
+      "duration_minutes": 36,
+      "url": "https://www.youtube.com/watch?v=JUw0z5xuh14"
     },
     {
       "video_id": "OtkDzC2Qurc",
@@ -432,9 +421,20 @@
       "channel_title": "AICodeKing",
       "source_type": "AI agent and automation",
       "published_at": "2026-12-21T09:15:36Z",
-      "view_count": 5242,
+      "view_count": 10104,
       "duration_minutes": 12,
       "url": "https://www.youtube.com/watch?v=OtkDzC2Qurc"
+    },
+    {
+      "video_id": "doT2Ngir3KA",
+      "title": "Why AI Agents Break in Production (And How to Make Them Unbreakable)",
+      "channel_id": "UCMwVTLZIRRUyyVrkjDpn4pA",
+      "channel_title": "Cole Medin",
+      "source_type": "AI agent and automation",
+      "published_at": "2026-12-15T22:23:26Z",
+      "view_count": 9903,
+      "duration_minutes": 42,
+      "url": "https://www.youtube.com/watch?v=doT2Ngir3KA"
     },
     {
       "video_id": "lAZ_RkcjjMw",
@@ -443,7 +443,7 @@
       "channel_title": "Tech With Tim",
       "source_type": "AI agent and automation",
       "published_at": "2026-12-16T12:19:44Z",
-      "view_count": 4743,
+      "view_count": 4856,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=lAZ_RkcjjMw"
     },
@@ -454,20 +454,20 @@
       "channel_title": "LangChain",
       "source_type": "AI agent and automation",
       "published_at": "2026-12-17T15:00:01Z",
-      "view_count": 3257,
+      "view_count": 3443,
       "duration_minutes": 69,
       "url": "https://www.youtube.com/watch?v=e5QtW7PJ9cY"
     },
     {
-      "video_id": "v4Ze_BUV9xw",
-      "title": "ChatGPT's Skydive vs Computer Use",
-      "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
-      "channel_title": "Greg Isenberg",
+      "video_id": "oUIA5GIRiKM",
+      "title": "Do AI agents make engineers more like managers? #podcast",
+      "channel_id": "UCLq8gNoee7oXM7MvTdjyQvA",
+      "channel_title": "Vercel",
       "source_type": "AI agent and automation",
-      "published_at": "2026-12-18T03:00:01Z",
-      "view_count": 1758,
+      "published_at": "2026-12-22T03:30:02Z",
+      "view_count": 1292,
       "duration_minutes": 1,
-      "url": "https://www.youtube.com/watch?v=v4Ze_BUV9xw"
+      "url": "https://www.youtube.com/watch?v=oUIA5GIRiKM"
     }
   ]
 }
