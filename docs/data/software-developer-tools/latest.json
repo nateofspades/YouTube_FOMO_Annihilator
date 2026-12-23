@@ -1,7 +1,7 @@
 {
   "slug": "software-developer-tools",
   "title": "Software and developer tools",
-  "generated_at": "2026-12-22T16:16:02.159986Z",
+  "generated_at": "2026-12-23T16:03:18.717490Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,7 +11,7 @@
       "handle": "@GitHub",
       "source_type": "Official company",
       "channel_id": "UC7c3Kb6jYCRj4JOHHZTxKsQ",
-      "recent_video_count": 9
+      "recent_video_count": 8
     },
     {
       "name": "Google for Developers",
@@ -25,21 +25,21 @@
       "handle": "@MicrosoftDeveloper",
       "source_type": "Official company",
       "channel_id": "UCsMica-v34Irf9KVTh6xx-g",
-      "recent_video_count": 7
+      "recent_video_count": 5
     },
     {
       "name": "AWS Developers",
       "handle": "@awsdevelopers",
       "source_type": "Official company",
       "channel_id": "UCT-nPlVzJI-ccQXlxjSvJmw",
-      "recent_video_count": 3
+      "recent_video_count": 1
     },
     {
       "name": "Google Cloud Tech",
       "handle": "@googlecloudtech",
       "source_type": "Official company",
       "channel_id": "UCJS9pqu9BzkAMNTmzNMNhvg",
-      "recent_video_count": 20
+      "recent_video_count": 16
     },
     {
       "name": "Cloudflare",
@@ -53,14 +53,14 @@
       "handle": "dockerrun",
       "source_type": "Official company",
       "channel_id": "UC76AVf2JkrwjxNKMuPpscHQ",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "CNCF",
       "handle": "@cncf",
       "source_type": "Research institution",
       "channel_id": "UCvqbFHwN-nwalWPjPUKpvTA",
-      "recent_video_count": 14
+      "recent_video_count": 8
     },
     {
       "name": "GitLab",
@@ -74,21 +74,21 @@
       "handle": "@JetBrainsTV",
       "source_type": "Official company",
       "channel_id": "UCGp4UBwpTNegd_4nCpuBcow",
-      "recent_video_count": 15
+      "recent_video_count": 12
     },
     {
       "name": "Fireship",
       "handle": "@Fireship",
       "source_type": "Independent creator",
       "channel_id": "UCsBjURrPoezykLs9EqgamOA",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "freeCodeCamp.org",
       "handle": "@freecodecamp",
       "source_type": "Research institution",
       "channel_id": "UC8butISFwT-Wl7EV0hUK0BQ",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Traversy Media",
@@ -139,7 +139,7 @@
       "handle": "@ByteByteGo",
       "source_type": "Independent creator",
       "channel_id": "UCZgt6AzoyjslHTC9dz0UoTw",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "Laravel",
@@ -160,7 +160,7 @@
       "handle": "UCW5YeuERMmlnqo4oq8vwUpg",
       "source_type": "Additional curated source",
       "channel_id": "UCW5YeuERMmlnqo4oq8vwUpg",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "Academind",
@@ -174,7 +174,7 @@
       "handle": "UCJZv4d5rbIKd4QHMPkcABCw",
       "source_type": "Additional curated source",
       "channel_id": "UCJZv4d5rbIKd4QHMPkcABCw",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "The Coding Train",
@@ -335,7 +335,7 @@
       "handle": "UC9-y-6csu5WGm29I7JiwpnA",
       "source_type": "Additional curated source",
       "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
-      "recent_video_count": 9
+      "recent_video_count": 8
     },
     {
       "name": "Low Level Learning",
@@ -349,7 +349,7 @@
       "handle": "UCyU5wkjgQYGRB0hIHMwm2Sg",
       "source_type": "Additional curated source",
       "channel_id": "UCyU5wkjgQYGRB0hIHMwm2Sg",
-      "recent_video_count": 9
+      "recent_video_count": 8
     },
     {
       "name": "Supabase",
@@ -359,7 +359,7 @@
       "recent_video_count": 1
     }
   ],
-  "candidate_count": 151,
+  "candidate_count": 131,
   "results": [
     {
       "video_id": "I0wufgGa6VI",
@@ -368,7 +368,7 @@
       "channel_title": "Fireship",
       "source_type": "Independent creator",
       "published_at": "2026-12-18T17:06:49Z",
-      "view_count": 2009453,
+      "view_count": 2178370,
       "duration_minutes": 6,
       "url": "https://www.youtube.com/watch?v=I0wufgGa6VI"
     },
@@ -379,7 +379,7 @@
       "channel_title": "Low Level",
       "source_type": "Additional curated source",
       "published_at": "2026-12-21T14:27:00Z",
-      "view_count": 392610,
+      "view_count": 459591,
       "duration_minutes": 14,
       "url": "https://www.youtube.com/watch?v=iLWl3edKKb8"
     },
@@ -390,7 +390,7 @@
       "channel_title": "Google for Developers",
       "source_type": "Official company",
       "published_at": "2026-12-16T20:02:35Z",
-      "view_count": 201407,
+      "view_count": 202674,
       "duration_minutes": 2,
       "url": "https://www.youtube.com/watch?v=fUG4HaMqnek"
     },
@@ -401,64 +401,42 @@
       "channel_title": "Computerphile",
       "source_type": "Additional curated source",
       "published_at": "2026-12-18T15:15:01Z",
-      "view_count": 161465,
+      "view_count": 165042,
       "duration_minutes": 13,
       "url": "https://www.youtube.com/watch?v=GjPUCgL7YdA"
     },
     {
-      "video_id": "Kdpm6qEBFAE",
-      "title": "Your Website Has Until March 15, 2027",
-      "channel_id": "UCmXmlB4-HJytD7wek0Uo97A",
-      "channel_title": "JavaScript Mastery",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-16T12:20:41Z",
-      "view_count": 160228,
-      "duration_minutes": 21,
-      "url": "https://www.youtube.com/watch?v=Kdpm6qEBFAE"
-    },
-    {
-      "video_id": "oUxt3qG3QvE",
-      "title": "Poteto's secret to quality AI Code",
-      "channel_id": "UCyU5wkjgQYGRB0hIHMwm2Sg",
-      "channel_title": "Syntax",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-16T12:00:17Z",
-      "view_count": 157465,
-      "duration_minutes": 29,
-      "url": "https://www.youtube.com/watch?v=oUxt3qG3QvE"
-    },
-    {
-      "video_id": "SfBbzs_2O8k",
-      "title": "The Art Of Winning as a Software Engineer",
-      "channel_id": "UC2KfmYEM4KCuA1ZurravgYw",
-      "channel_title": "Amigoscode",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-15T17:30:25Z",
-      "view_count": 87524,
-      "duration_minutes": 26,
-      "url": "https://www.youtube.com/watch?v=SfBbzs_2O8k"
-    },
-    {
-      "video_id": "rwg_FHx0fJg",
-      "title": "I'm Finally Saying Goodbye to VS Code (Hello, T3 Code)",
+      "video_id": "Baf16HEMEnk",
+      "title": "I Owe You an Explanation",
       "channel_id": "UCVhQ2NnY5Rskt6UjCUkJ_DA",
       "channel_title": "ArjanCodes",
       "source_type": "Additional curated source",
-      "published_at": "2026-12-18T16:00:35Z",
-      "view_count": 70009,
-      "duration_minutes": 13,
-      "url": "https://www.youtube.com/watch?v=rwg_FHx0fJg"
+      "published_at": "2026-12-22T16:00:04Z",
+      "view_count": 99291,
+      "duration_minutes": 9,
+      "url": "https://www.youtube.com/watch?v=Baf16HEMEnk"
     },
     {
-      "video_id": "paUPGVfRgb4",
-      "title": "What if we actually crack RSA-2048 encryption? How screwed would we really be?",
-      "channel_id": "UC8butISFwT-Wl7EV0hUK0BQ",
-      "channel_title": "freeCodeCamp.org",
-      "source_type": "Research institution",
-      "published_at": "2026-12-16T15:54:39Z",
-      "view_count": 66749,
-      "duration_minutes": 18,
-      "url": "https://www.youtube.com/watch?v=paUPGVfRgb4"
+      "video_id": "v5Uqw_HnVL4",
+      "title": "What Is Harness Engineering?",
+      "channel_id": "UCZgt6AzoyjslHTC9dz0UoTw",
+      "channel_title": "ByteByteGo",
+      "source_type": "Independent creator",
+      "published_at": "2026-12-22T16:30:30Z",
+      "view_count": 72697,
+      "duration_minutes": 5,
+      "url": "https://www.youtube.com/watch?v=v5Uqw_HnVL4"
+    },
+    {
+      "video_id": "WtKqWfXisAI",
+      "title": "\"The GitHub era of open source is over\"",
+      "channel_id": "UCGp4UBwpTNegd_4nCpuBcow",
+      "channel_title": "JetBrains",
+      "source_type": "Official company",
+      "published_at": "2026-12-21T15:00:23Z",
+      "view_count": 67859,
+      "duration_minutes": 1,
+      "url": "https://www.youtube.com/watch?v=WtKqWfXisAI"
     },
     {
       "video_id": "Q-vCfijvj2w",
@@ -467,9 +445,31 @@
       "channel_title": "Traversy Media",
       "source_type": "Independent creator",
       "published_at": "2026-12-17T16:24:32Z",
-      "view_count": 63093,
+      "view_count": 64224,
       "duration_minutes": 12,
       "url": "https://www.youtube.com/watch?v=Q-vCfijvj2w"
+    },
+    {
+      "video_id": "jqU62d1ldPs",
+      "title": "DevFest 12 hour live stream",
+      "channel_id": "UCJS9pqu9BzkAMNTmzNMNhvg",
+      "channel_title": "Google Cloud Tech",
+      "source_type": "Official company",
+      "published_at": "2026-12-16T23:30:00Z",
+      "view_count": 62311,
+      "duration_minutes": 715,
+      "url": "https://www.youtube.com/watch?v=jqU62d1ldPs"
+    },
+    {
+      "video_id": "jcRvXNxS6qw",
+      "title": "AI study plan for 2027",
+      "channel_id": "UCRPMAqdtSgd0Ipeef7iFsKw",
+      "channel_title": "Gaurav Sen",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-17T15:11:29Z",
+      "view_count": 51613,
+      "duration_minutes": 3,
+      "url": "https://www.youtube.com/watch?v=jcRvXNxS6qw"
     }
   ]
 }
