@@ -1,7 +1,7 @@
 {
   "slug": "science-future-technology",
   "title": "Science and future technology",
-  "generated_at": "2026-12-23T16:03:18.717490Z",
+  "generated_at": "2026-12-24T15:58:30.760782Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -74,7 +74,7 @@
       "handle": "@NASA",
       "source_type": "Government",
       "channel_id": "UCLA_DiR1FfKNvjuUpBHmylQ",
-      "recent_video_count": 7
+      "recent_video_count": 9
     },
     {
       "name": "European Space Agency",
@@ -95,7 +95,7 @@
       "handle": "@UndecidedTechnology",
       "source_type": "Independent creator",
       "channel_id": "UCjtUS7-SZTi6pXjUbzGHQCg",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Everything Electric",
@@ -118,7 +118,7 @@
       "handle": "@fermilab",
       "source_type": "Research institution",
       "channel_id": "UCD5B6VoXv41fJ-IW8Wrhz9A",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Applied Science",
@@ -160,14 +160,14 @@
       "handle": "UCYO_jab_esuFRV4b17AJtAw",
       "source_type": "Additional curated source",
       "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "SciShow",
       "handle": "UCZYTClx2T1of7BRZ86-8fow",
       "source_type": "Additional curated source",
       "channel_id": "UCZYTClx2T1of7BRZ86-8fow",
-      "recent_video_count": 6
+      "recent_video_count": 7
     },
     {
       "name": "minutephysics",
@@ -230,7 +230,7 @@
       "handle": "UCJ0-OtVpF0wOKEqT2Z1HEtA",
       "source_type": "Additional curated source",
       "channel_id": "UCJ0-OtVpF0wOKEqT2Z1HEtA",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "GreatScott!",
@@ -300,7 +300,7 @@
       "handle": "UCqoAEDirJPjEUFcF2FklnBA",
       "source_type": "Additional curated source",
       "channel_id": "UCqoAEDirJPjEUFcF2FklnBA",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "Fraser Cain",
@@ -314,14 +314,14 @@
       "handle": "UCYeF244yNGuFefuFKqxIAXw",
       "source_type": "Additional curated source",
       "channel_id": "UCYeF244yNGuFefuFKqxIAXw",
-      "recent_video_count": 7
+      "recent_video_count": 5
     },
     {
       "name": "New Scientist",
       "handle": "UCt5OA3LingpZBeEyPYmputQ",
       "source_type": "Additional curated source",
       "channel_id": "UCt5OA3LingpZBeEyPYmputQ",
-      "recent_video_count": 6
+      "recent_video_count": 7
     },
     {
       "name": "SpaceX",
@@ -335,14 +335,14 @@
       "handle": "UC6uKrU_WqJ1R2HMTY3LIx5Q",
       "source_type": "Additional curated source",
       "channel_id": "UC6uKrU_WqJ1R2HMTY3LIx5Q",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "Scott Manley",
       "handle": "UCxzC4EngIsMrPmbm6Nxvb-A",
       "source_type": "Additional curated source",
       "channel_id": "UCxzC4EngIsMrPmbm6Nxvb-A",
-      "recent_video_count": 5
+      "recent_video_count": 7
     },
     {
       "name": "Primal Space",
@@ -362,26 +362,26 @@
   "candidate_count": 100,
   "results": [
     {
+      "video_id": "DpK7YjT7sKg",
+      "title": "Incredible footage of Starship S43 being caught by the “Mechazilla” chopsticks!",
+      "channel_id": "UC6uKrU_WqJ1R2HMTY3LIx5Q",
+      "channel_title": "Everyday Astronaut",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-23T17:37:14Z",
+      "view_count": 4577931,
+      "duration_minutes": 1,
+      "url": "https://www.youtube.com/watch?v=DpK7YjT7sKg"
+    },
+    {
       "video_id": "ySV9CaDPTak",
       "title": "Starship - Don't Panic",
       "channel_id": "UCtI0Hodo5o5dUb67FeUjDeA",
       "channel_title": "SpaceX",
       "source_type": "Additional curated source",
       "published_at": "2026-12-19T15:01:17Z",
-      "view_count": 3088281,
+      "view_count": 3271322,
       "duration_minutes": 28,
       "url": "https://www.youtube.com/watch?v=ySV9CaDPTak"
-    },
-    {
-      "video_id": "Atc9VPrTp7Q",
-      "title": "[4K] Watch Starship Flight 16's Starship Catch!!!",
-      "channel_id": "UC6uKrU_WqJ1R2HMTY3LIx5Q",
-      "channel_title": "Everyday Astronaut",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-22T20:56:27Z",
-      "view_count": 1698449,
-      "duration_minutes": 197,
-      "url": "https://www.youtube.com/watch?v=Atc9VPrTp7Q"
     },
     {
       "video_id": "GZ5yON9Bhpk",
@@ -390,20 +390,9 @@
       "channel_title": "Cleo Abram",
       "source_type": "Editorial/media",
       "published_at": "2026-12-17T17:09:12Z",
-      "view_count": 1393488,
+      "view_count": 1428217,
       "duration_minutes": 60,
       "url": "https://www.youtube.com/watch?v=GZ5yON9Bhpk"
-    },
-    {
-      "video_id": "vPKpaM4msQU",
-      "title": "Jupiter's Moon Europa Is Nothing Like We Expected",
-      "channel_id": "UC-9b7aDP6ZN0coj9-xFnrtw",
-      "channel_title": "Astrum",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-16T17:00:14Z",
-      "view_count": 1346579,
-      "duration_minutes": 27,
-      "url": "https://www.youtube.com/watch?v=vPKpaM4msQU"
     },
     {
       "video_id": "wuKlZtYJzCA",
@@ -412,7 +401,7 @@
       "channel_title": "SmarterEveryDay",
       "source_type": "Independent creator",
       "published_at": "2026-12-19T15:01:27Z",
-      "view_count": 1254915,
+      "view_count": 1339039,
       "duration_minutes": 38,
       "url": "https://www.youtube.com/watch?v=wuKlZtYJzCA"
     },
@@ -423,31 +412,9 @@
       "channel_title": "Real Engineering",
       "source_type": "Independent creator",
       "published_at": "2026-12-19T15:00:10Z",
-      "view_count": 978216,
+      "view_count": 1020668,
       "duration_minutes": 32,
       "url": "https://www.youtube.com/watch?v=3edb4xqo-k4"
-    },
-    {
-      "video_id": "Kl-ZMbY6Px4",
-      "title": "(Super)natural Science, with Charles Liu",
-      "channel_id": "UCqoAEDirJPjEUFcF2FklnBA",
-      "channel_title": "StarTalk",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-19T16:00:16Z",
-      "view_count": 797111,
-      "duration_minutes": 47,
-      "url": "https://www.youtube.com/watch?v=Kl-ZMbY6Px4"
-    },
-    {
-      "video_id": "x30_deipx-w",
-      "title": "The Wells Fargo Banking Scandal",
-      "channel_id": "UC4QZ_LsYcvcq7qOsOhpAX4A",
-      "channel_title": "ColdFusion",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-16T16:16:22Z",
-      "view_count": 745455,
-      "duration_minutes": 19,
-      "url": "https://www.youtube.com/watch?v=x30_deipx-w"
     },
     {
       "video_id": "Pv1J7eaj8ho",
@@ -456,9 +423,31 @@
       "channel_title": "Sabine Hossenfelder",
       "source_type": "Additional curated source",
       "published_at": "2026-12-22T16:00:25Z",
-      "view_count": 687993,
+      "view_count": 869178,
       "duration_minutes": 7,
       "url": "https://www.youtube.com/watch?v=Pv1J7eaj8ho"
+    },
+    {
+      "video_id": "lCZOrZDBMM4",
+      "title": "Historic! SpaceX Bring Everything Home",
+      "channel_id": "UCxzC4EngIsMrPmbm6Nxvb-A",
+      "channel_title": "Scott Manley",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-23T06:59:57Z",
+      "view_count": 852685,
+      "duration_minutes": 23,
+      "url": "https://www.youtube.com/watch?v=lCZOrZDBMM4"
+    },
+    {
+      "video_id": "Kl-ZMbY6Px4",
+      "title": "(Super)natural Science, with Charles Liu",
+      "channel_id": "UCqoAEDirJPjEUFcF2FklnBA",
+      "channel_title": "StarTalk",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-19T16:00:16Z",
+      "view_count": 828255,
+      "duration_minutes": 47,
+      "url": "https://www.youtube.com/watch?v=Kl-ZMbY6Px4"
     },
     {
       "video_id": "i97S466yThI",
@@ -467,9 +456,20 @@
       "channel_title": "Periodic Videos",
       "source_type": "Editorial/media",
       "published_at": "2026-12-20T12:15:30Z",
-      "view_count": 659568,
+      "view_count": 721298,
       "duration_minutes": 8,
       "url": "https://www.youtube.com/watch?v=i97S466yThI"
+    },
+    {
+      "video_id": "ngjMB3Cq8tk",
+      "title": "Why does it sometimes feel impossible to wake up? - Andrew McHill",
+      "channel_id": "UCsooa4yRKGN_zEE8iknghZA",
+      "channel_title": "TED-Ed",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-22T16:01:20Z",
+      "view_count": 617680,
+      "duration_minutes": 5,
+      "url": "https://www.youtube.com/watch?v=ngjMB3Cq8tk"
     }
   ]
 }

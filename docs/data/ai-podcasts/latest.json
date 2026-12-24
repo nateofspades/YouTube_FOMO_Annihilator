@@ -1,7 +1,7 @@
 {
   "slug": "ai-podcasts",
   "title": "AI podcasts",
-  "generated_at": "2026-12-23T16:03:18.717490Z",
+  "generated_at": "2026-12-24T15:58:30.760782Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,7 +11,7 @@
       "handle": "UCJIfeSCssxSC_Dhc5s7woww",
       "source_type": "AI podcast",
       "channel_id": "UCJIfeSCssxSC_Dhc5s7woww",
-      "recent_video_count": 14
+      "recent_video_count": 18
     },
     {
       "name": "Dwarkesh Patel",
@@ -25,7 +25,7 @@
       "handle": "UCxBcwypKK-W3GHd_RZ9FZrQ",
       "source_type": "AI podcast",
       "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
-      "recent_video_count": 4
+      "recent_video_count": 2
     },
     {
       "name": "Cognitive Revolution",
@@ -39,7 +39,7 @@
       "handle": "UCSI7h9hydQ40K5MJHnCrQvw",
       "source_type": "AI podcast",
       "channel_id": "UCSI7h9hydQ40K5MJHnCrQvw",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "The TWIML AI Podcast",
@@ -53,7 +53,7 @@
       "handle": "UC9tpZnMLKv5vbZIGuIIPmNg",
       "source_type": "AI podcast",
       "channel_id": "UC9tpZnMLKv5vbZIGuIIPmNg",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "The AI Breakdown",
@@ -67,7 +67,7 @@
       "handle": "UCdHpbfqjELZmhqY3k0ELGcQ",
       "source_type": "AI podcast",
       "channel_id": "UCdHpbfqjELZmhqY3k0ELGcQ",
-      "recent_video_count": 10
+      "recent_video_count": 9
     },
     {
       "name": "The Gradient",
@@ -102,7 +102,7 @@
       "handle": "UCKelCK4ZaO6HeEI1KQjqzWA",
       "source_type": "AI podcast",
       "channel_id": "UCKelCK4ZaO6HeEI1KQjqzWA",
-      "recent_video_count": 7
+      "recent_video_count": 6
     },
     {
       "name": "Hard Fork",
@@ -144,7 +144,7 @@
       "handle": "UCG6qpjVnBTTT8wLGBygANOQ",
       "source_type": "AI podcast",
       "channel_id": "UCG6qpjVnBTTT8wLGBygANOQ",
-      "recent_video_count": 10
+      "recent_video_count": 7
     },
     {
       "name": "Interconnects",
@@ -186,7 +186,7 @@
       "handle": "UCRYY7IEbkHLH_ScJCu9eWDQ",
       "source_type": "AI podcast",
       "channel_id": "UCRYY7IEbkHLH_ScJCu9eWDQ",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "Software Engineering Daily",
@@ -214,7 +214,7 @@
       "handle": "UCXOtILmQEo3pL_1bJfUOFWw",
       "source_type": "AI podcast",
       "channel_id": "UCXOtILmQEo3pL_1bJfUOFWw",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "BG2Pod",
@@ -228,14 +228,14 @@
       "handle": "UC-DRzaGnL_vtBUpCFH5M0tg",
       "source_type": "AI podcast",
       "channel_id": "UC-DRzaGnL_vtBUpCFH5M0tg",
-      "recent_video_count": 13
+      "recent_video_count": 11
     },
     {
       "name": "Decoder with Nilay Patel",
       "handle": "UCYRwJnCWfBqFHEHrgc18FFw",
       "source_type": "AI podcast",
       "channel_id": "UCYRwJnCWfBqFHEHrgc18FFw",
-      "recent_video_count": 15
+      "recent_video_count": 16
     },
     {
       "name": "The Vergecast",
@@ -256,7 +256,7 @@
       "handle": "UCXi7Hg2nSB40ujzM2CMtF-Q",
       "source_type": "AI podcast",
       "channel_id": "UCXi7Hg2nSB40ujzM2CMtF-Q",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "Gradient Dissent",
@@ -270,14 +270,14 @@
       "playlist_id": "PLZHnYvH1qtOZ3tS6azbUnzVcGa1uTCEKe",
       "source_type": "AI podcast",
       "channel_id": "UCHuiy8bXnmK5nisYHUd1J5g",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "The Data Exchange",
       "playlist_id": "PLnTmH22EvTFTtWJRPTNzosDIDblnSg0PD",
       "source_type": "AI podcast",
       "channel_id": "UCibEcNJENpWRshGjcfMndcw",
-      "recent_video_count": 4
+      "recent_video_count": 2
     },
     {
       "name": "The Changelog",
@@ -343,19 +343,8 @@
       "recent_video_count": 4
     }
   ],
-  "candidate_count": 166,
+  "candidate_count": 158,
   "results": [
-    {
-      "video_id": "YgsgyhA4LpU",
-      "title": "AI agents look a lot like malware, says Signal’s Meredith Whittaker",
-      "channel_id": "UCYRwJnCWfBqFHEHrgc18FFw",
-      "channel_title": "Decoder with Nilay Patel",
-      "source_type": "AI podcast",
-      "published_at": "2026-12-17T14:00:37Z",
-      "view_count": 508594,
-      "duration_minutes": 66,
-      "url": "https://www.youtube.com/watch?v=YgsgyhA4LpU"
-    },
     {
       "video_id": "8dHMivj4wmA",
       "title": "100% of Claude Code is written by Claude | Anthropic Engineering Team and Lex Fridman",
@@ -363,7 +352,7 @@
       "channel_title": "Lex Clips",
       "source_type": "AI podcast",
       "published_at": "2026-12-21T13:00:12Z",
-      "view_count": 457199,
+      "view_count": 518712,
       "duration_minutes": 14,
       "url": "https://www.youtube.com/watch?v=8dHMivj4wmA"
     },
@@ -374,20 +363,9 @@
       "channel_title": "Google DeepMind",
       "source_type": "AI podcast",
       "published_at": "2026-12-17T18:00:28Z",
-      "view_count": 231854,
+      "view_count": 244896,
       "duration_minutes": 30,
       "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0"
-    },
-    {
-      "video_id": "ASQOSHacnS8",
-      "title": "Building AI agents with Angie Jones",
-      "channel_id": "UCPbwhExawYrn9xxI21TFfyw",
-      "channel_title": "The Pragmatic Engineer",
-      "source_type": "AI podcast",
-      "published_at": "2026-12-16T16:56:31Z",
-      "view_count": 154095,
-      "duration_minutes": 84,
-      "url": "https://www.youtube.com/watch?v=ASQOSHacnS8"
     },
     {
       "video_id": "_-22Vx8VCGo",
@@ -396,42 +374,31 @@
       "channel_title": "Cheeky Pint",
       "source_type": "AI podcast",
       "published_at": "2026-12-19T19:00:14Z",
-      "view_count": 112785,
+      "view_count": 124113,
       "duration_minutes": 2,
       "url": "https://www.youtube.com/watch?v=_-22Vx8VCGo"
     },
     {
-      "video_id": "CLvemZ1GMH8",
-      "title": "How One AI Lab Could Outpower Every Nation",
+      "video_id": "W28223NPm_8",
+      "title": "AI, Marketing, and the Human Touch #ad @amazonwebservices",
+      "channel_id": "UCYRwJnCWfBqFHEHrgc18FFw",
+      "channel_title": "Decoder with Nilay Patel",
+      "source_type": "AI podcast",
+      "published_at": "2026-12-21T14:18:10Z",
+      "view_count": 94971,
+      "duration_minutes": 1,
+      "url": "https://www.youtube.com/watch?v=W28223NPm_8"
+    },
+    {
+      "video_id": "lVLinQ9gveU",
+      "title": "Will Most People Lose Their Jobs to AI? - Sergey Levine",
       "channel_id": "UCXl4i9dYBrFOabk0xGmbkRA",
       "channel_title": "Dwarkesh Patel",
       "source_type": "AI podcast",
-      "published_at": "2026-12-17T01:03:16Z",
-      "view_count": 109243,
+      "published_at": "2026-12-22T21:34:06Z",
+      "view_count": 82225,
       "duration_minutes": 2,
-      "url": "https://www.youtube.com/watch?v=CLvemZ1GMH8"
-    },
-    {
-      "video_id": "S-wANWKwqa0",
-      "title": "How this year’s acceleration changes AI timelines",
-      "channel_id": "UCafjal1QYJ3rb0Y9xZk1Ezg",
-      "channel_title": "80,000 Hours",
-      "source_type": "AI podcast",
-      "published_at": "2026-12-16T17:50:38Z",
-      "view_count": 94023,
-      "duration_minutes": 16,
-      "url": "https://www.youtube.com/watch?v=S-wANWKwqa0"
-    },
-    {
-      "video_id": "mWmSEsssR9Y",
-      "title": "What's Next in AI for 2027? RSI, Biology, Robotics & Cybersecurity",
-      "channel_id": "UCSI7h9hydQ40K5MJHnCrQvw",
-      "channel_title": "No Priors: AI, Machine Learning, Tech, & Startups",
-      "source_type": "AI podcast",
-      "published_at": "2026-12-17T11:00:15Z",
-      "view_count": 42788,
-      "duration_minutes": 28,
-      "url": "https://www.youtube.com/watch?v=mWmSEsssR9Y"
+      "url": "https://www.youtube.com/watch?v=lVLinQ9gveU"
     },
     {
       "video_id": "TBuAG_EuwH4",
@@ -440,9 +407,20 @@
       "channel_title": "a16z",
       "source_type": "AI podcast",
       "published_at": "2026-12-18T15:30:34Z",
-      "view_count": 30773,
+      "view_count": 32338,
       "duration_minutes": 50,
       "url": "https://www.youtube.com/watch?v=TBuAG_EuwH4"
+    },
+    {
+      "video_id": "6JWQHpYqIsc",
+      "title": "What 7 AI Whistleblowers Told the Courts Last Week",
+      "channel_id": "UCafjal1QYJ3rb0Y9xZk1Ezg",
+      "channel_title": "80,000 Hours",
+      "source_type": "AI podcast",
+      "published_at": "2026-12-23T17:22:18Z",
+      "view_count": 25492,
+      "duration_minutes": 19,
+      "url": "https://www.youtube.com/watch?v=6JWQHpYqIsc"
     },
     {
       "video_id": "3H6XrJmxhO0",
@@ -451,9 +429,31 @@
       "channel_title": "AI For Humans",
       "source_type": "AI podcast",
       "published_at": "2026-12-18T14:45:22Z",
-      "view_count": 14394,
+      "view_count": 14816,
       "duration_minutes": 53,
       "url": "https://www.youtube.com/watch?v=3H6XrJmxhO0"
+    },
+    {
+      "video_id": "bqGK3vaXZ-Y",
+      "title": "Vector Search Isn't Enough Once AI Agents Take Action (with Ajay Nair)",
+      "channel_id": "UCMbtqTGdSsxYYhhTpV4lSTQ",
+      "channel_title": "Super Data Science: ML & AI Podcast with Jon Krohn",
+      "source_type": "AI podcast",
+      "published_at": "2026-12-18T12:00:36Z",
+      "view_count": 11831,
+      "duration_minutes": 31,
+      "url": "https://www.youtube.com/watch?v=bqGK3vaXZ-Y"
+    },
+    {
+      "video_id": "Jb9useQG_TE",
+      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
+      "channel_title": "Latent Space",
+      "source_type": "AI podcast",
+      "published_at": "2026-12-21T16:00:18Z",
+      "view_count": 9231,
+      "duration_minutes": 69,
+      "url": "https://www.youtube.com/watch?v=Jb9useQG_TE"
     }
   ]
 }
