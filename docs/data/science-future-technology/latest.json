@@ -1,7 +1,7 @@
 {
   "slug": "science-future-technology",
   "title": "Science and future technology",
-  "generated_at": "2026-12-24T15:58:30.760782Z",
+  "generated_at": "2026-12-25T16:01:44.774093Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -53,7 +53,7 @@
       "handle": "@MarkRober",
       "source_type": "Independent creator",
       "channel_id": "UCY1kMZp36IQSyNx_9h4mpCg",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Hacksmith Industries",
@@ -88,7 +88,7 @@
       "handle": "@CleoAbram",
       "source_type": "Editorial/media",
       "channel_id": "UC415bOPUcGSamy543abLmRA",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "Undecided",
@@ -146,7 +146,7 @@
       "handle": "@BranchEducation",
       "source_type": "Independent creator",
       "channel_id": "UCdp4_l1vPmpN-gDbUwhaRUQ",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "Vsauce",
@@ -167,7 +167,7 @@
       "handle": "UCZYTClx2T1of7BRZ86-8fow",
       "source_type": "Additional curated source",
       "channel_id": "UCZYTClx2T1of7BRZ86-8fow",
-      "recent_video_count": 7
+      "recent_video_count": 8
     },
     {
       "name": "minutephysics",
@@ -181,7 +181,7 @@
       "handle": "UCeiYXex_fwgYDonaTcSIk6w",
       "source_type": "Additional curated source",
       "channel_id": "UCeiYXex_fwgYDonaTcSIk6w",
-      "recent_video_count": 5
+      "recent_video_count": 6
     },
     {
       "name": "NileRed",
@@ -209,7 +209,7 @@
       "handle": "UCy0tKL1T7wFoYcxCe0xjN6Q",
       "source_type": "Additional curated source",
       "channel_id": "UCy0tKL1T7wFoYcxCe0xjN6Q",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Stuff Made Here",
@@ -258,7 +258,7 @@
       "handle": "UC1LpsuAUaKoMzzJSEt5WImw",
       "source_type": "Additional curated source",
       "channel_id": "UC1LpsuAUaKoMzzJSEt5WImw",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "ColdFusion",
@@ -272,7 +272,7 @@
       "handle": "UC1yNl2E66ZzKApQdRuTQ4tw",
       "source_type": "Additional curated source",
       "channel_id": "UC1yNl2E66ZzKApQdRuTQ4tw",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "Anton Petrov",
@@ -286,7 +286,7 @@
       "handle": "UCYNbYGl89UUowy8oXkipC-Q",
       "source_type": "Additional curated source",
       "channel_id": "UCYNbYGl89UUowy8oXkipC-Q",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "Astrum",
@@ -300,14 +300,14 @@
       "handle": "UCqoAEDirJPjEUFcF2FklnBA",
       "source_type": "Additional curated source",
       "channel_id": "UCqoAEDirJPjEUFcF2FklnBA",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "Fraser Cain",
       "handle": "UCogrSQkBJn1KF0N9I4oM7eQ",
       "source_type": "Additional curated source",
       "channel_id": "UCogrSQkBJn1KF0N9I4oM7eQ",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "The Royal Institution",
@@ -321,7 +321,7 @@
       "handle": "UCt5OA3LingpZBeEyPYmputQ",
       "source_type": "Additional curated source",
       "channel_id": "UCt5OA3LingpZBeEyPYmputQ",
-      "recent_video_count": 7
+      "recent_video_count": 6
     },
     {
       "name": "SpaceX",
@@ -342,7 +342,7 @@
       "handle": "UCxzC4EngIsMrPmbm6Nxvb-A",
       "source_type": "Additional curated source",
       "channel_id": "UCxzC4EngIsMrPmbm6Nxvb-A",
-      "recent_video_count": 7
+      "recent_video_count": 6
     },
     {
       "name": "Primal Space",
@@ -356,10 +356,10 @@
       "handle": "UCsooa4yRKGN_zEE8iknghZA",
       "source_type": "Additional curated source",
       "channel_id": "UCsooa4yRKGN_zEE8iknghZA",
-      "recent_video_count": 2
+      "recent_video_count": 1
     }
   ],
-  "candidate_count": 100,
+  "candidate_count": 98,
   "results": [
     {
       "video_id": "DpK7YjT7sKg",
@@ -368,7 +368,7 @@
       "channel_title": "Everyday Astronaut",
       "source_type": "Additional curated source",
       "published_at": "2026-12-23T17:37:14Z",
-      "view_count": 4577931,
+      "view_count": 8832612,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=DpK7YjT7sKg"
     },
@@ -379,20 +379,9 @@
       "channel_title": "SpaceX",
       "source_type": "Additional curated source",
       "published_at": "2026-12-19T15:01:17Z",
-      "view_count": 3271322,
+      "view_count": 3419815,
       "duration_minutes": 28,
       "url": "https://www.youtube.com/watch?v=ySV9CaDPTak"
-    },
-    {
-      "video_id": "GZ5yON9Bhpk",
-      "title": "Big New Announcement with Dario Amodei (EXCLUSIVE)",
-      "channel_id": "UC415bOPUcGSamy543abLmRA",
-      "channel_title": "Cleo Abram",
-      "source_type": "Editorial/media",
-      "published_at": "2026-12-17T17:09:12Z",
-      "view_count": 1428217,
-      "duration_minutes": 60,
-      "url": "https://www.youtube.com/watch?v=GZ5yON9Bhpk"
     },
     {
       "video_id": "wuKlZtYJzCA",
@@ -401,7 +390,7 @@
       "channel_title": "SmarterEveryDay",
       "source_type": "Independent creator",
       "published_at": "2026-12-19T15:01:27Z",
-      "view_count": 1339039,
+      "view_count": 1394392,
       "duration_minutes": 38,
       "url": "https://www.youtube.com/watch?v=wuKlZtYJzCA"
     },
@@ -412,20 +401,9 @@
       "channel_title": "Real Engineering",
       "source_type": "Independent creator",
       "published_at": "2026-12-19T15:00:10Z",
-      "view_count": 1020668,
+      "view_count": 1053343,
       "duration_minutes": 32,
       "url": "https://www.youtube.com/watch?v=3edb4xqo-k4"
-    },
-    {
-      "video_id": "Pv1J7eaj8ho",
-      "title": "Physicists Break The Most Famous Rule Of Quantum Physics",
-      "channel_id": "UC1yNl2E66ZzKApQdRuTQ4tw",
-      "channel_title": "Sabine Hossenfelder",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-22T16:00:25Z",
-      "view_count": 869178,
-      "duration_minutes": 7,
-      "url": "https://www.youtube.com/watch?v=Pv1J7eaj8ho"
     },
     {
       "video_id": "lCZOrZDBMM4",
@@ -434,9 +412,20 @@
       "channel_title": "Scott Manley",
       "source_type": "Additional curated source",
       "published_at": "2026-12-23T06:59:57Z",
-      "view_count": 852685,
+      "view_count": 976377,
       "duration_minutes": 23,
       "url": "https://www.youtube.com/watch?v=lCZOrZDBMM4"
+    },
+    {
+      "video_id": "Pv1J7eaj8ho",
+      "title": "Physicists Break The Most Famous Rule Of Quantum Physics",
+      "channel_id": "UC1yNl2E66ZzKApQdRuTQ4tw",
+      "channel_title": "Sabine Hossenfelder",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-22T16:00:25Z",
+      "view_count": 927478,
+      "duration_minutes": 7,
+      "url": "https://www.youtube.com/watch?v=Pv1J7eaj8ho"
     },
     {
       "video_id": "Kl-ZMbY6Px4",
@@ -445,7 +434,7 @@
       "channel_title": "StarTalk",
       "source_type": "Additional curated source",
       "published_at": "2026-12-19T16:00:16Z",
-      "view_count": 828255,
+      "view_count": 852063,
       "duration_minutes": 47,
       "url": "https://www.youtube.com/watch?v=Kl-ZMbY6Px4"
     },
@@ -456,7 +445,7 @@
       "channel_title": "Periodic Videos",
       "source_type": "Editorial/media",
       "published_at": "2026-12-20T12:15:30Z",
-      "view_count": 721298,
+      "view_count": 761979,
       "duration_minutes": 8,
       "url": "https://www.youtube.com/watch?v=i97S466yThI"
     },
@@ -467,9 +456,20 @@
       "channel_title": "TED-Ed",
       "source_type": "Additional curated source",
       "published_at": "2026-12-22T16:01:20Z",
-      "view_count": 617680,
+      "view_count": 714295,
       "duration_minutes": 5,
       "url": "https://www.youtube.com/watch?v=ngjMB3Cq8tk"
+    },
+    {
+      "video_id": "AYJb2HVLPHY",
+      "title": "Doomsday: What Next, with Marvel Head Kevin Feige",
+      "channel_id": "UC415bOPUcGSamy543abLmRA",
+      "channel_title": "Cleo Abram",
+      "source_type": "Editorial/media",
+      "published_at": "2026-12-22T14:16:22Z",
+      "view_count": 618713,
+      "duration_minutes": 66,
+      "url": "https://www.youtube.com/watch?v=AYJb2HVLPHY"
     }
   ]
 }

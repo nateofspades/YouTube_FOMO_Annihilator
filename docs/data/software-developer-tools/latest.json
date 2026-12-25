@@ -1,7 +1,7 @@
 {
   "slug": "software-developer-tools",
   "title": "Software and developer tools",
-  "generated_at": "2026-12-24T15:58:30.760782Z",
+  "generated_at": "2026-12-25T16:01:44.774093Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,42 +11,42 @@
       "handle": "@GitHub",
       "source_type": "Official company",
       "channel_id": "UC7c3Kb6jYCRj4JOHHZTxKsQ",
-      "recent_video_count": 8
+      "recent_video_count": 9
     },
     {
       "name": "Google for Developers",
       "handle": "@GoogleDevelopers",
       "source_type": "Official company",
       "channel_id": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "Microsoft Developer",
       "handle": "@MicrosoftDeveloper",
       "source_type": "Official company",
       "channel_id": "UCsMica-v34Irf9KVTh6xx-g",
-      "recent_video_count": 5
+      "recent_video_count": 3
     },
     {
       "name": "AWS Developers",
       "handle": "@awsdevelopers",
       "source_type": "Official company",
       "channel_id": "UCT-nPlVzJI-ccQXlxjSvJmw",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Google Cloud Tech",
       "handle": "@googlecloudtech",
       "source_type": "Official company",
       "channel_id": "UCJS9pqu9BzkAMNTmzNMNhvg",
-      "recent_video_count": 17
+      "recent_video_count": 15
     },
     {
       "name": "Cloudflare",
       "handle": "UCgv3xMy6kECn0boYP9d2o-g",
       "source_type": "Official company",
       "channel_id": "UCgv3xMy6kECn0boYP9d2o-g",
-      "recent_video_count": 2
+      "recent_video_count": 0
     },
     {
       "name": "Docker",
@@ -60,7 +60,7 @@
       "handle": "@cncf",
       "source_type": "Research institution",
       "channel_id": "UCvqbFHwN-nwalWPjPUKpvTA",
-      "recent_video_count": 2
+      "recent_video_count": 0
     },
     {
       "name": "GitLab",
@@ -74,7 +74,7 @@
       "handle": "@JetBrainsTV",
       "source_type": "Official company",
       "channel_id": "UCGp4UBwpTNegd_4nCpuBcow",
-      "recent_video_count": 10
+      "recent_video_count": 5
     },
     {
       "name": "Fireship",
@@ -95,7 +95,7 @@
       "handle": "@TraversyMedia",
       "source_type": "Independent creator",
       "channel_id": "UC29ju8bIPH5as8OGnQzwJyA",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "Web Dev Simplified",
@@ -160,7 +160,7 @@
       "handle": "UCW5YeuERMmlnqo4oq8vwUpg",
       "source_type": "Additional curated source",
       "channel_id": "UCW5YeuERMmlnqo4oq8vwUpg",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "Academind",
@@ -202,7 +202,7 @@
       "handle": "UC2KfmYEM4KCuA1ZurravgYw",
       "source_type": "Additional curated source",
       "channel_id": "UC2KfmYEM4KCuA1ZurravgYw",
-      "recent_video_count": 6
+      "recent_video_count": 7
     },
     {
       "name": "CodeAesthetic",
@@ -321,7 +321,7 @@
       "handle": "UCRPMAqdtSgd0Ipeef7iFsKw",
       "source_type": "Additional curated source",
       "channel_id": "UCRPMAqdtSgd0Ipeef7iFsKw",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "CodeOpinion",
@@ -335,7 +335,7 @@
       "handle": "UC9-y-6csu5WGm29I7JiwpnA",
       "source_type": "Additional curated source",
       "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
-      "recent_video_count": 7
+      "recent_video_count": 4
     },
     {
       "name": "Low Level Learning",
@@ -349,7 +349,7 @@
       "handle": "UCyU5wkjgQYGRB0hIHMwm2Sg",
       "source_type": "Additional curated source",
       "channel_id": "UCyU5wkjgQYGRB0hIHMwm2Sg",
-      "recent_video_count": 8
+      "recent_video_count": 5
     },
     {
       "name": "Supabase",
@@ -359,18 +359,18 @@
       "recent_video_count": 2
     }
   ],
-  "candidate_count": 124,
+  "candidate_count": 106,
   "results": [
     {
-      "video_id": "I0wufgGa6VI",
-      "title": "Computers have 11 years left to learn how to count...",
+      "video_id": "aPqG5OIbiJo",
+      "title": "Anthropic's best model now comes with a very long naughty list...",
       "channel_id": "UCsBjURrPoezykLs9EqgamOA",
       "channel_title": "Fireship",
       "source_type": "Independent creator",
-      "published_at": "2026-12-18T17:06:49Z",
-      "view_count": 2291654,
+      "published_at": "2026-12-22T20:12:56Z",
+      "view_count": 2483809,
       "duration_minutes": 6,
-      "url": "https://www.youtube.com/watch?v=I0wufgGa6VI"
+      "url": "https://www.youtube.com/watch?v=aPqG5OIbiJo"
     },
     {
       "video_id": "iLWl3edKKb8",
@@ -379,7 +379,7 @@
       "channel_title": "Low Level",
       "source_type": "Additional curated source",
       "published_at": "2026-12-21T14:27:00Z",
-      "view_count": 475688,
+      "view_count": 482754,
       "duration_minutes": 14,
       "url": "https://www.youtube.com/watch?v=iLWl3edKKb8"
     },
@@ -390,20 +390,9 @@
       "channel_title": "ByteByteGo",
       "source_type": "Independent creator",
       "published_at": "2026-12-22T16:30:30Z",
-      "view_count": 175518,
+      "view_count": 244434,
       "duration_minutes": 5,
       "url": "https://www.youtube.com/watch?v=v5Uqw_HnVL4"
-    },
-    {
-      "video_id": "GjPUCgL7YdA",
-      "title": "Root Access in One Second: Linux Dirty Wrap - Computerphile",
-      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
-      "channel_title": "Computerphile",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-18T15:15:01Z",
-      "view_count": 168052,
-      "duration_minutes": 13,
-      "url": "https://www.youtube.com/watch?v=GjPUCgL7YdA"
     },
     {
       "video_id": "Baf16HEMEnk",
@@ -412,7 +401,7 @@
       "channel_title": "ArjanCodes",
       "source_type": "Additional curated source",
       "published_at": "2026-12-22T16:00:04Z",
-      "view_count": 123069,
+      "view_count": 131167,
       "duration_minutes": 9,
       "url": "https://www.youtube.com/watch?v=Baf16HEMEnk"
     },
@@ -423,31 +412,9 @@
       "channel_title": "Google for Developers",
       "source_type": "Official company",
       "published_at": "2026-12-23T20:00:01Z",
-      "view_count": 73509,
+      "view_count": 102917,
       "duration_minutes": 5,
       "url": "https://www.youtube.com/watch?v=2wvRG12xP1c"
-    },
-    {
-      "video_id": "WtKqWfXisAI",
-      "title": "\"The GitHub era of open source is over\"",
-      "channel_id": "UCGp4UBwpTNegd_4nCpuBcow",
-      "channel_title": "JetBrains",
-      "source_type": "Official company",
-      "published_at": "2026-12-21T15:00:23Z",
-      "view_count": 73071,
-      "duration_minutes": 1,
-      "url": "https://www.youtube.com/watch?v=WtKqWfXisAI"
-    },
-    {
-      "video_id": "Q-vCfijvj2w",
-      "title": "Are Humans Really The Bottleneck In AI Coding?",
-      "channel_id": "UC29ju8bIPH5as8OGnQzwJyA",
-      "channel_title": "Traversy Media",
-      "source_type": "Independent creator",
-      "published_at": "2026-12-17T16:24:32Z",
-      "view_count": 64977,
-      "duration_minutes": 12,
-      "url": "https://www.youtube.com/watch?v=Q-vCfijvj2w"
     },
     {
       "video_id": "D2Vxjk-8w7A",
@@ -456,9 +423,31 @@
       "channel_title": "TechWorld with Nana",
       "source_type": "Independent creator",
       "published_at": "2026-12-22T14:45:30Z",
-      "view_count": 63417,
+      "view_count": 80121,
       "duration_minutes": 8,
       "url": "https://www.youtube.com/watch?v=D2Vxjk-8w7A"
+    },
+    {
+      "video_id": "WtKqWfXisAI",
+      "title": "\"The GitHub era of open source is over\"",
+      "channel_id": "UCGp4UBwpTNegd_4nCpuBcow",
+      "channel_title": "JetBrains",
+      "source_type": "Official company",
+      "published_at": "2026-12-21T15:00:23Z",
+      "view_count": 75885,
+      "duration_minutes": 1,
+      "url": "https://www.youtube.com/watch?v=WtKqWfXisAI"
+    },
+    {
+      "video_id": "SttamR1hsRI",
+      "title": "What's Left for Developers After Claude Opus 5.6?",
+      "channel_id": "UCmXmlB4-HJytD7wek0Uo97A",
+      "channel_title": "JS Mastery",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-23T13:48:49Z",
+      "view_count": 54444,
+      "duration_minutes": 23,
+      "url": "https://www.youtube.com/watch?v=SttamR1hsRI"
     },
     {
       "video_id": "YzG15NzalcA",
@@ -467,9 +456,20 @@
       "channel_title": "KodeKloud",
       "source_type": "Additional curated source",
       "published_at": "2026-12-22T13:43:24Z",
-      "view_count": 42276,
+      "view_count": 47636,
       "duration_minutes": 3,
       "url": "https://www.youtube.com/watch?v=YzG15NzalcA"
+    },
+    {
+      "video_id": "8h7ZRfk4EMQ",
+      "title": "What Happened to Deno? Ryan Dahl Explains",
+      "channel_id": "UCyU5wkjgQYGRB0hIHMwm2Sg",
+      "channel_title": "Syntax",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-23T12:00:36Z",
+      "view_count": 44869,
+      "duration_minutes": 48,
+      "url": "https://www.youtube.com/watch?v=8h7ZRfk4EMQ"
     }
   ]
 }

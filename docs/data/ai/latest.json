@@ -1,7 +1,7 @@
 {
   "slug": "ai",
   "title": "AI news",
-  "generated_at": "2026-12-24T15:58:30.760782Z",
+  "generated_at": "2026-12-25T16:01:44.774093Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 2,
@@ -11,14 +11,14 @@
       "handle": "@aiexplained-official",
       "source_type": "AI-focused channel",
       "channel_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Matt Wolfe",
       "handle": "@mreflow",
       "source_type": "AI-focused channel",
       "channel_id": "UChpleBmo18P08aKCIgti38g",
-      "recent_video_count": 8
+      "recent_video_count": 7
     },
     {
       "name": "TheAIGRID",
@@ -46,7 +46,7 @@
       "handle": "@aiadvantage",
       "source_type": "AI-focused channel",
       "channel_id": "UCHhYXsLBEVVnbvsq57n1MTQ",
-      "recent_video_count": 10
+      "recent_video_count": 9
     },
     {
       "name": "Aitrepreneur",
@@ -60,28 +60,28 @@
       "handle": "@TwoMinutePapers",
       "source_type": "AI-focused channel",
       "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
-      "recent_video_count": 1
+      "recent_video_count": 3
     },
     {
       "name": "Google DeepMind",
       "handle": "@googledeepmind",
       "source_type": "AI-focused channel",
       "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "OpenAI",
       "handle": "@openai",
       "source_type": "AI-focused channel",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "recent_video_count": 29
+      "recent_video_count": 23
     },
     {
       "name": "Anthropic",
       "handle": "@anthropic-ai",
       "source_type": "AI-focused channel",
       "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
-      "recent_video_count": 2
+      "recent_video_count": 0
     },
     {
       "name": "Hugging Face",
@@ -102,14 +102,14 @@
       "handle": "UCKelCK4ZaO6HeEI1KQjqzWA",
       "source_type": "AI-focused channel",
       "channel_id": "UCKelCK4ZaO6HeEI1KQjqzWA",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "Nate B Jones",
       "handle": "UC0C-17n9iuUQPylguM1d-lQ",
       "source_type": "AI-focused channel",
       "channel_id": "UC0C-17n9iuUQPylguM1d-lQ",
-      "recent_video_count": 8
+      "recent_video_count": 7
     },
     {
       "name": "AI Search",
@@ -123,14 +123,14 @@
       "handle": "UCwSozl89jl2zUDzQ4jGJD3g",
       "source_type": "AI-focused channel",
       "channel_id": "UCwSozl89jl2zUDzQ4jGJD3g",
-      "recent_video_count": 7
+      "recent_video_count": 5
     },
     {
       "name": "Matthew Berman",
       "handle": "UCawZsQWqfGSbCI5yjkdVkTA",
       "source_type": "AI-focused channel",
       "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "recent_video_count": 15
+      "recent_video_count": 16
     },
     {
       "name": "Fireship",
@@ -158,7 +158,7 @@
       "handle": "UCghJTNTO9kcDeUFXMuSDGLQ",
       "source_type": "AI-focused channel",
       "channel_id": "UCghJTNTO9kcDeUFXMuSDGLQ",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Hard Fork",
@@ -179,28 +179,28 @@
       "handle": "UCOmcA3f_RrH6b9NmcNa4tdg",
       "source_type": "AI-focused channel",
       "channel_id": "UCOmcA3f_RrH6b9NmcNa4tdg",
-      "recent_video_count": 12
+      "recent_video_count": 9
     },
     {
       "name": "The Verge",
       "handle": "UCddiUEpeqJcYeBxX1IVBKvQ",
       "source_type": "AI-focused channel",
       "channel_id": "UCddiUEpeqJcYeBxX1IVBKvQ",
-      "recent_video_count": 13
+      "recent_video_count": 10
     },
     {
       "name": "Bloomberg Technology",
       "handle": "UCrM7B7SL_g1edFOnmj-SDKg",
       "source_type": "AI-focused channel",
       "channel_id": "UCrM7B7SL_g1edFOnmj-SDKg",
-      "recent_video_count": 23
+      "recent_video_count": 21
     },
     {
       "name": "CNBC Television",
       "handle": "UCrp_UI8XtuYfpiqluWLD7Lw",
       "source_type": "AI-focused channel",
       "channel_id": "UCrp_UI8XtuYfpiqluWLD7Lw",
-      "recent_video_count": 149
+      "recent_video_count": 102
     },
     {
       "name": "TechCrunch",
@@ -228,7 +228,7 @@
       "handle": "UC8LUzR34nNX8KH3Edd0un1g",
       "source_type": "AI-focused channel",
       "channel_id": "UC8LUzR34nNX8KH3Edd0un1g",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "The AI Epiphany",
@@ -242,7 +242,7 @@
       "handle": "UCUzGQrN-lyyc0BWTYoJM_Sg",
       "source_type": "AI-focused channel",
       "channel_id": "UCUzGQrN-lyyc0BWTYoJM_Sg",
-      "recent_video_count": 5
+      "recent_video_count": 6
     },
     {
       "name": "Dr Alan D. Thompson",
@@ -277,7 +277,7 @@
       "handle": "UCHuiy8bXnmK5nisYHUd1J5g",
       "source_type": "AI-focused channel",
       "channel_id": "UCHuiy8bXnmK5nisYHUd1J5g",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Microsoft",
@@ -291,7 +291,7 @@
       "handle": "UCK8sQmJBp8GCxrOtXWBpyEA",
       "source_type": "AI-focused channel",
       "channel_id": "UCK8sQmJBp8GCxrOtXWBpyEA",
-      "recent_video_count": 8
+      "recent_video_count": 6
     },
     {
       "name": "Meta AI",
@@ -312,7 +312,7 @@
       "handle": "UCYqxnCFtaC4-iC_bwt2bRLg",
       "source_type": "AI-focused channel",
       "channel_id": "UCYqxnCFtaC4-iC_bwt2bRLg",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "Stability AI",
@@ -350,19 +350,8 @@
       "recent_video_count": 9
     }
   ],
-  "candidate_count": 367,
+  "candidate_count": 294,
   "results": [
-    {
-      "video_id": "I0wufgGa6VI",
-      "title": "Computers have 11 years left to learn how to count...",
-      "channel_id": "UCsBjURrPoezykLs9EqgamOA",
-      "channel_title": "Fireship",
-      "source_type": "AI-focused channel",
-      "published_at": "2026-12-18T17:06:49Z",
-      "view_count": 2291654,
-      "duration_minutes": 6,
-      "url": "https://www.youtube.com/watch?v=I0wufgGa6VI"
-    },
     {
       "video_id": "IQe1htLUWik",
       "title": "In 2026, “Choosin’ Texas” by @ellalangleymusic became a top trending song #YearInSearch",
@@ -370,9 +359,20 @@
       "channel_title": "Google",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-19T00:03:53Z",
-      "view_count": 2080656,
+      "view_count": 3352194,
       "duration_minutes": 0,
       "url": "https://www.youtube.com/watch?v=IQe1htLUWik"
+    },
+    {
+      "video_id": "aPqG5OIbiJo",
+      "title": "Anthropic's best model now comes with a very long naughty list...",
+      "channel_id": "UCsBjURrPoezykLs9EqgamOA",
+      "channel_title": "Fireship",
+      "source_type": "AI-focused channel",
+      "published_at": "2026-12-22T20:12:56Z",
+      "view_count": 2483809,
+      "duration_minutes": 6,
+      "url": "https://www.youtube.com/watch?v=aPqG5OIbiJo"
     },
     {
       "video_id": "k6k-l4MAPCg",
@@ -381,20 +381,9 @@
       "channel_title": "OpenAI",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-21T14:10:11Z",
-      "view_count": 1684639,
+      "view_count": 1716552,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=k6k-l4MAPCg"
-    },
-    {
-      "video_id": "_mWaFIeaLiU",
-      "title": "Skydive, realtime waifus, Gemini Helium, Kling 4.5, Seedance 2.6, Lyria 4, new math: AI NEWS",
-      "channel_id": "UCIgnGlGkVRhd4qNFcEwLL4A",
-      "channel_title": "AI Search",
-      "source_type": "AI-focused channel",
-      "published_at": "2026-12-20T03:28:55Z",
-      "view_count": 590514,
-      "duration_minutes": 47,
-      "url": "https://www.youtube.com/watch?v=_mWaFIeaLiU"
     },
     {
       "video_id": "2esNdX4-djY",
@@ -403,31 +392,31 @@
       "channel_title": "IBM Technology",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-21T12:00:04Z",
-      "view_count": 588354,
+      "view_count": 640123,
       "duration_minutes": 18,
       "url": "https://www.youtube.com/watch?v=2esNdX4-djY"
     },
     {
-      "video_id": "PijivuxggzU",
-      "title": "Sign In or Die",
+      "video_id": "_mWaFIeaLiU",
+      "title": "Skydive, realtime waifus, Gemini Helium, Kling 4.5, Seedance 2.6, Lyria 4, new math: AI NEWS",
+      "channel_id": "UCIgnGlGkVRhd4qNFcEwLL4A",
+      "channel_title": "AI Search",
+      "source_type": "AI-focused channel",
+      "published_at": "2026-12-20T03:28:55Z",
+      "view_count": 611471,
+      "duration_minutes": 47,
+      "url": "https://www.youtube.com/watch?v=_mWaFIeaLiU"
+    },
+    {
+      "video_id": "U0vZGrnEKIo",
+      "title": "We all saw this coming",
       "channel_id": "UCeeFfhMcJa1kjtfZAGskOCA",
       "channel_title": "TechLinked",
       "source_type": "AI-focused channel",
-      "published_at": "2026-12-19T01:29:38Z",
-      "view_count": 447634,
+      "published_at": "2026-12-24T02:08:20Z",
+      "view_count": 497757,
       "duration_minutes": 12,
-      "url": "https://www.youtube.com/watch?v=PijivuxggzU"
-    },
-    {
-      "video_id": "7GZkLqD6qJg",
-      "title": "Astra-6.3, Model 7, and Hyper-Acceleration",
-      "channel_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
-      "channel_title": "AI Explained",
-      "source_type": "AI-focused channel",
-      "published_at": "2026-12-17T18:39:07Z",
-      "view_count": 363005,
-      "duration_minutes": 42,
-      "url": "https://www.youtube.com/watch?v=7GZkLqD6qJg"
+      "url": "https://www.youtube.com/watch?v=U0vZGrnEKIo"
     },
     {
       "video_id": "8uLH3ik23T0",
@@ -436,7 +425,7 @@
       "channel_title": "Matthew Berman",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-21T19:56:42Z",
-      "view_count": 357617,
+      "view_count": 362946,
       "duration_minutes": 19,
       "url": "https://www.youtube.com/watch?v=8uLH3ik23T0"
     },
@@ -447,7 +436,7 @@
       "channel_title": "Theo - t3․gg",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-22T06:33:49Z",
-      "view_count": 317734,
+      "view_count": 325075,
       "duration_minutes": 42,
       "url": "https://www.youtube.com/watch?v=ezKv7ToxU60"
     },
@@ -458,9 +447,20 @@
       "channel_title": "TheAIGRID",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-19T01:30:31Z",
-      "view_count": 301998,
+      "view_count": 308579,
       "duration_minutes": 29,
       "url": "https://www.youtube.com/watch?v=XUwWaM0VRBM"
+    },
+    {
+      "video_id": "K2axD5iV1TA",
+      "title": "Model 7 is out of control...",
+      "channel_id": "UCqcbQf6yw5KzRoDDcZ_wBSw",
+      "channel_title": "Wes Roth",
+      "source_type": "AI-focused channel",
+      "published_at": "2026-12-19T09:17:53Z",
+      "view_count": 191399,
+      "duration_minutes": 37,
+      "url": "https://www.youtube.com/watch?v=K2axD5iV1TA"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "slug": "emerging-businesses-startups",
   "title": "Emerging businesses and startups",
-  "generated_at": "2026-12-24T15:58:30.760782Z",
+  "generated_at": "2026-12-25T16:01:44.774093Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -25,7 +25,7 @@
       "handle": "@a16z",
       "source_type": "Venture capital",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "recent_video_count": 8
+      "recent_video_count": 6
     },
     {
       "name": "Sequoia Capital",
@@ -46,7 +46,7 @@
       "handle": "@LennysPodcast",
       "source_type": "Independent creator",
       "channel_id": "UC6t1O76G0jYXOAoYCm153dA",
-      "recent_video_count": 6
+      "recent_video_count": 4
     },
     {
       "name": "20VC",
@@ -67,14 +67,14 @@
       "handle": "@mastersofscale_",
       "source_type": "Editorial/media",
       "channel_id": "UCiemDAS1bXMBTx3jIIOukFg",
-      "recent_video_count": 7
+      "recent_video_count": 6
     },
     {
       "name": "My First Million",
       "handle": "@myfirstmillionpod",
       "source_type": "Independent creator",
       "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
-      "recent_video_count": 7
+      "recent_video_count": 5
     },
     {
       "name": "MicroConf",
@@ -88,14 +88,14 @@
       "handle": "@Saastr",
       "source_type": "Founder community",
       "channel_id": "UCwOILzAcxK5CM2M7oRBuWSg",
-      "recent_video_count": 9
+      "recent_video_count": 8
     },
     {
       "name": "Slidebean",
       "handle": "@Slidebean",
       "source_type": "Official company",
       "channel_id": "UC4bq21IPPbpu0Qrsl7LW0sw",
-      "recent_video_count": 10
+      "recent_video_count": 7
     },
     {
       "name": "Bessemer Venture Partners",
@@ -130,7 +130,7 @@
       "handle": "UC6hlQ0x6kPbAGjYkoz53cvA",
       "source_type": "Official company",
       "channel_id": "UC6hlQ0x6kPbAGjYkoz53cvA",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "Startup Grind",
@@ -144,28 +144,28 @@
       "handle": "@DavidSenra",
       "source_type": "Independent creator",
       "channel_id": "UCy2FPslt0LLPsIV0iukvHpQ",
-      "recent_video_count": 15
+      "recent_video_count": 14
     },
     {
       "name": "Starter Story",
       "handle": "UChhw6DlKKTQ9mYSpTfXUYqA",
       "source_type": "Additional curated source",
       "channel_id": "UChhw6DlKKTQ9mYSpTfXUYqA",
-      "recent_video_count": 8
+      "recent_video_count": 7
     },
     {
       "name": "Greg Isenberg",
       "handle": "UCPjNBjflYl0-HQtUvOx0Ibw",
       "source_type": "Additional curated source",
       "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
-      "recent_video_count": 13
+      "recent_video_count": 9
     },
     {
       "name": "TBPN",
       "handle": "UC-DRzaGnL_vtBUpCFH5M0tg",
       "source_type": "Additional curated source",
       "channel_id": "UC-DRzaGnL_vtBUpCFH5M0tg",
-      "recent_video_count": 11
+      "recent_video_count": 5
     },
     {
       "name": "The Logan Bartlett Show",
@@ -179,7 +179,7 @@
       "handle": "UChpWgrkJY_i7F6wwI_TOnrg",
       "source_type": "Additional curated source",
       "channel_id": "UChpWgrkJY_i7F6wwI_TOnrg",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "Entrepreneur",
@@ -200,14 +200,14 @@
       "handle": "UCrM7B7SL_g1edFOnmj-SDKg",
       "source_type": "Additional curated source",
       "channel_id": "UCrM7B7SL_g1edFOnmj-SDKg",
-      "recent_video_count": 23
+      "recent_video_count": 21
     },
     {
       "name": "PitchBook",
       "handle": "UC4rBao48na0v__j3Xvu0T-g",
       "source_type": "Additional curated source",
       "channel_id": "UC4rBao48na0v__j3Xvu0T-g",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Crunchbase",
@@ -228,7 +228,7 @@
       "handle": "UClebMzrpRNTWVfZXw2jfsSw",
       "source_type": "Additional curated source",
       "channel_id": "UClebMzrpRNTWVfZXw2jfsSw",
-      "recent_video_count": 20
+      "recent_video_count": 11
     },
     {
       "name": "500 Global",
@@ -249,7 +249,7 @@
       "handle": "UCwBTFE_6Bsb_EtmXlW2aTlg",
       "source_type": "Additional curated source",
       "channel_id": "UCwBTFE_6Bsb_EtmXlW2aTlg",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "General Catalyst",
@@ -350,18 +350,18 @@
       "recent_video_count": 4
     }
   ],
-  "candidate_count": 210,
+  "candidate_count": 172,
   "results": [
     {
-      "video_id": "VgPgF6GhY7c",
-      "title": "The biggest lie in the history of movie theaters",
-      "channel_id": "UC4bq21IPPbpu0Qrsl7LW0sw",
-      "channel_title": "Slidebean",
-      "source_type": "Official company",
-      "published_at": "2026-12-18T11:00:21Z",
-      "view_count": 353160,
-      "duration_minutes": 33,
-      "url": "https://www.youtube.com/watch?v=VgPgF6GhY7c"
+      "video_id": "UlNEXLwNpSA",
+      "title": "Inside the Mind of MrBeast",
+      "channel_id": "UCy2FPslt0LLPsIV0iukvHpQ",
+      "channel_title": "David Senra",
+      "source_type": "Independent creator",
+      "published_at": "2026-12-20T13:00:04Z",
+      "view_count": 181370,
+      "duration_minutes": 72,
+      "url": "https://www.youtube.com/watch?v=UlNEXLwNpSA"
     },
     {
       "video_id": "wEdomEGmTHo",
@@ -370,31 +370,9 @@
       "channel_title": "CNBC Make It",
       "source_type": "Additional curated source",
       "published_at": "2026-12-19T15:00:07Z",
-      "view_count": 178128,
+      "view_count": 180654,
       "duration_minutes": 6,
       "url": "https://www.youtube.com/watch?v=wEdomEGmTHo"
-    },
-    {
-      "video_id": "kUzw26RfbZs",
-      "title": "I just made $55M cash. Here’s what I’m doing with it.",
-      "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
-      "channel_title": "My First Million",
-      "source_type": "Independent creator",
-      "published_at": "2026-12-18T14:30:20Z",
-      "view_count": 175232,
-      "duration_minutes": 66,
-      "url": "https://www.youtube.com/watch?v=kUzw26RfbZs"
-    },
-    {
-      "video_id": "UlNEXLwNpSA",
-      "title": "Inside the Mind of MrBeast",
-      "channel_id": "UCy2FPslt0LLPsIV0iukvHpQ",
-      "channel_title": "David Senra",
-      "source_type": "Independent creator",
-      "published_at": "2026-12-20T13:00:04Z",
-      "view_count": 169497,
-      "duration_minutes": 72,
-      "url": "https://www.youtube.com/watch?v=UlNEXLwNpSA"
     },
     {
       "video_id": "d-M1mV0rUmc",
@@ -403,20 +381,20 @@
       "channel_title": "Greg Isenberg",
       "source_type": "Additional curated source",
       "published_at": "2026-12-18T22:35:32Z",
-      "view_count": 142425,
+      "view_count": 149663,
       "duration_minutes": 44,
       "url": "https://www.youtube.com/watch?v=d-M1mV0rUmc"
     },
     {
-      "video_id": "b1PpbnrdTIA",
-      "title": "I Built A Website That Made $95K in 45 Days",
+      "video_id": "WvUO9rmTiw8",
+      "title": "I Built an App That Makes $20K PER DAY",
       "channel_id": "UChhw6DlKKTQ9mYSpTfXUYqA",
       "channel_title": "Starter Story",
       "source_type": "Additional curated source",
-      "published_at": "2026-12-20T18:00:03Z",
-      "view_count": 74166,
-      "duration_minutes": 13,
-      "url": "https://www.youtube.com/watch?v=b1PpbnrdTIA"
+      "published_at": "2026-12-23T18:00:28Z",
+      "view_count": 118226,
+      "duration_minutes": 14,
+      "url": "https://www.youtube.com/watch?v=WvUO9rmTiw8"
     },
     {
       "video_id": "N66luPetsOA",
@@ -425,9 +403,20 @@
       "channel_title": "Dan Martell",
       "source_type": "Additional curated source",
       "published_at": "2026-12-23T15:03:02Z",
-      "view_count": 57427,
+      "view_count": 85026,
       "duration_minutes": 24,
       "url": "https://www.youtube.com/watch?v=N66luPetsOA"
+    },
+    {
+      "video_id": "fHH6WgLLBuk",
+      "title": "The Wildest YC Rejection Ever",
+      "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
+      "channel_title": "My First Million",
+      "source_type": "Independent creator",
+      "published_at": "2026-12-21T04:30:08Z",
+      "view_count": 65048,
+      "duration_minutes": 1,
+      "url": "https://www.youtube.com/watch?v=fHH6WgLLBuk"
     },
     {
       "video_id": "Wf4d4k324lk",
@@ -436,31 +425,42 @@
       "channel_title": "Bloomberg Tech",
       "source_type": "Additional curated source",
       "published_at": "2026-12-21T21:45:12Z",
-      "view_count": 45770,
+      "view_count": 45977,
       "duration_minutes": 2,
       "url": "https://www.youtube.com/watch?v=Wf4d4k324lk"
     },
     {
-      "video_id": "kq7oBP1pVMs",
-      "title": "Calculate Your Dream Salary Sales Numbers",
+      "video_id": "ccQQoUnWYCI",
+      "title": "Why Is Private Equity So Good At Making Money? (Steal Their Strategy)",
       "channel_id": "UC5fI3kxC-ewZ6ZXEYgznM7g",
       "channel_title": "Codie Sanchez",
       "source_type": "Additional curated source",
-      "published_at": "2026-12-18T17:53:09Z",
-      "view_count": 39850,
-      "duration_minutes": 0,
-      "url": "https://www.youtube.com/watch?v=kq7oBP1pVMs"
+      "published_at": "2026-12-23T16:00:14Z",
+      "view_count": 44170,
+      "duration_minutes": 28,
+      "url": "https://www.youtube.com/watch?v=ccQQoUnWYCI"
     },
     {
-      "video_id": "TBuAG_EuwH4",
-      "title": "Blue Owl’s CEO on Where the Trillions to Build AI Will Come From",
+      "video_id": "6XL5RtYNyTc",
+      "title": "Gemini’s Post-Training VP and API Lead on How Google Accelerated Its AI Breakthroughs",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
       "channel_title": "a16z",
       "source_type": "Venture capital",
-      "published_at": "2026-12-18T15:30:34Z",
-      "view_count": 32338,
-      "duration_minutes": 50,
-      "url": "https://www.youtube.com/watch?v=TBuAG_EuwH4"
+      "published_at": "2026-12-22T15:30:07Z",
+      "view_count": 40813,
+      "duration_minutes": 53,
+      "url": "https://www.youtube.com/watch?v=6XL5RtYNyTc"
+    },
+    {
+      "video_id": "EgWnOHcr_XQ",
+      "title": "Xendit Built A Company Doing $70B In Payments By Starting With Lego",
+      "channel_id": "UCcefcZRL2oaA_uBNeo5UOWg",
+      "channel_title": "Y Combinator",
+      "source_type": "Accelerator",
+      "published_at": "2026-12-22T15:00:07Z",
+      "view_count": 19029,
+      "duration_minutes": 29,
+      "url": "https://www.youtube.com/watch?v=EgWnOHcr_XQ"
     }
   ]
 }

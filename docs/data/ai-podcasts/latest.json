@@ -1,7 +1,7 @@
 {
   "slug": "ai-podcasts",
   "title": "AI podcasts",
-  "generated_at": "2026-12-24T15:58:30.760782Z",
+  "generated_at": "2026-12-25T16:01:44.774093Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,14 +11,14 @@
       "handle": "UCJIfeSCssxSC_Dhc5s7woww",
       "source_type": "AI podcast",
       "channel_id": "UCJIfeSCssxSC_Dhc5s7woww",
-      "recent_video_count": 18
+      "recent_video_count": 23
     },
     {
       "name": "Dwarkesh Patel",
       "handle": "UCXl4i9dYBrFOabk0xGmbkRA",
       "source_type": "AI podcast",
       "channel_id": "UCXl4i9dYBrFOabk0xGmbkRA",
-      "recent_video_count": 7
+      "recent_video_count": 8
     },
     {
       "name": "Latent Space",
@@ -88,7 +88,7 @@
       "handle": "UCgx8lqX3QsHgH0bQq7-EHVg",
       "source_type": "AI podcast",
       "channel_id": "UCgx8lqX3QsHgH0bQq7-EHVg",
-      "recent_video_count": 9
+      "recent_video_count": 8
     },
     {
       "name": "AI Agents Podcast",
@@ -102,7 +102,7 @@
       "handle": "UCKelCK4ZaO6HeEI1KQjqzWA",
       "source_type": "AI podcast",
       "channel_id": "UCKelCK4ZaO6HeEI1KQjqzWA",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "Hard Fork",
@@ -116,21 +116,21 @@
       "handle": "UCMLtBahI5DMrt0NPvDSoIRQ",
       "source_type": "AI podcast",
       "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "recent_video_count": 11
+      "recent_video_count": 12
     },
     {
       "name": "Eye on AI",
       "handle": "UC-o9u9QL4zXzBwjvT1gmzNg",
       "source_type": "AI podcast",
       "channel_id": "UC-o9u9QL4zXzBwjvT1gmzNg",
-      "recent_video_count": 4
+      "recent_video_count": 2
     },
     {
       "name": "AI For Humans",
       "handle": "UCghJTNTO9kcDeUFXMuSDGLQ",
       "source_type": "AI podcast",
       "channel_id": "UCghJTNTO9kcDeUFXMuSDGLQ",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Everyday AI",
@@ -144,7 +144,7 @@
       "handle": "UCG6qpjVnBTTT8wLGBygANOQ",
       "source_type": "AI podcast",
       "channel_id": "UCG6qpjVnBTTT8wLGBygANOQ",
-      "recent_video_count": 7
+      "recent_video_count": 6
     },
     {
       "name": "Interconnects",
@@ -165,7 +165,7 @@
       "handle": "UCaKiCexVhZ459j9sZ2e7XdQ",
       "source_type": "AI podcast",
       "channel_id": "UCaKiCexVhZ459j9sZ2e7XdQ",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "Data Skeptic",
@@ -186,7 +186,7 @@
       "handle": "UCRYY7IEbkHLH_ScJCu9eWDQ",
       "source_type": "AI podcast",
       "channel_id": "UCRYY7IEbkHLH_ScJCu9eWDQ",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "Software Engineering Daily",
@@ -207,14 +207,14 @@
       "handle": "UCKPSmMfDsXTKrCZApukcJ7A",
       "source_type": "AI podcast",
       "channel_id": "UCKPSmMfDsXTKrCZApukcJ7A",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "ChinaTalk",
       "handle": "UCXOtILmQEo3pL_1bJfUOFWw",
       "source_type": "AI podcast",
       "channel_id": "UCXOtILmQEo3pL_1bJfUOFWw",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "BG2Pod",
@@ -228,7 +228,7 @@
       "handle": "UC-DRzaGnL_vtBUpCFH5M0tg",
       "source_type": "AI podcast",
       "channel_id": "UC-DRzaGnL_vtBUpCFH5M0tg",
-      "recent_video_count": 11
+      "recent_video_count": 5
     },
     {
       "name": "Decoder with Nilay Patel",
@@ -242,7 +242,7 @@
       "handle": "UCVHdvAX5-R8y5l9xp6nroBQ",
       "source_type": "AI podcast",
       "channel_id": "UCVHdvAX5-R8y5l9xp6nroBQ",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "AXRP",
@@ -256,7 +256,7 @@
       "handle": "UCXi7Hg2nSB40ujzM2CMtF-Q",
       "source_type": "AI podcast",
       "channel_id": "UCXi7Hg2nSB40ujzM2CMtF-Q",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "Gradient Dissent",
@@ -319,14 +319,14 @@
       "playlist_id": "PLqYmG7hTraZBiUr6_Qf8YTS2Oqy3OGZEj",
       "source_type": "AI podcast",
       "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "a16z Show",
       "playlist_id": "PLM4u6XbiXf5rnUvH5NLdV_It2QLgbHBDZ",
       "source_type": "AI podcast",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "recent_video_count": 4
+      "recent_video_count": 2
     },
     {
       "name": "Training Data (Sequoia)",
@@ -340,10 +340,10 @@
       "playlist_id": "PL-BRtcBm4Yj4aKn72p4PjyqHh0ZQFdI1A",
       "source_type": "AI podcast",
       "channel_id": "UCafjal1QYJ3rb0Y9xZk1Ezg",
-      "recent_video_count": 4
+      "recent_video_count": 2
     }
   ],
-  "candidate_count": 158,
+  "candidate_count": 147,
   "results": [
     {
       "video_id": "8dHMivj4wmA",
@@ -352,31 +352,9 @@
       "channel_title": "Lex Clips",
       "source_type": "AI podcast",
       "published_at": "2026-12-21T13:00:12Z",
-      "view_count": 518712,
+      "view_count": 537063,
       "duration_minutes": 14,
       "url": "https://www.youtube.com/watch?v=8dHMivj4wmA"
-    },
-    {
-      "video_id": "l3FJZzTTXl0",
-      "title": "A look back at AI in 2026 with Hannah Fry",
-      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "channel_title": "Google DeepMind",
-      "source_type": "AI podcast",
-      "published_at": "2026-12-17T18:00:28Z",
-      "view_count": 244896,
-      "duration_minutes": 30,
-      "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0"
-    },
-    {
-      "video_id": "_-22Vx8VCGo",
-      "title": "Why no one will win the AI race",
-      "channel_id": "UCXi7Hg2nSB40ujzM2CMtF-Q",
-      "channel_title": "Cheeky Pint",
-      "source_type": "AI podcast",
-      "published_at": "2026-12-19T19:00:14Z",
-      "view_count": 124113,
-      "duration_minutes": 2,
-      "url": "https://www.youtube.com/watch?v=_-22Vx8VCGo"
     },
     {
       "video_id": "W28223NPm_8",
@@ -385,9 +363,20 @@
       "channel_title": "Decoder with Nilay Patel",
       "source_type": "AI podcast",
       "published_at": "2026-12-21T14:18:10Z",
-      "view_count": 94971,
+      "view_count": 136615,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=W28223NPm_8"
+    },
+    {
+      "video_id": "_-22Vx8VCGo",
+      "title": "Why no one will win the AI race",
+      "channel_id": "UCXi7Hg2nSB40ujzM2CMtF-Q",
+      "channel_title": "Cheeky Pint",
+      "source_type": "AI podcast",
+      "published_at": "2026-12-19T19:00:14Z",
+      "view_count": 131650,
+      "duration_minutes": 2,
+      "url": "https://www.youtube.com/watch?v=_-22Vx8VCGo"
     },
     {
       "video_id": "lVLinQ9gveU",
@@ -396,53 +385,42 @@
       "channel_title": "Dwarkesh Patel",
       "source_type": "AI podcast",
       "published_at": "2026-12-22T21:34:06Z",
-      "view_count": 82225,
+      "view_count": 91621,
       "duration_minutes": 2,
       "url": "https://www.youtube.com/watch?v=lVLinQ9gveU"
     },
     {
-      "video_id": "TBuAG_EuwH4",
-      "title": "Blue Owl’s CEO on Where the Trillions to Build AI Will Come From",
+      "video_id": "6XL5RtYNyTc",
+      "title": "Gemini’s Post-Training VP and API Lead on How Google Accelerated Its AI Breakthroughs",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
       "channel_title": "a16z",
       "source_type": "AI podcast",
-      "published_at": "2026-12-18T15:30:34Z",
-      "view_count": 32338,
-      "duration_minutes": 50,
-      "url": "https://www.youtube.com/watch?v=TBuAG_EuwH4"
+      "published_at": "2026-12-22T15:30:07Z",
+      "view_count": 40813,
+      "duration_minutes": 53,
+      "url": "https://www.youtube.com/watch?v=6XL5RtYNyTc"
     },
     {
       "video_id": "6JWQHpYqIsc",
-      "title": "What 7 AI Whistleblowers Told the Courts Last Week",
+      "title": "What 7 AI Whistleblowers Just Told a Court",
       "channel_id": "UCafjal1QYJ3rb0Y9xZk1Ezg",
       "channel_title": "80,000 Hours",
       "source_type": "AI podcast",
       "published_at": "2026-12-23T17:22:18Z",
-      "view_count": 25492,
+      "view_count": 36581,
       "duration_minutes": 19,
       "url": "https://www.youtube.com/watch?v=6JWQHpYqIsc"
     },
     {
-      "video_id": "3H6XrJmxhO0",
-      "title": "OpenAI's Skydive Took Over Our Computers. Then It Started Tweeting.",
-      "channel_id": "UCghJTNTO9kcDeUFXMuSDGLQ",
-      "channel_title": "AI For Humans",
+      "video_id": "gNyceR67wOg",
+      "title": "Chomsky's Mentee on Language and AI — Yosef Grodzinsky",
+      "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+      "channel_title": "Machine Learning Street Talk",
       "source_type": "AI podcast",
-      "published_at": "2026-12-18T14:45:22Z",
-      "view_count": 14816,
-      "duration_minutes": 53,
-      "url": "https://www.youtube.com/watch?v=3H6XrJmxhO0"
-    },
-    {
-      "video_id": "bqGK3vaXZ-Y",
-      "title": "Vector Search Isn't Enough Once AI Agents Take Action (with Ajay Nair)",
-      "channel_id": "UCMbtqTGdSsxYYhhTpV4lSTQ",
-      "channel_title": "Super Data Science: ML & AI Podcast with Jon Krohn",
-      "source_type": "AI podcast",
-      "published_at": "2026-12-18T12:00:36Z",
-      "view_count": 11831,
-      "duration_minutes": 31,
-      "url": "https://www.youtube.com/watch?v=bqGK3vaXZ-Y"
+      "published_at": "2026-12-24T17:45:02Z",
+      "view_count": 13249,
+      "duration_minutes": 80,
+      "url": "https://www.youtube.com/watch?v=gNyceR67wOg"
     },
     {
       "video_id": "Jb9useQG_TE",
@@ -451,9 +429,31 @@
       "channel_title": "Latent Space",
       "source_type": "AI podcast",
       "published_at": "2026-12-21T16:00:18Z",
-      "view_count": 9231,
+      "view_count": 10175,
       "duration_minutes": 69,
       "url": "https://www.youtube.com/watch?v=Jb9useQG_TE"
+    },
+    {
+      "video_id": "36pzvQzuV1k",
+      "title": "How AI Acceleration Heals the World",
+      "channel_id": "UCKelCK4ZaO6HeEI1KQjqzWA",
+      "channel_title": "The AI Daily Brief: Artificial Intelligence News",
+      "source_type": "AI podcast",
+      "published_at": "2026-12-19T16:12:31Z",
+      "view_count": 9118,
+      "duration_minutes": 30,
+      "url": "https://www.youtube.com/watch?v=36pzvQzuV1k"
+    },
+    {
+      "video_id": "1Vw3E0K8JvU",
+      "title": "TBPN Year in Review, Hallmark's Christmas Cruise, Timeline Reactions | Diet TBPN",
+      "channel_id": "UC-DRzaGnL_vtBUpCFH5M0tg",
+      "channel_title": "TBPN",
+      "source_type": "AI podcast",
+      "published_at": "2026-12-18T23:16:20Z",
+      "view_count": 8989,
+      "duration_minutes": 35,
+      "url": "https://www.youtube.com/watch?v=1Vw3E0K8JvU"
     }
   ]
 }
