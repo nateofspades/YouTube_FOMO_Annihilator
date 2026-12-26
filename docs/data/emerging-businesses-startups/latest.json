@@ -1,7 +1,7 @@
 {
   "slug": "emerging-businesses-startups",
   "title": "Emerging businesses and startups",
-  "generated_at": "2026-12-25T16:01:44.774093Z",
+  "generated_at": "2026-12-26T15:23:06.539301Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,7 +11,7 @@
       "handle": "@ycombinator",
       "source_type": "Accelerator",
       "channel_id": "UCcefcZRL2oaA_uBNeo5UOWg",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "TechCrunch",
@@ -25,7 +25,7 @@
       "handle": "@a16z",
       "source_type": "Venture capital",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "Sequoia Capital",
@@ -53,7 +53,7 @@
       "handle": "@20vc",
       "source_type": "Venture capital",
       "channel_id": "UCf0PBRjhf0rF8fWBIxTuoWA",
-      "recent_video_count": 10
+      "recent_video_count": 8
     },
     {
       "name": "Acquired",
@@ -67,7 +67,7 @@
       "handle": "@mastersofscale_",
       "source_type": "Editorial/media",
       "channel_id": "UCiemDAS1bXMBTx3jIIOukFg",
-      "recent_video_count": 6
+      "recent_video_count": 7
     },
     {
       "name": "My First Million",
@@ -130,7 +130,7 @@
       "handle": "UC6hlQ0x6kPbAGjYkoz53cvA",
       "source_type": "Official company",
       "channel_id": "UC6hlQ0x6kPbAGjYkoz53cvA",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "Startup Grind",
@@ -144,7 +144,7 @@
       "handle": "@DavidSenra",
       "source_type": "Independent creator",
       "channel_id": "UCy2FPslt0LLPsIV0iukvHpQ",
-      "recent_video_count": 14
+      "recent_video_count": 15
     },
     {
       "name": "Starter Story",
@@ -158,14 +158,14 @@
       "handle": "UCPjNBjflYl0-HQtUvOx0Ibw",
       "source_type": "Additional curated source",
       "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
-      "recent_video_count": 9
+      "recent_video_count": 6
     },
     {
       "name": "TBPN",
       "handle": "UC-DRzaGnL_vtBUpCFH5M0tg",
       "source_type": "Additional curated source",
       "channel_id": "UC-DRzaGnL_vtBUpCFH5M0tg",
-      "recent_video_count": 5
+      "recent_video_count": 2
     },
     {
       "name": "The Logan Bartlett Show",
@@ -193,14 +193,14 @@
       "handle": "UCH5_L3ytGbBziX0CLuYdQ1Q",
       "source_type": "Additional curated source",
       "channel_id": "UCH5_L3ytGbBziX0CLuYdQ1Q",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Bloomberg Technology",
       "handle": "UCrM7B7SL_g1edFOnmj-SDKg",
       "source_type": "Additional curated source",
       "channel_id": "UCrM7B7SL_g1edFOnmj-SDKg",
-      "recent_video_count": 21
+      "recent_video_count": 16
     },
     {
       "name": "PitchBook",
@@ -249,7 +249,7 @@
       "handle": "UCwBTFE_6Bsb_EtmXlW2aTlg",
       "source_type": "Additional curated source",
       "channel_id": "UCwBTFE_6Bsb_EtmXlW2aTlg",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "General Catalyst",
@@ -350,8 +350,19 @@
       "recent_video_count": 4
     }
   ],
-  "candidate_count": 172,
+  "candidate_count": 156,
   "results": [
+    {
+      "video_id": "_PsKjg9H1nI",
+      "title": "How Our Mexican Ice Pop Business Brings In $2 Million/Year",
+      "channel_id": "UCH5_L3ytGbBziX0CLuYdQ1Q",
+      "channel_title": "CNBC Make It",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-22T17:00:29Z",
+      "view_count": 229997,
+      "duration_minutes": 7,
+      "url": "https://www.youtube.com/watch?v=_PsKjg9H1nI"
+    },
     {
       "video_id": "UlNEXLwNpSA",
       "title": "Inside the Mind of MrBeast",
@@ -359,31 +370,9 @@
       "channel_title": "David Senra",
       "source_type": "Independent creator",
       "published_at": "2026-12-20T13:00:04Z",
-      "view_count": 181370,
+      "view_count": 193253,
       "duration_minutes": 72,
       "url": "https://www.youtube.com/watch?v=UlNEXLwNpSA"
-    },
-    {
-      "video_id": "wEdomEGmTHo",
-      "title": "Gen Z Nearing 30: This USPS Mail Carrier Earns $44K A Year",
-      "channel_id": "UCH5_L3ytGbBziX0CLuYdQ1Q",
-      "channel_title": "CNBC Make It",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-19T15:00:07Z",
-      "view_count": 180654,
-      "duration_minutes": 6,
-      "url": "https://www.youtube.com/watch?v=wEdomEGmTHo"
-    },
-    {
-      "video_id": "d-M1mV0rUmc",
-      "title": "Grok Bot is scary good at marketing",
-      "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
-      "channel_title": "Greg Isenberg",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-18T22:35:32Z",
-      "view_count": 149663,
-      "duration_minutes": 44,
-      "url": "https://www.youtube.com/watch?v=d-M1mV0rUmc"
     },
     {
       "video_id": "WvUO9rmTiw8",
@@ -392,7 +381,7 @@
       "channel_title": "Starter Story",
       "source_type": "Additional curated source",
       "published_at": "2026-12-23T18:00:28Z",
-      "view_count": 118226,
+      "view_count": 162964,
       "duration_minutes": 14,
       "url": "https://www.youtube.com/watch?v=WvUO9rmTiw8"
     },
@@ -403,9 +392,20 @@
       "channel_title": "Dan Martell",
       "source_type": "Additional curated source",
       "published_at": "2026-12-23T15:03:02Z",
-      "view_count": 85026,
+      "view_count": 103544,
       "duration_minutes": 24,
       "url": "https://www.youtube.com/watch?v=N66luPetsOA"
+    },
+    {
+      "video_id": "UWYktifEeEc",
+      "title": "Master AI Agents in 2027 (Claude, Codex, Gemini)",
+      "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
+      "channel_title": "Greg Isenberg",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-23T21:00:07Z",
+      "view_count": 69830,
+      "duration_minutes": 53,
+      "url": "https://www.youtube.com/watch?v=UWYktifEeEc"
     },
     {
       "video_id": "fHH6WgLLBuk",
@@ -414,29 +414,18 @@
       "channel_title": "My First Million",
       "source_type": "Independent creator",
       "published_at": "2026-12-21T04:30:08Z",
-      "view_count": 65048,
+      "view_count": 67059,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=fHH6WgLLBuk"
     },
     {
-      "video_id": "Wf4d4k324lk",
-      "title": "First Half of SpaceX Double Catch Is Complete",
-      "channel_id": "UCrM7B7SL_g1edFOnmj-SDKg",
-      "channel_title": "Bloomberg Tech",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-21T21:45:12Z",
-      "view_count": 45977,
-      "duration_minutes": 2,
-      "url": "https://www.youtube.com/watch?v=Wf4d4k324lk"
-    },
-    {
       "video_id": "ccQQoUnWYCI",
-      "title": "Why Is Private Equity So Good At Making Money? (Steal Their Strategy)",
+      "title": "Forget Stocks, Try Private Equity",
       "channel_id": "UC5fI3kxC-ewZ6ZXEYgznM7g",
       "channel_title": "Codie Sanchez",
       "source_type": "Additional curated source",
       "published_at": "2026-12-23T16:00:14Z",
-      "view_count": 44170,
+      "view_count": 53469,
       "duration_minutes": 28,
       "url": "https://www.youtube.com/watch?v=ccQQoUnWYCI"
     },
@@ -447,9 +436,20 @@
       "channel_title": "a16z",
       "source_type": "Venture capital",
       "published_at": "2026-12-22T15:30:07Z",
-      "view_count": 40813,
+      "view_count": 49776,
       "duration_minutes": 53,
       "url": "https://www.youtube.com/watch?v=6XL5RtYNyTc"
+    },
+    {
+      "video_id": "Wf4d4k324lk",
+      "title": "First Half of SpaceX Double Catch Is Complete",
+      "channel_id": "UCrM7B7SL_g1edFOnmj-SDKg",
+      "channel_title": "Bloomberg Tech",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-21T21:45:12Z",
+      "view_count": 46116,
+      "duration_minutes": 2,
+      "url": "https://www.youtube.com/watch?v=Wf4d4k324lk"
     },
     {
       "video_id": "EgWnOHcr_XQ",
@@ -458,7 +458,7 @@
       "channel_title": "Y Combinator",
       "source_type": "Accelerator",
       "published_at": "2026-12-22T15:00:07Z",
-      "view_count": 19029,
+      "view_count": 20416,
       "duration_minutes": 29,
       "url": "https://www.youtube.com/watch?v=EgWnOHcr_XQ"
     }

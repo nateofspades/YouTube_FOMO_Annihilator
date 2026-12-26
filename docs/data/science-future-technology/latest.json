@@ -1,7 +1,7 @@
 {
   "slug": "science-future-technology",
   "title": "Science and future technology",
-  "generated_at": "2026-12-25T16:01:44.774093Z",
+  "generated_at": "2026-12-26T15:23:06.539301Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -32,14 +32,14 @@
       "handle": "@smartereveryday",
       "source_type": "Independent creator",
       "channel_id": "UC6107grRI4m0o2-emgoDnAA",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Real Engineering",
       "handle": "@RealEngineering",
       "source_type": "Independent creator",
       "channel_id": "UCR1IuLEqb6UEA_zQ81kwXfg",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Practical Engineering",
@@ -139,7 +139,7 @@
       "handle": "@TwoBitDaVinci",
       "source_type": "Independent creator",
       "channel_id": "UCEgYhf84VjXDz-W7a9-rdCQ",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "Branch Education",
@@ -167,7 +167,7 @@
       "handle": "UCZYTClx2T1of7BRZ86-8fow",
       "source_type": "Additional curated source",
       "channel_id": "UCZYTClx2T1of7BRZ86-8fow",
-      "recent_video_count": 8
+      "recent_video_count": 9
     },
     {
       "name": "minutephysics",
@@ -230,7 +230,7 @@
       "handle": "UCJ0-OtVpF0wOKEqT2Z1HEtA",
       "source_type": "Additional curated source",
       "channel_id": "UCJ0-OtVpF0wOKEqT2Z1HEtA",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "GreatScott!",
@@ -286,14 +286,14 @@
       "handle": "UCYNbYGl89UUowy8oXkipC-Q",
       "source_type": "Additional curated source",
       "channel_id": "UCYNbYGl89UUowy8oXkipC-Q",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Astrum",
       "handle": "UC-9b7aDP6ZN0coj9-xFnrtw",
       "source_type": "Additional curated source",
       "channel_id": "UC-9b7aDP6ZN0coj9-xFnrtw",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "StarTalk",
@@ -307,14 +307,14 @@
       "handle": "UCogrSQkBJn1KF0N9I4oM7eQ",
       "source_type": "Additional curated source",
       "channel_id": "UCogrSQkBJn1KF0N9I4oM7eQ",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "The Royal Institution",
       "handle": "UCYeF244yNGuFefuFKqxIAXw",
       "source_type": "Additional curated source",
       "channel_id": "UCYeF244yNGuFefuFKqxIAXw",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "New Scientist",
@@ -328,7 +328,7 @@
       "handle": "UCtI0Hodo5o5dUb67FeUjDeA",
       "source_type": "Additional curated source",
       "channel_id": "UCtI0Hodo5o5dUb67FeUjDeA",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Everyday Astronaut",
@@ -359,7 +359,7 @@
       "recent_video_count": 1
     }
   ],
-  "candidate_count": 98,
+  "candidate_count": 92,
   "results": [
     {
       "video_id": "DpK7YjT7sKg",
@@ -368,42 +368,20 @@
       "channel_title": "Everyday Astronaut",
       "source_type": "Additional curated source",
       "published_at": "2026-12-23T17:37:14Z",
-      "view_count": 8832612,
+      "view_count": 10107275,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=DpK7YjT7sKg"
     },
     {
-      "video_id": "ySV9CaDPTak",
-      "title": "Starship - Don't Panic",
-      "channel_id": "UCtI0Hodo5o5dUb67FeUjDeA",
-      "channel_title": "SpaceX",
+      "video_id": "XhxgnM3QQVk",
+      "title": "Batteries are really good now",
+      "channel_id": "UCy0tKL1T7wFoYcxCe0xjN6Q",
+      "channel_title": "Technology Connections",
       "source_type": "Additional curated source",
-      "published_at": "2026-12-19T15:01:17Z",
-      "view_count": 3419815,
-      "duration_minutes": 28,
-      "url": "https://www.youtube.com/watch?v=ySV9CaDPTak"
-    },
-    {
-      "video_id": "wuKlZtYJzCA",
-      "title": "It Took 2 HELICOPTERS and 4 YEARS to make this video (U.S. Coast Guard) - Smarter Every Day 319",
-      "channel_id": "UC6107grRI4m0o2-emgoDnAA",
-      "channel_title": "SmarterEveryDay",
-      "source_type": "Independent creator",
-      "published_at": "2026-12-19T15:01:27Z",
-      "view_count": 1394392,
-      "duration_minutes": 38,
-      "url": "https://www.youtube.com/watch?v=wuKlZtYJzCA"
-    },
-    {
-      "video_id": "3edb4xqo-k4",
-      "title": "Why Solar Won't Work on the Moon",
-      "channel_id": "UCR1IuLEqb6UEA_zQ81kwXfg",
-      "channel_title": "Real Engineering",
-      "source_type": "Independent creator",
-      "published_at": "2026-12-19T15:00:10Z",
-      "view_count": 1053343,
-      "duration_minutes": 32,
-      "url": "https://www.youtube.com/watch?v=3edb4xqo-k4"
+      "published_at": "2026-12-25T15:19:46Z",
+      "view_count": 1661044,
+      "duration_minutes": 52,
+      "url": "https://www.youtube.com/watch?v=XhxgnM3QQVk"
     },
     {
       "video_id": "lCZOrZDBMM4",
@@ -412,7 +390,7 @@
       "channel_title": "Scott Manley",
       "source_type": "Additional curated source",
       "published_at": "2026-12-23T06:59:57Z",
-      "view_count": 976377,
+      "view_count": 1034378,
       "duration_minutes": 23,
       "url": "https://www.youtube.com/watch?v=lCZOrZDBMM4"
     },
@@ -423,7 +401,7 @@
       "channel_title": "Sabine Hossenfelder",
       "source_type": "Additional curated source",
       "published_at": "2026-12-22T16:00:25Z",
-      "view_count": 927478,
+      "view_count": 952528,
       "duration_minutes": 7,
       "url": "https://www.youtube.com/watch?v=Pv1J7eaj8ho"
     },
@@ -434,7 +412,7 @@
       "channel_title": "StarTalk",
       "source_type": "Additional curated source",
       "published_at": "2026-12-19T16:00:16Z",
-      "view_count": 852063,
+      "view_count": 872520,
       "duration_minutes": 47,
       "url": "https://www.youtube.com/watch?v=Kl-ZMbY6Px4"
     },
@@ -445,7 +423,7 @@
       "channel_title": "Periodic Videos",
       "source_type": "Editorial/media",
       "published_at": "2026-12-20T12:15:30Z",
-      "view_count": 761979,
+      "view_count": 787545,
       "duration_minutes": 8,
       "url": "https://www.youtube.com/watch?v=i97S466yThI"
     },
@@ -456,9 +434,20 @@
       "channel_title": "TED-Ed",
       "source_type": "Additional curated source",
       "published_at": "2026-12-22T16:01:20Z",
-      "view_count": 714295,
+      "view_count": 759138,
       "duration_minutes": 5,
       "url": "https://www.youtube.com/watch?v=ngjMB3Cq8tk"
+    },
+    {
+      "video_id": "8cP9PVSpIFg",
+      "title": "The Woman Who Hibernated Every Winter for 30 Years (And What Her Brain Revealed)",
+      "channel_id": "UCciQ8wFcVoIIMi-lfu8-cjQ",
+      "channel_title": "Anton Petrov",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-23T22:00:26Z",
+      "view_count": 717686,
+      "duration_minutes": 18,
+      "url": "https://www.youtube.com/watch?v=8cP9PVSpIFg"
     },
     {
       "video_id": "AYJb2HVLPHY",
@@ -467,9 +456,20 @@
       "channel_title": "Cleo Abram",
       "source_type": "Editorial/media",
       "published_at": "2026-12-22T14:16:22Z",
-      "view_count": 618713,
+      "view_count": 651038,
       "duration_minutes": 66,
       "url": "https://www.youtube.com/watch?v=AYJb2HVLPHY"
+    },
+    {
+      "video_id": "wzi3DLxWALg",
+      "title": "NASA Connects Lunar Operations at the Moon Base",
+      "channel_id": "UCLA_DiR1FfKNvjuUpBHmylQ",
+      "channel_title": "NASA",
+      "source_type": "Government",
+      "published_at": "2026-12-21T17:58:42Z",
+      "view_count": 590341,
+      "duration_minutes": 2,
+      "url": "https://www.youtube.com/watch?v=wzi3DLxWALg"
     }
   ]
 }

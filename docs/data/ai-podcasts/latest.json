@@ -1,7 +1,7 @@
 {
   "slug": "ai-podcasts",
   "title": "AI podcasts",
-  "generated_at": "2026-12-25T16:01:44.774093Z",
+  "generated_at": "2026-12-26T15:23:06.539301Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,14 +11,14 @@
       "handle": "UCJIfeSCssxSC_Dhc5s7woww",
       "source_type": "AI podcast",
       "channel_id": "UCJIfeSCssxSC_Dhc5s7woww",
-      "recent_video_count": 23
+      "recent_video_count": 28
     },
     {
       "name": "Dwarkesh Patel",
       "handle": "UCXl4i9dYBrFOabk0xGmbkRA",
       "source_type": "AI podcast",
       "channel_id": "UCXl4i9dYBrFOabk0xGmbkRA",
-      "recent_video_count": 8
+      "recent_video_count": 7
     },
     {
       "name": "Latent Space",
@@ -32,7 +32,7 @@
       "handle": "UCjNRVMBVI30Sak_p6HRWhIA",
       "source_type": "AI podcast",
       "channel_id": "UCjNRVMBVI30Sak_p6HRWhIA",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "No Priors",
@@ -53,7 +53,7 @@
       "handle": "UC9tpZnMLKv5vbZIGuIIPmNg",
       "source_type": "AI podcast",
       "channel_id": "UC9tpZnMLKv5vbZIGuIIPmNg",
-      "recent_video_count": 2
+      "recent_video_count": 0
     },
     {
       "name": "The AI Breakdown",
@@ -67,7 +67,7 @@
       "handle": "UCdHpbfqjELZmhqY3k0ELGcQ",
       "source_type": "AI podcast",
       "channel_id": "UCdHpbfqjELZmhqY3k0ELGcQ",
-      "recent_video_count": 9
+      "recent_video_count": 8
     },
     {
       "name": "The Gradient",
@@ -88,7 +88,7 @@
       "handle": "UCgx8lqX3QsHgH0bQq7-EHVg",
       "source_type": "AI podcast",
       "channel_id": "UCgx8lqX3QsHgH0bQq7-EHVg",
-      "recent_video_count": 8
+      "recent_video_count": 6
     },
     {
       "name": "AI Agents Podcast",
@@ -102,21 +102,21 @@
       "handle": "UCKelCK4ZaO6HeEI1KQjqzWA",
       "source_type": "AI podcast",
       "channel_id": "UCKelCK4ZaO6HeEI1KQjqzWA",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "Hard Fork",
       "handle": "UCZcR2SVWaGWNlMqPxvQS3vw",
       "source_type": "AI podcast",
       "channel_id": "UCZcR2SVWaGWNlMqPxvQS3vw",
-      "recent_video_count": 4
+      "recent_video_count": 2
     },
     {
       "name": "Machine Learning Street Talk",
       "handle": "UCMLtBahI5DMrt0NPvDSoIRQ",
       "source_type": "AI podcast",
       "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "recent_video_count": 12
+      "recent_video_count": 8
     },
     {
       "name": "Eye on AI",
@@ -165,7 +165,7 @@
       "handle": "UCaKiCexVhZ459j9sZ2e7XdQ",
       "source_type": "AI podcast",
       "channel_id": "UCaKiCexVhZ459j9sZ2e7XdQ",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "Data Skeptic",
@@ -228,21 +228,21 @@
       "handle": "UC-DRzaGnL_vtBUpCFH5M0tg",
       "source_type": "AI podcast",
       "channel_id": "UC-DRzaGnL_vtBUpCFH5M0tg",
-      "recent_video_count": 5
+      "recent_video_count": 2
     },
     {
       "name": "Decoder with Nilay Patel",
       "handle": "UCYRwJnCWfBqFHEHrgc18FFw",
       "source_type": "AI podcast",
       "channel_id": "UCYRwJnCWfBqFHEHrgc18FFw",
-      "recent_video_count": 16
+      "recent_video_count": 13
     },
     {
       "name": "The Vergecast",
       "handle": "UCVHdvAX5-R8y5l9xp6nroBQ",
       "source_type": "AI podcast",
       "channel_id": "UCVHdvAX5-R8y5l9xp6nroBQ",
-      "recent_video_count": 4
+      "recent_video_count": 2
     },
     {
       "name": "AXRP",
@@ -256,7 +256,7 @@
       "handle": "UCXi7Hg2nSB40ujzM2CMtF-Q",
       "source_type": "AI podcast",
       "channel_id": "UCXi7Hg2nSB40ujzM2CMtF-Q",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "Gradient Dissent",
@@ -343,7 +343,7 @@
       "recent_video_count": 2
     }
   ],
-  "candidate_count": 147,
+  "candidate_count": 130,
   "results": [
     {
       "video_id": "8dHMivj4wmA",
@@ -352,7 +352,7 @@
       "channel_title": "Lex Clips",
       "source_type": "AI podcast",
       "published_at": "2026-12-21T13:00:12Z",
-      "view_count": 537063,
+      "view_count": 549387,
       "duration_minutes": 14,
       "url": "https://www.youtube.com/watch?v=8dHMivj4wmA"
     },
@@ -363,7 +363,7 @@
       "channel_title": "Decoder with Nilay Patel",
       "source_type": "AI podcast",
       "published_at": "2026-12-21T14:18:10Z",
-      "view_count": 136615,
+      "view_count": 150288,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=W28223NPm_8"
     },
@@ -374,7 +374,7 @@
       "channel_title": "Cheeky Pint",
       "source_type": "AI podcast",
       "published_at": "2026-12-19T19:00:14Z",
-      "view_count": 131650,
+      "view_count": 134123,
       "duration_minutes": 2,
       "url": "https://www.youtube.com/watch?v=_-22Vx8VCGo"
     },
@@ -385,20 +385,9 @@
       "channel_title": "Dwarkesh Patel",
       "source_type": "AI podcast",
       "published_at": "2026-12-22T21:34:06Z",
-      "view_count": 91621,
+      "view_count": 97573,
       "duration_minutes": 2,
       "url": "https://www.youtube.com/watch?v=lVLinQ9gveU"
-    },
-    {
-      "video_id": "6XL5RtYNyTc",
-      "title": "Gemini’s Post-Training VP and API Lead on How Google Accelerated Its AI Breakthroughs",
-      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "channel_title": "a16z",
-      "source_type": "AI podcast",
-      "published_at": "2026-12-22T15:30:07Z",
-      "view_count": 40813,
-      "duration_minutes": 53,
-      "url": "https://www.youtube.com/watch?v=6XL5RtYNyTc"
     },
     {
       "video_id": "6JWQHpYqIsc",
@@ -407,9 +396,20 @@
       "channel_title": "80,000 Hours",
       "source_type": "AI podcast",
       "published_at": "2026-12-23T17:22:18Z",
-      "view_count": 36581,
+      "view_count": 51825,
       "duration_minutes": 19,
       "url": "https://www.youtube.com/watch?v=6JWQHpYqIsc"
+    },
+    {
+      "video_id": "6XL5RtYNyTc",
+      "title": "Gemini’s Post-Training VP and API Lead on How Google Accelerated Its AI Breakthroughs",
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_title": "a16z",
+      "source_type": "AI podcast",
+      "published_at": "2026-12-22T15:30:07Z",
+      "view_count": 49798,
+      "duration_minutes": 53,
+      "url": "https://www.youtube.com/watch?v=6XL5RtYNyTc"
     },
     {
       "video_id": "gNyceR67wOg",
@@ -418,7 +418,7 @@
       "channel_title": "Machine Learning Street Talk",
       "source_type": "AI podcast",
       "published_at": "2026-12-24T17:45:02Z",
-      "view_count": 13249,
+      "view_count": 22030,
       "duration_minutes": 80,
       "url": "https://www.youtube.com/watch?v=gNyceR67wOg"
     },
@@ -429,7 +429,7 @@
       "channel_title": "Latent Space",
       "source_type": "AI podcast",
       "published_at": "2026-12-21T16:00:18Z",
-      "view_count": 10175,
+      "view_count": 11077,
       "duration_minutes": 69,
       "url": "https://www.youtube.com/watch?v=Jb9useQG_TE"
     },
@@ -440,20 +440,20 @@
       "channel_title": "The AI Daily Brief: Artificial Intelligence News",
       "source_type": "AI podcast",
       "published_at": "2026-12-19T16:12:31Z",
-      "view_count": 9118,
+      "view_count": 9233,
       "duration_minutes": 30,
       "url": "https://www.youtube.com/watch?v=36pzvQzuV1k"
     },
     {
-      "video_id": "1Vw3E0K8JvU",
-      "title": "TBPN Year in Review, Hallmark's Christmas Cruise, Timeline Reactions | Diet TBPN",
-      "channel_id": "UC-DRzaGnL_vtBUpCFH5M0tg",
-      "channel_title": "TBPN",
+      "video_id": "qjIpZX846LE",
+      "title": "1055: The AI Career Skills Claude Still Can't Replace (with Katie Malone)",
+      "channel_id": "UCMbtqTGdSsxYYhhTpV4lSTQ",
+      "channel_title": "Super Data Science: ML & AI Podcast with Jon Krohn",
       "source_type": "AI podcast",
-      "published_at": "2026-12-18T23:16:20Z",
-      "view_count": 8989,
-      "duration_minutes": 35,
-      "url": "https://www.youtube.com/watch?v=1Vw3E0K8JvU"
+      "published_at": "2026-12-22T12:00:15Z",
+      "view_count": 5084,
+      "duration_minutes": 51,
+      "url": "https://www.youtube.com/watch?v=qjIpZX846LE"
     }
   ]
 }
