@@ -1,7 +1,7 @@
 {
   "slug": "science-future-technology",
   "title": "Science and future technology",
-  "generated_at": "2026-12-26T15:23:06.539301Z",
+  "generated_at": "2026-12-27T15:45:15.298733Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -39,7 +39,7 @@
       "handle": "@RealEngineering",
       "source_type": "Independent creator",
       "channel_id": "UCR1IuLEqb6UEA_zQ81kwXfg",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Practical Engineering",
@@ -74,21 +74,21 @@
       "handle": "@NASA",
       "source_type": "Government",
       "channel_id": "UCLA_DiR1FfKNvjuUpBHmylQ",
-      "recent_video_count": 9
+      "recent_video_count": 10
     },
     {
       "name": "European Space Agency",
       "handle": "@EuropeanSpaceAgency",
       "source_type": "Government",
       "channel_id": "UCIBaDdAbGlFDeS33shmlD0A",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "Cleo Abram",
       "handle": "@CleoAbram",
       "source_type": "Editorial/media",
       "channel_id": "UC415bOPUcGSamy543abLmRA",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "Undecided",
@@ -132,7 +132,7 @@
       "handle": "@periodicvideos",
       "source_type": "Editorial/media",
       "channel_id": "UCtESv1e7ntJaLJYKIO1FoYw",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Two Bit da Vinci",
@@ -181,7 +181,7 @@
       "handle": "UCeiYXex_fwgYDonaTcSIk6w",
       "source_type": "Additional curated source",
       "channel_id": "UCeiYXex_fwgYDonaTcSIk6w",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "NileRed",
@@ -195,7 +195,7 @@
       "handle": "UC1VLQPn9cYSqx8plbk9RxxQ",
       "source_type": "Additional curated source",
       "channel_id": "UC1VLQPn9cYSqx8plbk9RxxQ",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Steve Mould",
@@ -272,7 +272,7 @@
       "handle": "UC1yNl2E66ZzKApQdRuTQ4tw",
       "source_type": "Additional curated source",
       "channel_id": "UC1yNl2E66ZzKApQdRuTQ4tw",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "Anton Petrov",
@@ -300,28 +300,28 @@
       "handle": "UCqoAEDirJPjEUFcF2FklnBA",
       "source_type": "Additional curated source",
       "channel_id": "UCqoAEDirJPjEUFcF2FklnBA",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "Fraser Cain",
       "handle": "UCogrSQkBJn1KF0N9I4oM7eQ",
       "source_type": "Additional curated source",
       "channel_id": "UCogrSQkBJn1KF0N9I4oM7eQ",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "The Royal Institution",
       "handle": "UCYeF244yNGuFefuFKqxIAXw",
       "source_type": "Additional curated source",
       "channel_id": "UCYeF244yNGuFefuFKqxIAXw",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "New Scientist",
       "handle": "UCt5OA3LingpZBeEyPYmputQ",
       "source_type": "Additional curated source",
       "channel_id": "UCt5OA3LingpZBeEyPYmputQ",
-      "recent_video_count": 6
+      "recent_video_count": 7
     },
     {
       "name": "SpaceX",
@@ -359,7 +359,7 @@
       "recent_video_count": 1
     }
   ],
-  "candidate_count": 92,
+  "candidate_count": 88,
   "results": [
     {
       "video_id": "DpK7YjT7sKg",
@@ -368,7 +368,7 @@
       "channel_title": "Everyday Astronaut",
       "source_type": "Additional curated source",
       "published_at": "2026-12-23T17:37:14Z",
-      "view_count": 10107275,
+      "view_count": 10900854,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=DpK7YjT7sKg"
     },
@@ -379,7 +379,7 @@
       "channel_title": "Technology Connections",
       "source_type": "Additional curated source",
       "published_at": "2026-12-25T15:19:46Z",
-      "view_count": 1661044,
+      "view_count": 2966315,
       "duration_minutes": 52,
       "url": "https://www.youtube.com/watch?v=XhxgnM3QQVk"
     },
@@ -390,7 +390,7 @@
       "channel_title": "Scott Manley",
       "source_type": "Additional curated source",
       "published_at": "2026-12-23T06:59:57Z",
-      "view_count": 1034378,
+      "view_count": 1078516,
       "duration_minutes": 23,
       "url": "https://www.youtube.com/watch?v=lCZOrZDBMM4"
     },
@@ -401,31 +401,20 @@
       "channel_title": "Sabine Hossenfelder",
       "source_type": "Additional curated source",
       "published_at": "2026-12-22T16:00:25Z",
-      "view_count": 952528,
+      "view_count": 969829,
       "duration_minutes": 7,
       "url": "https://www.youtube.com/watch?v=Pv1J7eaj8ho"
     },
     {
-      "video_id": "Kl-ZMbY6Px4",
-      "title": "(Super)natural Science, with Charles Liu",
-      "channel_id": "UCqoAEDirJPjEUFcF2FklnBA",
-      "channel_title": "StarTalk",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-19T16:00:16Z",
-      "view_count": 872520,
-      "duration_minutes": 47,
-      "url": "https://www.youtube.com/watch?v=Kl-ZMbY6Px4"
-    },
-    {
-      "video_id": "i97S466yThI",
-      "title": "Discovery of Methanetetrol - Periodic Table of Videos",
-      "channel_id": "UCtESv1e7ntJaLJYKIO1FoYw",
-      "channel_title": "Periodic Videos",
+      "video_id": "MQtHyEiCqoY",
+      "title": "We’re About to Reach Mercury",
+      "channel_id": "UC415bOPUcGSamy543abLmRA",
+      "channel_title": "Cleo Abram",
       "source_type": "Editorial/media",
-      "published_at": "2026-12-20T12:15:30Z",
-      "view_count": 787545,
-      "duration_minutes": 8,
-      "url": "https://www.youtube.com/watch?v=i97S466yThI"
+      "published_at": "2026-12-26T15:05:19Z",
+      "view_count": 964931,
+      "duration_minutes": 1,
+      "url": "https://www.youtube.com/watch?v=MQtHyEiCqoY"
     },
     {
       "video_id": "ngjMB3Cq8tk",
@@ -434,7 +423,7 @@
       "channel_title": "TED-Ed",
       "source_type": "Additional curated source",
       "published_at": "2026-12-22T16:01:20Z",
-      "view_count": 759138,
+      "view_count": 795706,
       "duration_minutes": 5,
       "url": "https://www.youtube.com/watch?v=ngjMB3Cq8tk"
     },
@@ -445,20 +434,31 @@
       "channel_title": "Anton Petrov",
       "source_type": "Additional curated source",
       "published_at": "2026-12-23T22:00:26Z",
-      "view_count": 717686,
+      "view_count": 764288,
       "duration_minutes": 18,
       "url": "https://www.youtube.com/watch?v=8cP9PVSpIFg"
     },
     {
-      "video_id": "AYJb2HVLPHY",
-      "title": "Doomsday: What Next, with Marvel Head Kevin Feige",
-      "channel_id": "UC415bOPUcGSamy543abLmRA",
-      "channel_title": "Cleo Abram",
-      "source_type": "Editorial/media",
-      "published_at": "2026-12-22T14:16:22Z",
-      "view_count": 651038,
-      "duration_minutes": 66,
-      "url": "https://www.youtube.com/watch?v=AYJb2HVLPHY"
+      "video_id": "En5rSRdMh08",
+      "title": "Why Did Birds Lose Their Teeth?",
+      "channel_id": "UCeiYXex_fwgYDonaTcSIk6w",
+      "channel_title": "MinuteEarth",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-24T17:15:17Z",
+      "view_count": 665483,
+      "duration_minutes": 3,
+      "url": "https://www.youtube.com/watch?v=En5rSRdMh08"
+    },
+    {
+      "video_id": "31-bhwAcNe0",
+      "title": "Inside the $6.3 Billion Heist That Shook Crypto",
+      "channel_id": "UC4QZ_LsYcvcq7qOsOhpAX4A",
+      "channel_title": "ColdFusion",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-23T20:24:38Z",
+      "view_count": 636293,
+      "duration_minutes": 20,
+      "url": "https://www.youtube.com/watch?v=31-bhwAcNe0"
     },
     {
       "video_id": "wzi3DLxWALg",
@@ -467,7 +467,7 @@
       "channel_title": "NASA",
       "source_type": "Government",
       "published_at": "2026-12-21T17:58:42Z",
-      "view_count": 590341,
+      "view_count": 629083,
       "duration_minutes": 2,
       "url": "https://www.youtube.com/watch?v=wzi3DLxWALg"
     }

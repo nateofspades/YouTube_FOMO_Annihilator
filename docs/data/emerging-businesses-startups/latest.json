@@ -1,7 +1,7 @@
 {
   "slug": "emerging-businesses-startups",
   "title": "Emerging businesses and startups",
-  "generated_at": "2026-12-26T15:23:06.539301Z",
+  "generated_at": "2026-12-27T15:45:15.298733Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -46,7 +46,7 @@
       "handle": "@LennysPodcast",
       "source_type": "Independent creator",
       "channel_id": "UC6t1O76G0jYXOAoYCm153dA",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "20VC",
@@ -67,14 +67,14 @@
       "handle": "@mastersofscale_",
       "source_type": "Editorial/media",
       "channel_id": "UCiemDAS1bXMBTx3jIIOukFg",
-      "recent_video_count": 7
+      "recent_video_count": 6
     },
     {
       "name": "My First Million",
       "handle": "@myfirstmillionpod",
       "source_type": "Independent creator",
       "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
-      "recent_video_count": 5
+      "recent_video_count": 6
     },
     {
       "name": "MicroConf",
@@ -95,7 +95,7 @@
       "handle": "@Slidebean",
       "source_type": "Official company",
       "channel_id": "UC4bq21IPPbpu0Qrsl7LW0sw",
-      "recent_video_count": 7
+      "recent_video_count": 4
     },
     {
       "name": "Bessemer Venture Partners",
@@ -130,7 +130,7 @@
       "handle": "UC6hlQ0x6kPbAGjYkoz53cvA",
       "source_type": "Official company",
       "channel_id": "UC6hlQ0x6kPbAGjYkoz53cvA",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Startup Grind",
@@ -144,7 +144,7 @@
       "handle": "@DavidSenra",
       "source_type": "Independent creator",
       "channel_id": "UCy2FPslt0LLPsIV0iukvHpQ",
-      "recent_video_count": 15
+      "recent_video_count": 13
     },
     {
       "name": "Starter Story",
@@ -158,7 +158,7 @@
       "handle": "UCPjNBjflYl0-HQtUvOx0Ibw",
       "source_type": "Additional curated source",
       "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
-      "recent_video_count": 6
+      "recent_video_count": 7
     },
     {
       "name": "TBPN",
@@ -228,7 +228,7 @@
       "handle": "UClebMzrpRNTWVfZXw2jfsSw",
       "source_type": "Additional curated source",
       "channel_id": "UClebMzrpRNTWVfZXw2jfsSw",
-      "recent_video_count": 11
+      "recent_video_count": 9
     },
     {
       "name": "500 Global",
@@ -305,7 +305,7 @@
       "handle": "UCJ4E393uI8mWRlSqgoeUKKw",
       "source_type": "Additional curated source",
       "channel_id": "UCJ4E393uI8mWRlSqgoeUKKw",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "Rob Walling",
@@ -340,17 +340,17 @@
       "handle": "UCA-mWX9CvCTVFWRMb9bKc9w",
       "source_type": "Additional curated source",
       "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-      "recent_video_count": 15
+      "recent_video_count": 16
     },
     {
       "name": "Codie Sanchez",
       "handle": "UC5fI3kxC-ewZ6ZXEYgznM7g",
       "source_type": "Additional curated source",
       "channel_id": "UC5fI3kxC-ewZ6ZXEYgznM7g",
-      "recent_video_count": 4
+      "recent_video_count": 5
     }
   ],
-  "candidate_count": 156,
+  "candidate_count": 151,
   "results": [
     {
       "video_id": "_PsKjg9H1nI",
@@ -359,20 +359,9 @@
       "channel_title": "CNBC Make It",
       "source_type": "Additional curated source",
       "published_at": "2026-12-22T17:00:29Z",
-      "view_count": 229997,
+      "view_count": 283411,
       "duration_minutes": 7,
       "url": "https://www.youtube.com/watch?v=_PsKjg9H1nI"
-    },
-    {
-      "video_id": "UlNEXLwNpSA",
-      "title": "Inside the Mind of MrBeast",
-      "channel_id": "UCy2FPslt0LLPsIV0iukvHpQ",
-      "channel_title": "David Senra",
-      "source_type": "Independent creator",
-      "published_at": "2026-12-20T13:00:04Z",
-      "view_count": 193253,
-      "duration_minutes": 72,
-      "url": "https://www.youtube.com/watch?v=UlNEXLwNpSA"
     },
     {
       "video_id": "WvUO9rmTiw8",
@@ -381,7 +370,7 @@
       "channel_title": "Starter Story",
       "source_type": "Additional curated source",
       "published_at": "2026-12-23T18:00:28Z",
-      "view_count": 162964,
+      "view_count": 197240,
       "duration_minutes": 14,
       "url": "https://www.youtube.com/watch?v=WvUO9rmTiw8"
     },
@@ -392,7 +381,7 @@
       "channel_title": "Dan Martell",
       "source_type": "Additional curated source",
       "published_at": "2026-12-23T15:03:02Z",
-      "view_count": 103544,
+      "view_count": 118869,
       "duration_minutes": 24,
       "url": "https://www.youtube.com/watch?v=N66luPetsOA"
     },
@@ -403,7 +392,7 @@
       "channel_title": "Greg Isenberg",
       "source_type": "Additional curated source",
       "published_at": "2026-12-23T21:00:07Z",
-      "view_count": 69830,
+      "view_count": 77933,
       "duration_minutes": 53,
       "url": "https://www.youtube.com/watch?v=UWYktifEeEc"
     },
@@ -414,7 +403,7 @@
       "channel_title": "My First Million",
       "source_type": "Independent creator",
       "published_at": "2026-12-21T04:30:08Z",
-      "view_count": 67059,
+      "view_count": 68182,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=fHH6WgLLBuk"
     },
@@ -425,7 +414,7 @@
       "channel_title": "Codie Sanchez",
       "source_type": "Additional curated source",
       "published_at": "2026-12-23T16:00:14Z",
-      "view_count": 53469,
+      "view_count": 62927,
       "duration_minutes": 28,
       "url": "https://www.youtube.com/watch?v=ccQQoUnWYCI"
     },
@@ -436,7 +425,7 @@
       "channel_title": "a16z",
       "source_type": "Venture capital",
       "published_at": "2026-12-22T15:30:07Z",
-      "view_count": 49776,
+      "view_count": 57304,
       "duration_minutes": 53,
       "url": "https://www.youtube.com/watch?v=6XL5RtYNyTc"
     },
@@ -447,9 +436,20 @@
       "channel_title": "Bloomberg Tech",
       "source_type": "Additional curated source",
       "published_at": "2026-12-21T21:45:12Z",
-      "view_count": 46116,
+      "view_count": 46230,
       "duration_minutes": 2,
       "url": "https://www.youtube.com/watch?v=Wf4d4k324lk"
+    },
+    {
+      "video_id": "9-t4vh4azEA",
+      "title": "How Uber Beat Lyft",
+      "channel_id": "UCy2FPslt0LLPsIV0iukvHpQ",
+      "channel_title": "David Senra",
+      "source_type": "Independent creator",
+      "published_at": "2026-12-21T22:10:46Z",
+      "view_count": 45666,
+      "duration_minutes": 1,
+      "url": "https://www.youtube.com/watch?v=9-t4vh4azEA"
     },
     {
       "video_id": "EgWnOHcr_XQ",
@@ -458,7 +458,7 @@
       "channel_title": "Y Combinator",
       "source_type": "Accelerator",
       "published_at": "2026-12-22T15:00:07Z",
-      "view_count": 20416,
+      "view_count": 22006,
       "duration_minutes": 29,
       "url": "https://www.youtube.com/watch?v=EgWnOHcr_XQ"
     }

@@ -1,7 +1,7 @@
 {
   "slug": "business-podcasts",
   "title": "Business podcasts",
-  "generated_at": "2026-12-26T15:23:06.539301Z",
+  "generated_at": "2026-12-27T15:45:15.298733Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -18,7 +18,7 @@
       "handle": "@MyFirstMillionPod",
       "source_type": "Business podcast",
       "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
-      "recent_video_count": 5
+      "recent_video_count": 6
     },
     {
       "name": "Acquired",
@@ -32,7 +32,7 @@
       "handle": "@allin",
       "source_type": "Business podcast",
       "channel_id": "UCESLZhusAkFfsNsApnjF_Cg",
-      "recent_video_count": 5
+      "recent_video_count": 2
     },
     {
       "name": "Guy Raz / How I Built This",
@@ -53,14 +53,14 @@
       "handle": "@LennysPodcast",
       "source_type": "Business podcast",
       "channel_id": "UC6t1O76G0jYXOAoYCm153dA",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "Masters of Scale",
       "handle": "@MastersofScale_",
       "source_type": "Business podcast",
       "channel_id": "UCiemDAS1bXMBTx3jIIOukFg",
-      "recent_video_count": 7
+      "recent_video_count": 6
     },
     {
       "name": "Invest Like The Best",
@@ -102,14 +102,14 @@
       "handle": "@TheProfGPod",
       "source_type": "Business podcast",
       "channel_id": "UC1E1SVcVyU3ntWMSQEp38Yw",
-      "recent_video_count": 12
+      "recent_video_count": 14
     },
     {
       "name": "Pivot with Kara Swisher and Scott Galloway",
       "handle": "@pivot",
       "source_type": "Business podcast",
       "channel_id": "UCBHGZpDF2fsqPIPi0pNyuTg",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "Tim Ferriss",
@@ -158,14 +158,14 @@
       "handle": "UCGX7nGXpz-CmO_Arg-cgJ7A",
       "source_type": "Business podcast",
       "channel_id": "UCGX7nGXpz-CmO_Arg-cgJ7A",
-      "recent_video_count": 28
+      "recent_video_count": 30
     },
     {
       "name": "The Jordan Harbinger Show",
       "handle": "UCGLcx_fFZ3GlLXO5anHSm9w",
       "source_type": "Business podcast",
       "channel_id": "UCGLcx_fFZ3GlLXO5anHSm9w",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "The Iced Coffee Hour",
@@ -193,7 +193,7 @@
       "handle": "UCncFI0XEvTu7k4er6BgVN9g",
       "source_type": "Business podcast",
       "channel_id": "UCncFI0XEvTu7k4er6BgVN9g",
-      "recent_video_count": 24
+      "recent_video_count": 26
     },
     {
       "name": "Smart Passive Income",
@@ -228,7 +228,7 @@
       "handle": "UCGtXqPiNV8YC0GMUzY-EUFg",
       "source_type": "Business podcast",
       "channel_id": "UCGtXqPiNV8YC0GMUzY-EUFg",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "Marketing School",
@@ -249,7 +249,7 @@
       "playlist_id": "PLkL7BvJXiqSQu3i72hSrG4vUkDuaneHuB",
       "source_type": "Business podcast",
       "channel_id": "UCIaH-gZIVC432YRjNVvnyCA",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "The School of Greatness",
@@ -298,7 +298,7 @@
       "playlist_id": "PLQHTakJAwGLMQxKVlKUVpC7aiYTZ2j2J9",
       "source_type": "Business podcast",
       "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "The Futur Podcast",
@@ -350,7 +350,7 @@
       "recent_video_count": 0
     }
   ],
-  "candidate_count": 195,
+  "candidate_count": 199,
   "results": [
     {
       "video_id": "xxu6uc6Xxdc",
@@ -359,7 +359,7 @@
       "channel_title": "The Diary Of A CEO",
       "source_type": "Business podcast",
       "published_at": "2026-12-21T08:00:12Z",
-      "view_count": 2937253,
+      "view_count": 3137271,
       "duration_minutes": 165,
       "url": "https://www.youtube.com/watch?v=xxu6uc6Xxdc"
     },
@@ -370,7 +370,7 @@
       "channel_title": "The Iced Coffee Hour",
       "source_type": "Business podcast",
       "published_at": "2026-12-20T17:00:29Z",
-      "view_count": 631150,
+      "view_count": 662539,
       "duration_minutes": 150,
       "url": "https://www.youtube.com/watch?v=T-U_YSSLRIw"
     },
@@ -381,20 +381,9 @@
       "channel_title": "PBD Podcast",
       "source_type": "Business podcast",
       "published_at": "2026-12-23T17:10:37Z",
-      "view_count": 355198,
+      "view_count": 373096,
       "duration_minutes": 169,
       "url": "https://www.youtube.com/watch?v=_P8WgWskxHA"
-    },
-    {
-      "video_id": "D_Np8NOkkXA",
-      "title": "How to Get So Rich in 2027 That It Feels ILLEGAL",
-      "channel_id": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "channel_title": "Alex Hormozi",
-      "source_type": "Business podcast",
-      "published_at": "2026-12-20T15:04:26Z",
-      "view_count": 323880,
-      "duration_minutes": 24,
-      "url": "https://www.youtube.com/watch?v=D_Np8NOkkXA"
     },
     {
       "video_id": "k3oMxiOo3v8",
@@ -403,7 +392,7 @@
       "channel_title": "The Prof G Pod – Scott Galloway",
       "source_type": "Business podcast",
       "published_at": "2026-12-23T22:00:21Z",
-      "view_count": 271387,
+      "view_count": 313458,
       "duration_minutes": 12,
       "url": "https://www.youtube.com/watch?v=k3oMxiOo3v8"
     },
@@ -414,20 +403,9 @@
       "channel_title": "All-In Podcast",
       "source_type": "Business podcast",
       "published_at": "2026-12-23T18:32:08Z",
-      "view_count": 192445,
+      "view_count": 261244,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=Pji93EeJz1Y"
-    },
-    {
-      "video_id": "ZRZUwVLijII",
-      "title": "Kara Swisher’s Advice for Tech CEOs: “Sit Down and Shut Up”",
-      "channel_id": "UCBHGZpDF2fsqPIPi0pNyuTg",
-      "channel_title": "Pivot with Kara Swisher and Scott Galloway",
-      "source_type": "Business podcast",
-      "published_at": "2026-12-22T14:00:00Z",
-      "view_count": 167103,
-      "duration_minutes": 38,
-      "url": "https://www.youtube.com/watch?v=ZRZUwVLijII"
     },
     {
       "video_id": "L6hsRVdVHvs",
@@ -436,9 +414,20 @@
       "channel_title": "Lewis Howes",
       "source_type": "Business podcast",
       "published_at": "2026-12-21T14:30:34Z",
-      "view_count": 162880,
+      "view_count": 204925,
       "duration_minutes": 75,
       "url": "https://www.youtube.com/watch?v=L6hsRVdVHvs"
+    },
+    {
+      "video_id": "ZRZUwVLijII",
+      "title": "Kara Swisher’s Advice for Tech CEOs: “Sit Down and Shut Up”",
+      "channel_id": "UCBHGZpDF2fsqPIPi0pNyuTg",
+      "channel_title": "Pivot with Kara Swisher and Scott Galloway",
+      "source_type": "Business podcast",
+      "published_at": "2026-12-22T14:00:00Z",
+      "view_count": 171961,
+      "duration_minutes": 38,
+      "url": "https://www.youtube.com/watch?v=ZRZUwVLijII"
     },
     {
       "video_id": "NOIPNsfaRyE",
@@ -447,7 +436,7 @@
       "channel_title": "Chris Williamson",
       "source_type": "Business podcast",
       "published_at": "2026-12-21T16:00:13Z",
-      "view_count": 121176,
+      "view_count": 125400,
       "duration_minutes": 99,
       "url": "https://www.youtube.com/watch?v=NOIPNsfaRyE"
     },
@@ -458,9 +447,20 @@
       "channel_title": "Greg Isenberg",
       "source_type": "Business podcast",
       "published_at": "2026-12-23T21:00:07Z",
-      "view_count": 69830,
+      "view_count": 77933,
       "duration_minutes": 53,
       "url": "https://www.youtube.com/watch?v=UWYktifEeEc"
+    },
+    {
+      "video_id": "cRIuJGHBonk",
+      "title": "Hollywood Offered Him $22M",
+      "channel_id": "UCamLstJyCa-t5gfZegxsFMw",
+      "channel_title": "Colin and Samir",
+      "source_type": "Business podcast",
+      "published_at": "2026-12-21T14:00:07Z",
+      "view_count": 77281,
+      "duration_minutes": 106,
+      "url": "https://www.youtube.com/watch?v=cRIuJGHBonk"
     }
   ]
 }

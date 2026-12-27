@@ -1,7 +1,7 @@
 {
   "slug": "ai",
   "title": "AI news",
-  "generated_at": "2026-12-26T15:23:06.539301Z",
+  "generated_at": "2026-12-27T15:45:15.298733Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 2,
@@ -25,7 +25,7 @@
       "handle": "@TheAiGrid",
       "source_type": "AI-focused channel",
       "channel_id": "UCbY9xX3_jW5c2fjlZVBI4cg",
-      "recent_video_count": 8
+      "recent_video_count": 10
     },
     {
       "name": "WorldofAI",
@@ -74,7 +74,7 @@
       "handle": "@openai",
       "source_type": "AI-focused channel",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "recent_video_count": 14
+      "recent_video_count": 13
     },
     {
       "name": "Anthropic",
@@ -102,7 +102,7 @@
       "handle": "UCKelCK4ZaO6HeEI1KQjqzWA",
       "source_type": "AI-focused channel",
       "channel_id": "UCKelCK4ZaO6HeEI1KQjqzWA",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "Nate B Jones",
@@ -130,7 +130,7 @@
       "handle": "UCawZsQWqfGSbCI5yjkdVkTA",
       "source_type": "AI-focused channel",
       "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "recent_video_count": 18
+      "recent_video_count": 21
     },
     {
       "name": "Fireship",
@@ -179,14 +179,14 @@
       "handle": "UCOmcA3f_RrH6b9NmcNa4tdg",
       "source_type": "AI-focused channel",
       "channel_id": "UCOmcA3f_RrH6b9NmcNa4tdg",
-      "recent_video_count": 7
+      "recent_video_count": 6
     },
     {
       "name": "The Verge",
       "handle": "UCddiUEpeqJcYeBxX1IVBKvQ",
       "source_type": "AI-focused channel",
       "channel_id": "UCddiUEpeqJcYeBxX1IVBKvQ",
-      "recent_video_count": 8
+      "recent_video_count": 9
     },
     {
       "name": "Bloomberg Technology",
@@ -200,7 +200,7 @@
       "handle": "UCrp_UI8XtuYfpiqluWLD7Lw",
       "source_type": "AI-focused channel",
       "channel_id": "UCrp_UI8XtuYfpiqluWLD7Lw",
-      "recent_video_count": 72
+      "recent_video_count": 71
     },
     {
       "name": "TechCrunch",
@@ -333,7 +333,7 @@
       "handle": "UCLKPca3kwwd-B59HNr-_lvA",
       "source_type": "AI-focused channel",
       "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
-      "recent_video_count": 1
+      "recent_video_count": 3
     },
     {
       "name": "David Shapiro",
@@ -350,7 +350,7 @@
       "recent_video_count": 8
     }
   ],
-  "candidate_count": 234,
+  "candidate_count": 238,
   "results": [
     {
       "video_id": "aPqG5OIbiJo",
@@ -359,7 +359,7 @@
       "channel_title": "Fireship",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-22T20:12:56Z",
-      "view_count": 2610418,
+      "view_count": 2689733,
       "duration_minutes": 6,
       "url": "https://www.youtube.com/watch?v=aPqG5OIbiJo"
     },
@@ -370,7 +370,7 @@
       "channel_title": "OpenAI",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-21T14:10:11Z",
-      "view_count": 1740686,
+      "view_count": 1760771,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=k6k-l4MAPCg"
     },
@@ -381,20 +381,9 @@
       "channel_title": "IBM Technology",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-21T12:00:04Z",
-      "view_count": 685587,
+      "view_count": 737280,
       "duration_minutes": 18,
       "url": "https://www.youtube.com/watch?v=2esNdX4-djY"
-    },
-    {
-      "video_id": "_mWaFIeaLiU",
-      "title": "Skydive, realtime waifus, Gemini Helium, Kling 4.5, Seedance 2.6, Lyria 4, new math: AI NEWS",
-      "channel_id": "UCIgnGlGkVRhd4qNFcEwLL4A",
-      "channel_title": "AI Search",
-      "source_type": "AI-focused channel",
-      "published_at": "2026-12-20T03:28:55Z",
-      "view_count": 627231,
-      "duration_minutes": 47,
-      "url": "https://www.youtube.com/watch?v=_mWaFIeaLiU"
     },
     {
       "video_id": "U0vZGrnEKIo",
@@ -403,9 +392,20 @@
       "channel_title": "TechLinked",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-24T02:08:20Z",
-      "view_count": 543976,
+      "view_count": 570955,
       "duration_minutes": 12,
       "url": "https://www.youtube.com/watch?v=U0vZGrnEKIo"
+    },
+    {
+      "video_id": "gnu19oapAd4",
+      "title": "The insane progress of AI",
+      "channel_id": "UCIgnGlGkVRhd4qNFcEwLL4A",
+      "channel_title": "AI Search",
+      "source_type": "AI-focused channel",
+      "published_at": "2026-12-25T03:25:52Z",
+      "view_count": 370173,
+      "duration_minutes": 27,
+      "url": "https://www.youtube.com/watch?v=gnu19oapAd4"
     },
     {
       "video_id": "8uLH3ik23T0",
@@ -414,7 +414,7 @@
       "channel_title": "Matthew Berman",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-21T19:56:42Z",
-      "view_count": 365909,
+      "view_count": 368426,
       "duration_minutes": 19,
       "url": "https://www.youtube.com/watch?v=8uLH3ik23T0"
     },
@@ -425,7 +425,7 @@
       "channel_title": "Theo - t3․gg",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-22T06:33:49Z",
-      "view_count": 329897,
+      "view_count": 333682,
       "duration_minutes": 42,
       "url": "https://www.youtube.com/watch?v=ezKv7ToxU60"
     },
@@ -436,7 +436,7 @@
       "channel_title": "TheAIGRID",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-22T16:30:14Z",
-      "view_count": 250396,
+      "view_count": 255608,
       "duration_minutes": 35,
       "url": "https://www.youtube.com/watch?v=EkFoGO3mDOk"
     },
@@ -447,20 +447,20 @@
       "channel_title": "Mistral",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-22T07:00:24Z",
-      "view_count": 188131,
+      "view_count": 192712,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=V89gU1PoD8k"
     },
     {
-      "video_id": "w4y83AJYBKQ",
-      "title": "Starship Flight Test 16: Everything That Happened in 6 Minutes",
-      "channel_id": "UCOmcA3f_RrH6b9NmcNa4tdg",
-      "channel_title": "CNET",
+      "video_id": "aKJ9QLnPGsU",
+      "title": "Jobs that are repetitive in nature are most in danger due to AI, says Pelgo's Chieh Huang",
+      "channel_id": "UCrp_UI8XtuYfpiqluWLD7Lw",
+      "channel_title": "CNBC Television",
       "source_type": "AI-focused channel",
-      "published_at": "2026-12-22T00:05:32Z",
-      "view_count": 167661,
-      "duration_minutes": 6,
-      "url": "https://www.youtube.com/watch?v=w4y83AJYBKQ"
+      "published_at": "2026-12-24T17:11:34Z",
+      "view_count": 189419,
+      "duration_minutes": 5,
+      "url": "https://www.youtube.com/watch?v=aKJ9QLnPGsU"
     }
   ]
 }

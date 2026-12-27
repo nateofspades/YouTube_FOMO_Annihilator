@@ -1,7 +1,7 @@
 {
   "slug": "ai-agents-and-automation",
   "title": "AI agents and automation",
-  "generated_at": "2026-12-26T15:23:06.539301Z",
+  "generated_at": "2026-12-27T15:45:15.298733Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -25,7 +25,7 @@
       "handle": "@matthew_berman",
       "source_type": "AI agent and automation",
       "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "recent_video_count": 18
+      "recent_video_count": 21
     },
     {
       "name": "Cole Medin",
@@ -46,7 +46,7 @@
       "handle": "@NateHerk",
       "source_type": "AI agent and automation",
       "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
-      "recent_video_count": 13
+      "recent_video_count": 12
     },
     {
       "name": "Krish Naik",
@@ -102,7 +102,7 @@
       "handle": "@GregIsenberg",
       "source_type": "AI agent and automation",
       "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
-      "recent_video_count": 6
+      "recent_video_count": 7
     },
     {
       "name": "How I AI",
@@ -151,7 +151,7 @@
       "handle": "UC2UXDak6o7rBm23k3Vv5dww",
       "source_type": "AI agent and automation",
       "channel_id": "UC2UXDak6o7rBm23k3Vv5dww",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Dave Ebbelaar",
@@ -165,21 +165,21 @@
       "handle": "UCMcoud_ZW7cfxeIugBflSBw",
       "source_type": "AI agent and automation",
       "channel_id": "UCMcoud_ZW7cfxeIugBflSBw",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Sam Witteveen",
       "handle": "UC55ODQSvARtgSyc8ThfiepQ",
       "source_type": "AI agent and automation",
       "channel_id": "UC55ODQSvARtgSyc8ThfiepQ",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "AI Jason",
       "handle": "UCrXSVX9a1mj8l0CMLwKgMVw",
       "source_type": "AI agent and automation",
       "channel_id": "UCrXSVX9a1mj8l0CMLwKgMVw",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "n8n",
@@ -235,7 +235,7 @@
       "handle": "UCXZCJLdBC09xxGZ6gcdrc6A",
       "source_type": "AI agent and automation",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "recent_video_count": 14
+      "recent_video_count": 13
     },
     {
       "name": "Anthropic",
@@ -256,21 +256,21 @@
       "handle": "UCgoJjdR6-7AMu9fDitb6nVw",
       "source_type": "AI agent and automation",
       "channel_id": "UCgoJjdR6-7AMu9fDitb6nVw",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "Supabase",
       "handle": "UCNTVzV1InxHV-YR0fSajqPQ",
       "source_type": "AI agent and automation",
       "channel_id": "UCNTVzV1InxHV-YR0fSajqPQ",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "Vercel",
       "handle": "UCLq8gNoee7oXM7MvTdjyQvA",
       "source_type": "AI agent and automation",
       "channel_id": "UCLq8gNoee7oXM7MvTdjyQvA",
-      "recent_video_count": 29
+      "recent_video_count": 32
     },
     {
       "name": "Lovable",
@@ -284,7 +284,7 @@
       "handle": "UCPzGwk1N5ea7sV3S2c2x1kg",
       "source_type": "AI agent and automation",
       "channel_id": "UCPzGwk1N5ea7sV3S2c2x1kg",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "Matt Pocock",
@@ -319,21 +319,21 @@
       "handle": "UCWTyktbw5JYoSBduu8LsBgQ",
       "source_type": "AI agent and automation",
       "channel_id": "UCWTyktbw5JYoSBduu8LsBgQ",
-      "recent_video_count": 8
+      "recent_video_count": 6
     },
     {
       "name": "AI Engineer",
       "handle": "UCLKPca3kwwd-B59HNr-_lvA",
       "source_type": "AI agent and automation",
       "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
-      "recent_video_count": 1
+      "recent_video_count": 3
     },
     {
       "name": "Sabrina Ramonov",
       "handle": "UCiGWNa6QK6CiKPvv5-YPv8g",
       "source_type": "AI agent and automation",
       "channel_id": "UCiGWNa6QK6CiKPvv5-YPv8g",
-      "recent_video_count": 16
+      "recent_video_count": 15
     },
     {
       "name": "LowCode Agency",
@@ -357,7 +357,7 @@
       "recent_video_count": 3
     }
   ],
-  "candidate_count": 200,
+  "candidate_count": 201,
   "results": [
     {
       "video_id": "04MpTEsSTHE",
@@ -366,7 +366,7 @@
       "channel_title": "Fireship",
       "source_type": "AI agent and automation",
       "published_at": "2026-12-21T20:12:46Z",
-      "view_count": 1961768,
+      "view_count": 1992185,
       "duration_minutes": 5,
       "url": "https://www.youtube.com/watch?v=04MpTEsSTHE"
     },
@@ -377,20 +377,9 @@
       "channel_title": "IBM Technology",
       "source_type": "AI agent and automation",
       "published_at": "2026-12-21T12:00:04Z",
-      "view_count": 685904,
+      "view_count": 737280,
       "duration_minutes": 18,
       "url": "https://www.youtube.com/watch?v=2esNdX4-djY"
-    },
-    {
-      "video_id": "Uw8L2R6Mrbo",
-      "title": "AI Is About to Go Insane (6 HUGE Predictions for 2027)",
-      "channel_id": "UCMcoud_ZW7cfxeIugBflSBw",
-      "channel_title": "Riley Brown",
-      "source_type": "AI agent and automation",
-      "published_at": "2026-12-19T23:33:12Z",
-      "view_count": 521344,
-      "duration_minutes": 38,
-      "url": "https://www.youtube.com/watch?v=Uw8L2R6Mrbo"
     },
     {
       "video_id": "vtI-k9Zt_LI",
@@ -399,20 +388,20 @@
       "channel_title": "Nate Herk | AI Automation",
       "source_type": "AI agent and automation",
       "published_at": "2026-12-23T21:29:39Z",
-      "view_count": 213696,
+      "view_count": 234779,
       "duration_minutes": 14,
       "url": "https://www.youtube.com/watch?v=vtI-k9Zt_LI"
     },
     {
-      "video_id": "GsHo_hkB6qI",
-      "title": "Kling 4.5 Just Changed Animation FOREVER (Full Workflow)",
-      "channel_id": "UCxVxcTULO9cFU6SB9qVaisQ",
-      "channel_title": "Jack Roberts",
+      "video_id": "kb2Z0mZryNI",
+      "title": "Local AI Explained - How to Actually Use It",
+      "channel_id": "UC4JX40jDee_tINbkjycV4Sg",
+      "channel_title": "Tech With Tim",
       "source_type": "AI agent and automation",
-      "published_at": "2026-12-19T21:16:11Z",
-      "view_count": 82906,
-      "duration_minutes": 11,
-      "url": "https://www.youtube.com/watch?v=GsHo_hkB6qI"
+      "published_at": "2026-12-25T13:00:11Z",
+      "view_count": 84849,
+      "duration_minutes": 24,
+      "url": "https://www.youtube.com/watch?v=kb2Z0mZryNI"
     },
     {
       "video_id": "UWYktifEeEc",
@@ -421,31 +410,42 @@
       "channel_title": "Greg Isenberg",
       "source_type": "AI agent and automation",
       "published_at": "2026-12-23T21:00:07Z",
-      "view_count": 69830,
+      "view_count": 77933,
       "duration_minutes": 53,
       "url": "https://www.youtube.com/watch?v=UWYktifEeEc"
     },
     {
-      "video_id": "GNAqGXFqCSs",
-      "title": "Before You Buy a PC for Local AI, Watch This",
-      "channel_id": "UC4JX40jDee_tINbkjycV4Sg",
-      "channel_title": "Tech With Tim",
+      "video_id": "Yr_U-o5_LUM",
+      "title": "I Taught GPT-6.3 to CLONE Any Viral Editing Style (FREE Skill)",
+      "channel_id": "UCxVxcTULO9cFU6SB9qVaisQ",
+      "channel_title": "Jack Roberts",
       "source_type": "AI agent and automation",
-      "published_at": "2026-12-21T13:00:31Z",
-      "view_count": 67693,
-      "duration_minutes": 22,
-      "url": "https://www.youtube.com/watch?v=GNAqGXFqCSs"
+      "published_at": "2026-12-21T20:55:19Z",
+      "view_count": 61802,
+      "duration_minutes": 13,
+      "url": "https://www.youtube.com/watch?v=Yr_U-o5_LUM"
     },
     {
-      "video_id": "N5BlCkiw7HQ",
-      "title": "Gemini Neon Made Gemma 7x Faster on Its Own",
-      "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
-      "channel_title": "Prompt Engineering",
+      "video_id": "qtJetymEFl4",
+      "title": "Claude Duet just released a MASSIVE update",
+      "channel_id": "UCfQNB91qRP_5ILeu_S_bSkg",
+      "channel_title": "Alex Finn",
       "source_type": "AI agent and automation",
-      "published_at": "2026-12-20T14:15:03Z",
-      "view_count": 38151,
-      "duration_minutes": 15,
-      "url": "https://www.youtube.com/watch?v=N5BlCkiw7HQ"
+      "published_at": "2026-12-26T23:13:20Z",
+      "view_count": 50161,
+      "duration_minutes": 18,
+      "url": "https://www.youtube.com/watch?v=qtJetymEFl4"
+    },
+    {
+      "video_id": "9yP8ti_fthg",
+      "title": "AI System Design Full Course | Build a RAG Chatbot from Scratch to Production",
+      "channel_id": "UCNU_lfiiWBdtULKOw6X0Dig",
+      "channel_title": "Krish Naik",
+      "source_type": "AI agent and automation",
+      "published_at": "2026-12-25T13:56:21Z",
+      "view_count": 49653,
+      "duration_minutes": 127,
+      "url": "https://www.youtube.com/watch?v=9yP8ti_fthg"
     },
     {
       "video_id": "7ID1BI4H1wM",
@@ -454,7 +454,7 @@
       "channel_title": "How I AI",
       "source_type": "AI agent and automation",
       "published_at": "2026-12-21T20:34:14Z",
-      "view_count": 35369,
+      "view_count": 35802,
       "duration_minutes": 42,
       "url": "https://www.youtube.com/watch?v=7ID1BI4H1wM"
     },
@@ -465,7 +465,7 @@
       "channel_title": "Tina Huang",
       "source_type": "AI agent and automation",
       "published_at": "2026-12-21T16:00:20Z",
-      "view_count": 34285,
+      "view_count": 35508,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=helapNnGz90"
     }
