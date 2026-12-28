@@ -1,7 +1,7 @@
 {
   "slug": "emerging-businesses-startups",
   "title": "Emerging businesses and startups",
-  "generated_at": "2026-12-27T15:45:15.298733Z",
+  "generated_at": "2026-12-28T19:29:54.738680Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -25,7 +25,7 @@
       "handle": "@a16z",
       "source_type": "Venture capital",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "Sequoia Capital",
@@ -46,14 +46,14 @@
       "handle": "@LennysPodcast",
       "source_type": "Independent creator",
       "channel_id": "UC6t1O76G0jYXOAoYCm153dA",
-      "recent_video_count": 5
+      "recent_video_count": 3
     },
     {
       "name": "20VC",
       "handle": "@20vc",
       "source_type": "Venture capital",
       "channel_id": "UCf0PBRjhf0rF8fWBIxTuoWA",
-      "recent_video_count": 8
+      "recent_video_count": 7
     },
     {
       "name": "Acquired",
@@ -74,7 +74,7 @@
       "handle": "@myfirstmillionpod",
       "source_type": "Independent creator",
       "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
-      "recent_video_count": 6
+      "recent_video_count": 3
     },
     {
       "name": "MicroConf",
@@ -95,7 +95,7 @@
       "handle": "@Slidebean",
       "source_type": "Official company",
       "channel_id": "UC4bq21IPPbpu0Qrsl7LW0sw",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "Bessemer Venture Partners",
@@ -144,14 +144,14 @@
       "handle": "@DavidSenra",
       "source_type": "Independent creator",
       "channel_id": "UCy2FPslt0LLPsIV0iukvHpQ",
-      "recent_video_count": 13
+      "recent_video_count": 12
     },
     {
       "name": "Starter Story",
       "handle": "UChhw6DlKKTQ9mYSpTfXUYqA",
       "source_type": "Additional curated source",
       "channel_id": "UChhw6DlKKTQ9mYSpTfXUYqA",
-      "recent_video_count": 7
+      "recent_video_count": 6
     },
     {
       "name": "Greg Isenberg",
@@ -200,7 +200,7 @@
       "handle": "UCrM7B7SL_g1edFOnmj-SDKg",
       "source_type": "Additional curated source",
       "channel_id": "UCrM7B7SL_g1edFOnmj-SDKg",
-      "recent_video_count": 16
+      "recent_video_count": 10
     },
     {
       "name": "PitchBook",
@@ -228,14 +228,14 @@
       "handle": "UClebMzrpRNTWVfZXw2jfsSw",
       "source_type": "Additional curated source",
       "channel_id": "UClebMzrpRNTWVfZXw2jfsSw",
-      "recent_video_count": 9
+      "recent_video_count": 8
     },
     {
       "name": "500 Global",
       "handle": "UCsFOY-wGT9IOC4Okrq6UBfA",
       "source_type": "Additional curated source",
       "channel_id": "UCsFOY-wGT9IOC4Okrq6UBfA",
-      "recent_video_count": 13
+      "recent_video_count": 0
     },
     {
       "name": "First Round Capital",
@@ -312,7 +312,7 @@
       "handle": "UCHoBKQDRkJcOY2BO47q5Ruw",
       "source_type": "Additional curated source",
       "channel_id": "UCHoBKQDRkJcOY2BO47q5Ruw",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "TK Kader",
@@ -350,7 +350,7 @@
       "recent_video_count": 5
     }
   ],
-  "candidate_count": 151,
+  "candidate_count": 122,
   "results": [
     {
       "video_id": "_PsKjg9H1nI",
@@ -359,7 +359,7 @@
       "channel_title": "CNBC Make It",
       "source_type": "Additional curated source",
       "published_at": "2026-12-22T17:00:29Z",
-      "view_count": 283411,
+      "view_count": 341511,
       "duration_minutes": 7,
       "url": "https://www.youtube.com/watch?v=_PsKjg9H1nI"
     },
@@ -370,7 +370,7 @@
       "channel_title": "Starter Story",
       "source_type": "Additional curated source",
       "published_at": "2026-12-23T18:00:28Z",
-      "view_count": 197240,
+      "view_count": 222441,
       "duration_minutes": 14,
       "url": "https://www.youtube.com/watch?v=WvUO9rmTiw8"
     },
@@ -381,31 +381,20 @@
       "channel_title": "Dan Martell",
       "source_type": "Additional curated source",
       "published_at": "2026-12-23T15:03:02Z",
-      "view_count": 118869,
+      "view_count": 136155,
       "duration_minutes": 24,
       "url": "https://www.youtube.com/watch?v=N66luPetsOA"
     },
     {
-      "video_id": "UWYktifEeEc",
-      "title": "Master AI Agents in 2027 (Claude, Codex, Gemini)",
+      "video_id": "Y3W1Es5xiMo",
+      "title": "Claude 3D Builds Will Create 1,000 Millionaires",
       "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
       "channel_title": "Greg Isenberg",
       "source_type": "Additional curated source",
-      "published_at": "2026-12-23T21:00:07Z",
-      "view_count": 77933,
-      "duration_minutes": 53,
-      "url": "https://www.youtube.com/watch?v=UWYktifEeEc"
-    },
-    {
-      "video_id": "fHH6WgLLBuk",
-      "title": "The Wildest YC Rejection Ever",
-      "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
-      "channel_title": "My First Million",
-      "source_type": "Independent creator",
-      "published_at": "2026-12-21T04:30:08Z",
-      "view_count": 68182,
-      "duration_minutes": 1,
-      "url": "https://www.youtube.com/watch?v=fHH6WgLLBuk"
+      "published_at": "2026-12-27T15:00:05Z",
+      "view_count": 106656,
+      "duration_minutes": 23,
+      "url": "https://www.youtube.com/watch?v=Y3W1Es5xiMo"
     },
     {
       "video_id": "ccQQoUnWYCI",
@@ -414,7 +403,7 @@
       "channel_title": "Codie Sanchez",
       "source_type": "Additional curated source",
       "published_at": "2026-12-23T16:00:14Z",
-      "view_count": 62927,
+      "view_count": 73191,
       "duration_minutes": 28,
       "url": "https://www.youtube.com/watch?v=ccQQoUnWYCI"
     },
@@ -425,20 +414,20 @@
       "channel_title": "a16z",
       "source_type": "Venture capital",
       "published_at": "2026-12-22T15:30:07Z",
-      "view_count": 57304,
+      "view_count": 64460,
       "duration_minutes": 53,
       "url": "https://www.youtube.com/watch?v=6XL5RtYNyTc"
     },
     {
-      "video_id": "Wf4d4k324lk",
-      "title": "First Half of SpaceX Double Catch Is Complete",
-      "channel_id": "UCrM7B7SL_g1edFOnmj-SDKg",
-      "channel_title": "Bloomberg Tech",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-21T21:45:12Z",
-      "view_count": 46230,
-      "duration_minutes": 2,
-      "url": "https://www.youtube.com/watch?v=Wf4d4k324lk"
+      "video_id": "YdjjKdAgkpk",
+      "title": "How to stay dangerous in the AI era",
+      "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
+      "channel_title": "My First Million",
+      "source_type": "Independent creator",
+      "published_at": "2026-12-23T14:30:01Z",
+      "view_count": 58416,
+      "duration_minutes": 60,
+      "url": "https://www.youtube.com/watch?v=YdjjKdAgkpk"
     },
     {
       "video_id": "9-t4vh4azEA",
@@ -447,9 +436,20 @@
       "channel_title": "David Senra",
       "source_type": "Independent creator",
       "published_at": "2026-12-21T22:10:46Z",
-      "view_count": 45666,
+      "view_count": 52980,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=9-t4vh4azEA"
+    },
+    {
+      "video_id": "Wf4d4k324lk",
+      "title": "First Half of SpaceX Double Catch Is Complete",
+      "channel_id": "UCrM7B7SL_g1edFOnmj-SDKg",
+      "channel_title": "Bloomberg Tech",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-21T21:45:12Z",
+      "view_count": 46350,
+      "duration_minutes": 2,
+      "url": "https://www.youtube.com/watch?v=Wf4d4k324lk"
     },
     {
       "video_id": "EgWnOHcr_XQ",
@@ -458,7 +458,7 @@
       "channel_title": "Y Combinator",
       "source_type": "Accelerator",
       "published_at": "2026-12-22T15:00:07Z",
-      "view_count": 22006,
+      "view_count": 23654,
       "duration_minutes": 29,
       "url": "https://www.youtube.com/watch?v=EgWnOHcr_XQ"
     }

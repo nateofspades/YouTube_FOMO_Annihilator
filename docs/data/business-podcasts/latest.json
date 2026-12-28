@@ -1,7 +1,7 @@
 {
   "slug": "business-podcasts",
   "title": "Business podcasts",
-  "generated_at": "2026-12-27T15:45:15.298733Z",
+  "generated_at": "2026-12-28T19:29:54.738680Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,14 +11,14 @@
       "handle": "@TheDiaryOfACEO",
       "source_type": "Business podcast",
       "channel_id": "UCGq-a57w-aPwyi3pW7XLiHw",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "My First Million",
       "handle": "@MyFirstMillionPod",
       "source_type": "Business podcast",
       "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
-      "recent_video_count": 6
+      "recent_video_count": 3
     },
     {
       "name": "Acquired",
@@ -53,7 +53,7 @@
       "handle": "@LennysPodcast",
       "source_type": "Business podcast",
       "channel_id": "UC6t1O76G0jYXOAoYCm153dA",
-      "recent_video_count": 5
+      "recent_video_count": 3
     },
     {
       "name": "Masters of Scale",
@@ -74,7 +74,7 @@
       "handle": "@tkppodcast",
       "source_type": "Business podcast",
       "channel_id": "UCLtTf_uKt0Itd0NG7txrwXA",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "This Week in Startups",
@@ -88,21 +88,21 @@
       "handle": "@20VC",
       "source_type": "Business podcast",
       "channel_id": "UCf0PBRjhf0rF8fWBIxTuoWA",
-      "recent_video_count": 8
+      "recent_video_count": 7
     },
     {
       "name": "a16z",
       "handle": "@a16z",
       "source_type": "Business podcast",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "The Prof G Pod – Scott Galloway",
       "handle": "@TheProfGPod",
       "source_type": "Business podcast",
       "channel_id": "UC1E1SVcVyU3ntWMSQEp38Yw",
-      "recent_video_count": 14
+      "recent_video_count": 12
     },
     {
       "name": "Pivot with Kara Swisher and Scott Galloway",
@@ -116,7 +116,7 @@
       "handle": "@timferriss",
       "source_type": "Business podcast",
       "channel_id": "UCznv7Vf9nBdJYvBagFdAHWw",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "Young and Profiting",
@@ -158,21 +158,21 @@
       "handle": "UCGX7nGXpz-CmO_Arg-cgJ7A",
       "source_type": "Business podcast",
       "channel_id": "UCGX7nGXpz-CmO_Arg-cgJ7A",
-      "recent_video_count": 30
+      "recent_video_count": 34
     },
     {
       "name": "The Jordan Harbinger Show",
       "handle": "UCGLcx_fFZ3GlLXO5anHSm9w",
       "source_type": "Business podcast",
       "channel_id": "UCGLcx_fFZ3GlLXO5anHSm9w",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "The Iced Coffee Hour",
       "handle": "UCMSYZVlQmyG8_2MkIKzg0kw",
       "source_type": "Business podcast",
       "channel_id": "UCMSYZVlQmyG8_2MkIKzg0kw",
-      "recent_video_count": 7
+      "recent_video_count": 9
     },
     {
       "name": "The Money Mondays",
@@ -193,7 +193,7 @@
       "handle": "UCncFI0XEvTu7k4er6BgVN9g",
       "source_type": "Business podcast",
       "channel_id": "UCncFI0XEvTu7k4er6BgVN9g",
-      "recent_video_count": 26
+      "recent_video_count": 24
     },
     {
       "name": "Smart Passive Income",
@@ -235,14 +235,14 @@
       "handle": "UCTJmkA2-u7Kyblm5_P6tKdA",
       "source_type": "Business podcast",
       "channel_id": "UCTJmkA2-u7Kyblm5_P6tKdA",
-      "recent_video_count": 12
+      "recent_video_count": 15
     },
     {
       "name": "The Colin and Samir Show",
       "playlist_id": "PLi4pMG9s7WOnS3hwOBlrB1HHVI4D_NamE",
       "source_type": "Business podcast",
       "channel_id": "UCamLstJyCa-t5gfZegxsFMw",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Modern Wisdom",
@@ -256,7 +256,7 @@
       "playlist_id": "PLMG5w22POeeykqONbfGi00m4AqxhnzmWc",
       "source_type": "Business podcast",
       "channel_id": "UCKsP3v2JeT2hWI_HzkxWiMA",
-      "recent_video_count": 8
+      "recent_video_count": 6
     },
     {
       "name": "Impact Theory",
@@ -340,7 +340,7 @@
       "playlist_id": "PLj561ehA3vjbTzFM3ToFMzjgk2eStZF4X",
       "source_type": "Business podcast",
       "channel_id": "UCzOAAJUiSO2uyu1xyxw__2Q",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "HBR IdeaCast",
@@ -350,29 +350,18 @@
       "recent_video_count": 0
     }
   ],
-  "candidate_count": 199,
+  "candidate_count": 195,
   "results": [
     {
-      "video_id": "xxu6uc6Xxdc",
-      "title": "Passive Income Experts: Nobody Sees This 2027 Opportunity Yet! | Daniel Priestley & Chris Koerner",
+      "video_id": "cZsGxbTu6cg",
+      "title": "Child Psychologist's Warning: We're Raising A Generation That's Too Soft! | Dr Becky Kennedy",
       "channel_id": "UCGq-a57w-aPwyi3pW7XLiHw",
       "channel_title": "The Diary Of A CEO",
       "source_type": "Business podcast",
-      "published_at": "2026-12-21T08:00:12Z",
-      "view_count": 3137271,
-      "duration_minutes": 165,
-      "url": "https://www.youtube.com/watch?v=xxu6uc6Xxdc"
-    },
-    {
-      "video_id": "T-U_YSSLRIw",
-      "title": "“I’m Constantly Broke” - How Togi Made (And Lost) $30 Million In 2026",
-      "channel_id": "UCMSYZVlQmyG8_2MkIKzg0kw",
-      "channel_title": "The Iced Coffee Hour",
-      "source_type": "Business podcast",
-      "published_at": "2026-12-20T17:00:29Z",
-      "view_count": 662539,
-      "duration_minutes": 150,
-      "url": "https://www.youtube.com/watch?v=T-U_YSSLRIw"
+      "published_at": "2026-12-24T08:00:32Z",
+      "view_count": 1779696,
+      "duration_minutes": 124,
+      "url": "https://www.youtube.com/watch?v=cZsGxbTu6cg"
     },
     {
       "video_id": "_P8WgWskxHA",
@@ -381,20 +370,20 @@
       "channel_title": "PBD Podcast",
       "source_type": "Business podcast",
       "published_at": "2026-12-23T17:10:37Z",
-      "view_count": 373096,
+      "view_count": 389299,
       "duration_minutes": 169,
       "url": "https://www.youtube.com/watch?v=_P8WgWskxHA"
     },
     {
-      "video_id": "k3oMxiOo3v8",
-      "title": "Fareed Zakaria: Trump Gambled Big on Iran and Failed",
-      "channel_id": "UC1E1SVcVyU3ntWMSQEp38Yw",
-      "channel_title": "The Prof G Pod – Scott Galloway",
+      "video_id": "B0_Z93_7IfI",
+      "title": "Stevewilldoit Breaks Silence On $65M Income, Spending EVERYTHING, & Bringing Back NELK",
+      "channel_id": "UCMSYZVlQmyG8_2MkIKzg0kw",
+      "channel_title": "The Iced Coffee Hour",
       "source_type": "Business podcast",
-      "published_at": "2026-12-23T22:00:21Z",
-      "view_count": 313458,
-      "duration_minutes": 12,
-      "url": "https://www.youtube.com/watch?v=k3oMxiOo3v8"
+      "published_at": "2026-12-27T17:00:35Z",
+      "view_count": 370931,
+      "duration_minutes": 146,
+      "url": "https://www.youtube.com/watch?v=B0_Z93_7IfI"
     },
     {
       "video_id": "Pji93EeJz1Y",
@@ -403,20 +392,20 @@
       "channel_title": "All-In Podcast",
       "source_type": "Business podcast",
       "published_at": "2026-12-23T18:32:08Z",
-      "view_count": 261244,
+      "view_count": 358771,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=Pji93EeJz1Y"
     },
     {
-      "video_id": "L6hsRVdVHvs",
-      "title": "You Don't Need a Business to Get Wealthy, Just These 3 Habits | Shark Tank Investor Daymond John",
-      "channel_id": "UCKsP3v2JeT2hWI_HzkxWiMA",
-      "channel_title": "Lewis Howes",
+      "video_id": "k3oMxiOo3v8",
+      "title": "Fareed Zakaria: Trump Gambled Big on Iran and Failed",
+      "channel_id": "UC1E1SVcVyU3ntWMSQEp38Yw",
+      "channel_title": "The Prof G Pod – Scott Galloway",
       "source_type": "Business podcast",
-      "published_at": "2026-12-21T14:30:34Z",
-      "view_count": 204925,
-      "duration_minutes": 75,
-      "url": "https://www.youtube.com/watch?v=L6hsRVdVHvs"
+      "published_at": "2026-12-23T22:00:21Z",
+      "view_count": 333555,
+      "duration_minutes": 12,
+      "url": "https://www.youtube.com/watch?v=k3oMxiOo3v8"
     },
     {
       "video_id": "ZRZUwVLijII",
@@ -425,42 +414,53 @@
       "channel_title": "Pivot with Kara Swisher and Scott Galloway",
       "source_type": "Business podcast",
       "published_at": "2026-12-22T14:00:00Z",
-      "view_count": 171961,
+      "view_count": 176353,
       "duration_minutes": 38,
       "url": "https://www.youtube.com/watch?v=ZRZUwVLijII"
     },
     {
-      "video_id": "NOIPNsfaRyE",
-      "title": "The Ancient Philosophy That Beats Stoicism - Jonny Thomson (4K)",
-      "channel_id": "UCIaH-gZIVC432YRjNVvnyCA",
-      "channel_title": "Chris Williamson",
-      "source_type": "Business podcast",
-      "published_at": "2026-12-21T16:00:13Z",
-      "view_count": 125400,
-      "duration_minutes": 99,
-      "url": "https://www.youtube.com/watch?v=NOIPNsfaRyE"
-    },
-    {
-      "video_id": "UWYktifEeEc",
-      "title": "Master AI Agents in 2027 (Claude, Codex, Gemini)",
+      "video_id": "Y3W1Es5xiMo",
+      "title": "Claude 3D Builds Will Create 1,000 Millionaires",
       "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
       "channel_title": "Greg Isenberg",
       "source_type": "Business podcast",
-      "published_at": "2026-12-23T21:00:07Z",
-      "view_count": 77933,
-      "duration_minutes": 53,
-      "url": "https://www.youtube.com/watch?v=UWYktifEeEc"
+      "published_at": "2026-12-27T15:00:05Z",
+      "view_count": 106656,
+      "duration_minutes": 23,
+      "url": "https://www.youtube.com/watch?v=Y3W1Es5xiMo"
     },
     {
-      "video_id": "cRIuJGHBonk",
-      "title": "Hollywood Offered Him $22M",
-      "channel_id": "UCamLstJyCa-t5gfZegxsFMw",
-      "channel_title": "Colin and Samir",
+      "video_id": "qYNwSB6BHw4",
+      "title": "These 80 Minutes Will Give You a Head Start to 2027",
+      "channel_id": "UCLtTf_uKt0Itd0NG7txrwXA",
+      "channel_title": "The Knowledge Project Podcast",
       "source_type": "Business podcast",
-      "published_at": "2026-12-21T14:00:07Z",
-      "view_count": 77281,
-      "duration_minutes": 106,
-      "url": "https://www.youtube.com/watch?v=cRIuJGHBonk"
+      "published_at": "2026-12-22T11:00:36Z",
+      "view_count": 75102,
+      "duration_minutes": 80,
+      "url": "https://www.youtube.com/watch?v=qYNwSB6BHw4"
+    },
+    {
+      "video_id": "6XL5RtYNyTc",
+      "title": "Gemini’s Post-Training VP and API Lead on How Google Accelerated Its AI Breakthroughs",
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_title": "a16z",
+      "source_type": "Business podcast",
+      "published_at": "2026-12-22T15:30:07Z",
+      "view_count": 64460,
+      "duration_minutes": 53,
+      "url": "https://www.youtube.com/watch?v=6XL5RtYNyTc"
+    },
+    {
+      "video_id": "YdjjKdAgkpk",
+      "title": "How to stay dangerous in the AI era",
+      "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
+      "channel_title": "My First Million",
+      "source_type": "Business podcast",
+      "published_at": "2026-12-23T14:30:01Z",
+      "view_count": 58416,
+      "duration_minutes": 60,
+      "url": "https://www.youtube.com/watch?v=YdjjKdAgkpk"
     }
   ]
 }
