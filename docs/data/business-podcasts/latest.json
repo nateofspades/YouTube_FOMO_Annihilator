@@ -1,7 +1,7 @@
 {
   "slug": "business-podcasts",
   "title": "Business podcasts",
-  "generated_at": "2026-12-28T19:29:54.738680Z",
+  "generated_at": "2026-12-29T16:50:12.003923Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -18,7 +18,7 @@
       "handle": "@MyFirstMillionPod",
       "source_type": "Business podcast",
       "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
-      "recent_video_count": 3
+      "recent_video_count": 5
     },
     {
       "name": "Acquired",
@@ -32,7 +32,7 @@
       "handle": "@allin",
       "source_type": "Business podcast",
       "channel_id": "UCESLZhusAkFfsNsApnjF_Cg",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "Guy Raz / How I Built This",
@@ -74,7 +74,7 @@
       "handle": "@tkppodcast",
       "source_type": "Business podcast",
       "channel_id": "UCLtTf_uKt0Itd0NG7txrwXA",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "This Week in Startups",
@@ -88,21 +88,21 @@
       "handle": "@20VC",
       "source_type": "Business podcast",
       "channel_id": "UCf0PBRjhf0rF8fWBIxTuoWA",
-      "recent_video_count": 7
+      "recent_video_count": 6
     },
     {
       "name": "a16z",
       "handle": "@a16z",
       "source_type": "Business podcast",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "The Prof G Pod – Scott Galloway",
       "handle": "@TheProfGPod",
       "source_type": "Business podcast",
       "channel_id": "UC1E1SVcVyU3ntWMSQEp38Yw",
-      "recent_video_count": 12
+      "recent_video_count": 11
     },
     {
       "name": "Pivot with Kara Swisher and Scott Galloway",
@@ -116,7 +116,7 @@
       "handle": "@timferriss",
       "source_type": "Business podcast",
       "channel_id": "UCznv7Vf9nBdJYvBagFdAHWw",
-      "recent_video_count": 5
+      "recent_video_count": 6
     },
     {
       "name": "Young and Profiting",
@@ -144,7 +144,7 @@
       "handle": "@ycombinator",
       "source_type": "Business podcast",
       "channel_id": "UCcefcZRL2oaA_uBNeo5UOWg",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "The Logan Bartlett Show",
@@ -158,7 +158,7 @@
       "handle": "UCGX7nGXpz-CmO_Arg-cgJ7A",
       "source_type": "Business podcast",
       "channel_id": "UCGX7nGXpz-CmO_Arg-cgJ7A",
-      "recent_video_count": 34
+      "recent_video_count": 32
     },
     {
       "name": "The Jordan Harbinger Show",
@@ -193,7 +193,7 @@
       "handle": "UCncFI0XEvTu7k4er6BgVN9g",
       "source_type": "Business podcast",
       "channel_id": "UCncFI0XEvTu7k4er6BgVN9g",
-      "recent_video_count": 24
+      "recent_video_count": 22
     },
     {
       "name": "Smart Passive Income",
@@ -228,14 +228,14 @@
       "handle": "UCGtXqPiNV8YC0GMUzY-EUFg",
       "source_type": "Business podcast",
       "channel_id": "UCGtXqPiNV8YC0GMUzY-EUFg",
-      "recent_video_count": 2
+      "recent_video_count": 0
     },
     {
       "name": "Marketing School",
       "handle": "UCTJmkA2-u7Kyblm5_P6tKdA",
       "source_type": "Business podcast",
       "channel_id": "UCTJmkA2-u7Kyblm5_P6tKdA",
-      "recent_video_count": 15
+      "recent_video_count": 11
     },
     {
       "name": "The Colin and Samir Show",
@@ -350,29 +350,18 @@
       "recent_video_count": 0
     }
   ],
-  "candidate_count": 195,
+  "candidate_count": 186,
   "results": [
     {
       "video_id": "cZsGxbTu6cg",
-      "title": "Child Psychologist's Warning: We're Raising A Generation That's Too Soft! | Dr Becky Kennedy",
+      "title": "Psychologist's Warning: We're Raising A Generation That's Too Soft! | Dr Becky Kennedy",
       "channel_id": "UCGq-a57w-aPwyi3pW7XLiHw",
       "channel_title": "The Diary Of A CEO",
       "source_type": "Business podcast",
       "published_at": "2026-12-24T08:00:32Z",
-      "view_count": 1779696,
+      "view_count": 1963474,
       "duration_minutes": 124,
       "url": "https://www.youtube.com/watch?v=cZsGxbTu6cg"
-    },
-    {
-      "video_id": "_P8WgWskxHA",
-      "title": "Nike Drops Durant, MAGA Revolt Against Vance & OpenAI's Rogue AI | PBD Podcast #911",
-      "channel_id": "UCGX7nGXpz-CmO_Arg-cgJ7A",
-      "channel_title": "PBD Podcast",
-      "source_type": "Business podcast",
-      "published_at": "2026-12-23T17:10:37Z",
-      "view_count": 389299,
-      "duration_minutes": 169,
-      "url": "https://www.youtube.com/watch?v=_P8WgWskxHA"
     },
     {
       "video_id": "B0_Z93_7IfI",
@@ -381,9 +370,20 @@
       "channel_title": "The Iced Coffee Hour",
       "source_type": "Business podcast",
       "published_at": "2026-12-27T17:00:35Z",
-      "view_count": 370931,
+      "view_count": 520507,
       "duration_minutes": 146,
       "url": "https://www.youtube.com/watch?v=B0_Z93_7IfI"
+    },
+    {
+      "video_id": "eIWMSIQhe9M",
+      "title": "US Strikes Cuba & Trump Rejects Chips Act | PBD #913",
+      "channel_id": "UCGX7nGXpz-CmO_Arg-cgJ7A",
+      "channel_title": "PBD Podcast",
+      "source_type": "Business podcast",
+      "published_at": "2026-12-28T16:47:51Z",
+      "view_count": 439404,
+      "duration_minutes": 138,
+      "url": "https://www.youtube.com/watch?v=eIWMSIQhe9M"
     },
     {
       "video_id": "Pji93EeJz1Y",
@@ -392,7 +392,7 @@
       "channel_title": "All-In Podcast",
       "source_type": "Business podcast",
       "published_at": "2026-12-23T18:32:08Z",
-      "view_count": 358771,
+      "view_count": 406942,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=Pji93EeJz1Y"
     },
@@ -403,20 +403,9 @@
       "channel_title": "The Prof G Pod – Scott Galloway",
       "source_type": "Business podcast",
       "published_at": "2026-12-23T22:00:21Z",
-      "view_count": 333555,
+      "view_count": 337574,
       "duration_minutes": 12,
       "url": "https://www.youtube.com/watch?v=k3oMxiOo3v8"
-    },
-    {
-      "video_id": "ZRZUwVLijII",
-      "title": "Kara Swisher’s Advice for Tech CEOs: “Sit Down and Shut Up”",
-      "channel_id": "UCBHGZpDF2fsqPIPi0pNyuTg",
-      "channel_title": "Pivot with Kara Swisher and Scott Galloway",
-      "source_type": "Business podcast",
-      "published_at": "2026-12-22T14:00:00Z",
-      "view_count": 176353,
-      "duration_minutes": 38,
-      "url": "https://www.youtube.com/watch?v=ZRZUwVLijII"
     },
     {
       "video_id": "Y3W1Es5xiMo",
@@ -425,42 +414,53 @@
       "channel_title": "Greg Isenberg",
       "source_type": "Business podcast",
       "published_at": "2026-12-27T15:00:05Z",
-      "view_count": 106656,
+      "view_count": 144110,
       "duration_minutes": 23,
       "url": "https://www.youtube.com/watch?v=Y3W1Es5xiMo"
     },
     {
-      "video_id": "qYNwSB6BHw4",
-      "title": "These 80 Minutes Will Give You a Head Start to 2027",
-      "channel_id": "UCLtTf_uKt0Itd0NG7txrwXA",
-      "channel_title": "The Knowledge Project Podcast",
-      "source_type": "Business podcast",
-      "published_at": "2026-12-22T11:00:36Z",
-      "view_count": 75102,
-      "duration_minutes": 80,
-      "url": "https://www.youtube.com/watch?v=qYNwSB6BHw4"
-    },
-    {
-      "video_id": "6XL5RtYNyTc",
-      "title": "Gemini’s Post-Training VP and API Lead on How Google Accelerated Its AI Breakthroughs",
-      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "channel_title": "a16z",
-      "source_type": "Business podcast",
-      "published_at": "2026-12-22T15:30:07Z",
-      "view_count": 64460,
-      "duration_minutes": 53,
-      "url": "https://www.youtube.com/watch?v=6XL5RtYNyTc"
-    },
-    {
-      "video_id": "YdjjKdAgkpk",
-      "title": "How to stay dangerous in the AI era",
+      "video_id": "l83bY2n9a1w",
+      "title": "The Only Person Elon Musk Says \"Yes, Sir\" To",
       "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
       "channel_title": "My First Million",
       "source_type": "Business podcast",
-      "published_at": "2026-12-23T14:30:01Z",
-      "view_count": 58416,
-      "duration_minutes": 60,
-      "url": "https://www.youtube.com/watch?v=YdjjKdAgkpk"
+      "published_at": "2026-12-28T22:00:35Z",
+      "view_count": 119698,
+      "duration_minutes": 1,
+      "url": "https://www.youtube.com/watch?v=l83bY2n9a1w"
+    },
+    {
+      "video_id": "kY4R3038RA0",
+      "title": "Dating Psychologist: One of the sneakiest red flags during a date",
+      "channel_id": "UCGLcx_fFZ3GlLXO5anHSm9w",
+      "channel_title": "The Jordan Harbinger Show",
+      "source_type": "Business podcast",
+      "published_at": "2026-12-26T17:00:38Z",
+      "view_count": 58474,
+      "duration_minutes": 16,
+      "url": "https://www.youtube.com/watch?v=kY4R3038RA0"
+    },
+    {
+      "video_id": "EmvwvaCjDjk",
+      "title": "Psychologists Tested 1,000 Conversations: Here's What Really Works | Francesca Tighinean",
+      "channel_id": "UCKsP3v2JeT2hWI_HzkxWiMA",
+      "channel_title": "Lewis Howes",
+      "source_type": "Business podcast",
+      "published_at": "2026-12-28T14:30:39Z",
+      "view_count": 55472,
+      "duration_minutes": 79,
+      "url": "https://www.youtube.com/watch?v=EmvwvaCjDjk"
+    },
+    {
+      "video_id": "oFY4jggcrD0",
+      "title": "How Pablo Torre Transformed Sports Media | Odd Lots",
+      "channel_id": "UChF5O40UBqAc82I7-i5ig6A",
+      "channel_title": "Bloomberg Podcasts",
+      "source_type": "Business podcast",
+      "published_at": "2026-12-24T09:06:40Z",
+      "view_count": 36905,
+      "duration_minutes": 29,
+      "url": "https://www.youtube.com/watch?v=oFY4jggcrD0"
     }
   ]
 }

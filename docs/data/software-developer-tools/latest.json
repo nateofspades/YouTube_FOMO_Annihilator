@@ -1,7 +1,7 @@
 {
   "slug": "software-developer-tools",
   "title": "Software and developer tools",
-  "generated_at": "2026-12-28T19:29:54.738680Z",
+  "generated_at": "2026-12-29T16:50:12.003923Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -18,14 +18,14 @@
       "handle": "@GoogleDevelopers",
       "source_type": "Official company",
       "channel_id": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
-      "recent_video_count": 4
+      "recent_video_count": 2
     },
     {
       "name": "Microsoft Developer",
       "handle": "@MicrosoftDeveloper",
       "source_type": "Official company",
       "channel_id": "UCsMica-v34Irf9KVTh6xx-g",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "AWS Developers",
@@ -39,7 +39,7 @@
       "handle": "@googlecloudtech",
       "source_type": "Official company",
       "channel_id": "UCJS9pqu9BzkAMNTmzNMNhvg",
-      "recent_video_count": 10
+      "recent_video_count": 9
     },
     {
       "name": "Cloudflare",
@@ -67,21 +67,21 @@
       "handle": "@GitLab",
       "source_type": "Official company",
       "channel_id": "UCnMGQ8QHMAnVIsI3xJrihhg",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "JetBrains",
       "handle": "@JetBrainsTV",
       "source_type": "Official company",
       "channel_id": "UCGp4UBwpTNegd_4nCpuBcow",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "Fireship",
       "handle": "@Fireship",
       "source_type": "Independent creator",
       "channel_id": "UCsBjURrPoezykLs9EqgamOA",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "freeCodeCamp.org",
@@ -125,7 +125,7 @@
       "handle": "@TechWorldwithNana",
       "source_type": "Independent creator",
       "channel_id": "UCdngmbVKX1Tgre699-XLlUA",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Hussein Nasser",
@@ -139,7 +139,7 @@
       "handle": "@ByteByteGo",
       "source_type": "Independent creator",
       "channel_id": "UCZgt6AzoyjslHTC9dz0UoTw",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Laravel",
@@ -160,7 +160,7 @@
       "handle": "UCW5YeuERMmlnqo4oq8vwUpg",
       "source_type": "Additional curated source",
       "channel_id": "UCW5YeuERMmlnqo4oq8vwUpg",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Academind",
@@ -202,7 +202,7 @@
       "handle": "UC2KfmYEM4KCuA1ZurravgYw",
       "source_type": "Additional curated source",
       "channel_id": "UC2KfmYEM4KCuA1ZurravgYw",
-      "recent_video_count": 6
+      "recent_video_count": 7
     },
     {
       "name": "CodeAesthetic",
@@ -258,14 +258,14 @@
       "handle": "UCmXmlB4-HJytD7wek0Uo97A",
       "source_type": "Additional curated source",
       "channel_id": "UCmXmlB4-HJytD7wek0Uo97A",
-      "recent_video_count": 8
+      "recent_video_count": 9
     },
     {
       "name": "ArjanCodes",
       "handle": "UCVhQ2NnY5Rskt6UjCUkJ_DA",
       "source_type": "Additional curated source",
       "channel_id": "UCVhQ2NnY5Rskt6UjCUkJ_DA",
-      "recent_video_count": 9
+      "recent_video_count": 8
     },
     {
       "name": "Corey Schafer",
@@ -286,7 +286,7 @@
       "handle": "UCSWj8mqQCcrcBlXPi4ThRDQ",
       "source_type": "Additional curated source",
       "channel_id": "UCSWj8mqQCcrcBlXPi4ThRDQ",
-      "recent_video_count": 11
+      "recent_video_count": 10
     },
     {
       "name": "Bret Fisher Docker and DevOps",
@@ -335,7 +335,7 @@
       "handle": "UC9-y-6csu5WGm29I7JiwpnA",
       "source_type": "Additional curated source",
       "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Low Level Learning",
@@ -359,7 +359,7 @@
       "recent_video_count": 2
     }
   ],
-  "candidate_count": 81,
+  "candidate_count": 71,
   "results": [
     {
       "video_id": "aPqG5OIbiJo",
@@ -368,20 +368,9 @@
       "channel_title": "Fireship",
       "source_type": "Independent creator",
       "published_at": "2026-12-22T20:12:56Z",
-      "view_count": 2752741,
+      "view_count": 2786768,
       "duration_minutes": 6,
       "url": "https://www.youtube.com/watch?v=aPqG5OIbiJo"
-    },
-    {
-      "video_id": "v5Uqw_HnVL4",
-      "title": "What Is Harness Engineering?",
-      "channel_id": "UCZgt6AzoyjslHTC9dz0UoTw",
-      "channel_title": "ByteByteGo",
-      "source_type": "Independent creator",
-      "published_at": "2026-12-22T16:30:30Z",
-      "view_count": 337946,
-      "duration_minutes": 5,
-      "url": "https://www.youtube.com/watch?v=v5Uqw_HnVL4"
     },
     {
       "video_id": "2wvRG12xP1c",
@@ -390,31 +379,9 @@
       "channel_title": "Google for Developers",
       "source_type": "Official company",
       "published_at": "2026-12-23T20:00:01Z",
-      "view_count": 141742,
+      "view_count": 145733,
       "duration_minutes": 5,
       "url": "https://www.youtube.com/watch?v=2wvRG12xP1c"
-    },
-    {
-      "video_id": "Baf16HEMEnk",
-      "title": "I Owe You an Explanation",
-      "channel_id": "UCVhQ2NnY5Rskt6UjCUkJ_DA",
-      "channel_title": "ArjanCodes",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-22T16:00:04Z",
-      "view_count": 138412,
-      "duration_minutes": 9,
-      "url": "https://www.youtube.com/watch?v=Baf16HEMEnk"
-    },
-    {
-      "video_id": "D2Vxjk-8w7A",
-      "title": "Give Me 8 Minutes and I'll Explain AIOps",
-      "channel_id": "UCdngmbVKX1Tgre699-XLlUA",
-      "channel_title": "TechWorld with Nana",
-      "source_type": "Independent creator",
-      "published_at": "2026-12-22T14:45:30Z",
-      "view_count": 99227,
-      "duration_minutes": 8,
-      "url": "https://www.youtube.com/watch?v=D2Vxjk-8w7A"
     },
     {
       "video_id": "yK7MFJaP8CU",
@@ -423,7 +390,7 @@
       "channel_title": "KodeKloud",
       "source_type": "Additional curated source",
       "published_at": "2026-12-25T15:07:19Z",
-      "view_count": 80077,
+      "view_count": 86362,
       "duration_minutes": 3,
       "url": "https://www.youtube.com/watch?v=yK7MFJaP8CU"
     },
@@ -434,7 +401,7 @@
       "channel_title": "JS Mastery",
       "source_type": "Additional curated source",
       "published_at": "2026-12-23T13:48:49Z",
-      "view_count": 69019,
+      "view_count": 71600,
       "duration_minutes": 23,
       "url": "https://www.youtube.com/watch?v=SttamR1hsRI"
     },
@@ -445,7 +412,7 @@
       "channel_title": "Web Dev Simplified",
       "source_type": "Independent creator",
       "published_at": "2026-12-23T17:06:41Z",
-      "view_count": 62702,
+      "view_count": 65963,
       "duration_minutes": 31,
       "url": "https://www.youtube.com/watch?v=83OJBMyteWk"
     },
@@ -456,9 +423,20 @@
       "channel_title": "Syntax",
       "source_type": "Additional curated source",
       "published_at": "2026-12-23T12:00:36Z",
-      "view_count": 56523,
+      "view_count": 58283,
       "duration_minutes": 48,
       "url": "https://www.youtube.com/watch?v=8h7ZRfk4EMQ"
+    },
+    {
+      "video_id": "2JahoOOwHrQ",
+      "title": "15 AI Agent Patterns (And Which Ones You Actually Need)",
+      "channel_id": "UCVhQ2NnY5Rskt6UjCUkJ_DA",
+      "channel_title": "ArjanCodes",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-25T16:00:12Z",
+      "view_count": 57011,
+      "duration_minutes": 11,
+      "url": "https://www.youtube.com/watch?v=2JahoOOwHrQ"
     },
     {
       "video_id": "BB97hQ1RvMQ",
@@ -467,9 +445,31 @@
       "channel_title": "Google Cloud Tech",
       "source_type": "Official company",
       "published_at": "2026-12-26T17:00:12Z",
-      "view_count": 38292,
+      "view_count": 41726,
       "duration_minutes": 4,
       "url": "https://www.youtube.com/watch?v=BB97hQ1RvMQ"
+    },
+    {
+      "video_id": "vpNgcDZee4c",
+      "title": "Running AI on c̶l̶o̶u̶d̶ local boxes! (GIGABYTE AI TOP ATOM Review)",
+      "channel_id": "UCRPMAqdtSgd0Ipeef7iFsKw",
+      "channel_title": "Gaurav Sen",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-25T13:57:20Z",
+      "view_count": 41192,
+      "duration_minutes": 13,
+      "url": "https://www.youtube.com/watch?v=vpNgcDZee4c"
+    },
+    {
+      "video_id": "c0TY8GfsLy0",
+      "title": "CSS random() is here (and it's better than I expected)",
+      "channel_id": "UCJZv4d5rbIKd4QHMPkcABCw",
+      "channel_title": "Kevin Powell",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-23T14:00:35Z",
+      "view_count": 37494,
+      "duration_minutes": 9,
+      "url": "https://www.youtube.com/watch?v=c0TY8GfsLy0"
     }
   ]
 }
