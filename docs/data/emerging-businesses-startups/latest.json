@@ -1,7 +1,7 @@
 {
   "slug": "emerging-businesses-startups",
   "title": "Emerging businesses and startups",
-  "generated_at": "2026-12-29T16:50:12.003923Z",
+  "generated_at": "2026-12-30T16:39:26.530433Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -25,7 +25,7 @@
       "handle": "@a16z",
       "source_type": "Venture capital",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "recent_video_count": 3
+      "recent_video_count": 1
     },
     {
       "name": "Sequoia Capital",
@@ -53,7 +53,7 @@
       "handle": "@20vc",
       "source_type": "Venture capital",
       "channel_id": "UCf0PBRjhf0rF8fWBIxTuoWA",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "Acquired",
@@ -74,7 +74,7 @@
       "handle": "@myfirstmillionpod",
       "source_type": "Independent creator",
       "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
-      "recent_video_count": 5
+      "recent_video_count": 6
     },
     {
       "name": "MicroConf",
@@ -95,7 +95,7 @@
       "handle": "@Slidebean",
       "source_type": "Official company",
       "channel_id": "UC4bq21IPPbpu0Qrsl7LW0sw",
-      "recent_video_count": 5
+      "recent_video_count": 6
     },
     {
       "name": "Bessemer Venture Partners",
@@ -144,7 +144,7 @@
       "handle": "@DavidSenra",
       "source_type": "Independent creator",
       "channel_id": "UCy2FPslt0LLPsIV0iukvHpQ",
-      "recent_video_count": 11
+      "recent_video_count": 12
     },
     {
       "name": "Starter Story",
@@ -158,14 +158,14 @@
       "handle": "UCPjNBjflYl0-HQtUvOx0Ibw",
       "source_type": "Additional curated source",
       "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
-      "recent_video_count": 7
+      "recent_video_count": 8
     },
     {
       "name": "TBPN",
       "handle": "UC-DRzaGnL_vtBUpCFH5M0tg",
       "source_type": "Additional curated source",
       "channel_id": "UC-DRzaGnL_vtBUpCFH5M0tg",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "The Logan Bartlett Show",
@@ -200,7 +200,7 @@
       "handle": "UCrM7B7SL_g1edFOnmj-SDKg",
       "source_type": "Additional curated source",
       "channel_id": "UCrM7B7SL_g1edFOnmj-SDKg",
-      "recent_video_count": 8
+      "recent_video_count": 10
     },
     {
       "name": "PitchBook",
@@ -249,7 +249,7 @@
       "handle": "UCwBTFE_6Bsb_EtmXlW2aTlg",
       "source_type": "Additional curated source",
       "channel_id": "UCwBTFE_6Bsb_EtmXlW2aTlg",
-      "recent_video_count": 2
+      "recent_video_count": 0
     },
     {
       "name": "General Catalyst",
@@ -340,29 +340,18 @@
       "handle": "UCA-mWX9CvCTVFWRMb9bKc9w",
       "source_type": "Additional curated source",
       "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-      "recent_video_count": 17
+      "recent_video_count": 16
     },
     {
       "name": "Codie Sanchez",
       "handle": "UC5fI3kxC-ewZ6ZXEYgznM7g",
       "source_type": "Additional curated source",
       "channel_id": "UC5fI3kxC-ewZ6ZXEYgznM7g",
-      "recent_video_count": 5
+      "recent_video_count": 6
     }
   ],
   "candidate_count": 120,
   "results": [
-    {
-      "video_id": "_PsKjg9H1nI",
-      "title": "How Our Mexican Ice Pop Business Brings In $2 Million/Year",
-      "channel_id": "UCH5_L3ytGbBziX0CLuYdQ1Q",
-      "channel_title": "CNBC Make It",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-22T17:00:29Z",
-      "view_count": 390370,
-      "duration_minutes": 7,
-      "url": "https://www.youtube.com/watch?v=_PsKjg9H1nI"
-    },
     {
       "video_id": "WvUO9rmTiw8",
       "title": "I Built an App That Makes $20K PER DAY",
@@ -370,31 +359,9 @@
       "channel_title": "Starter Story",
       "source_type": "Additional curated source",
       "published_at": "2026-12-23T18:00:28Z",
-      "view_count": 236449,
+      "view_count": 250996,
       "duration_minutes": 14,
       "url": "https://www.youtube.com/watch?v=WvUO9rmTiw8"
-    },
-    {
-      "video_id": "N66luPetsOA",
-      "title": "I Built a 1-Person Content Engine with AI",
-      "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-      "channel_title": "Dan Martell",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-23T15:03:02Z",
-      "view_count": 147397,
-      "duration_minutes": 24,
-      "url": "https://www.youtube.com/watch?v=N66luPetsOA"
-    },
-    {
-      "video_id": "Y3W1Es5xiMo",
-      "title": "Claude 3D Builds Will Create 1,000 Millionaires",
-      "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
-      "channel_title": "Greg Isenberg",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-27T15:00:05Z",
-      "view_count": 144110,
-      "duration_minutes": 23,
-      "url": "https://www.youtube.com/watch?v=Y3W1Es5xiMo"
     },
     {
       "video_id": "l83bY2n9a1w",
@@ -403,53 +370,64 @@
       "channel_title": "My First Million",
       "source_type": "Independent creator",
       "published_at": "2026-12-28T22:00:35Z",
-      "view_count": 119474,
+      "view_count": 183398,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=l83bY2n9a1w"
     },
     {
-      "video_id": "ccQQoUnWYCI",
-      "title": "Forget Stocks, Try Private Equity",
-      "channel_id": "UC5fI3kxC-ewZ6ZXEYgznM7g",
-      "channel_title": "Codie Sanchez",
+      "video_id": "Y3W1Es5xiMo",
+      "title": "Claude 3D Builds Will Create 1,000 Millionaires",
+      "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
+      "channel_title": "Greg Isenberg",
       "source_type": "Additional curated source",
-      "published_at": "2026-12-23T16:00:14Z",
-      "view_count": 80911,
-      "duration_minutes": 28,
-      "url": "https://www.youtube.com/watch?v=ccQQoUnWYCI"
+      "published_at": "2026-12-27T15:00:05Z",
+      "view_count": 176118,
+      "duration_minutes": 23,
+      "url": "https://www.youtube.com/watch?v=Y3W1Es5xiMo"
     },
     {
-      "video_id": "QfDuL59RQuk",
-      "title": "Why Jeff Bezos Wants a New Forbes List",
-      "channel_id": "UCy2FPslt0LLPsIV0iukvHpQ",
-      "channel_title": "David Senra",
-      "source_type": "Independent creator",
-      "published_at": "2026-12-23T21:51:09Z",
-      "view_count": 52468,
-      "duration_minutes": 1,
-      "url": "https://www.youtube.com/watch?v=QfDuL59RQuk"
-    },
-    {
-      "video_id": "iixzlEPz9fc",
-      "title": "Reddit thinks this Jumanji shot is AI",
+      "video_id": "yakjSDMyZ-w",
+      "title": "The biggest mistake in the history of home releases",
       "channel_id": "UC4bq21IPPbpu0Qrsl7LW0sw",
       "channel_title": "Slidebean",
       "source_type": "Official company",
-      "published_at": "2026-12-29T00:17:31Z",
-      "view_count": 22161,
-      "duration_minutes": 1,
-      "url": "https://www.youtube.com/watch?v=iixzlEPz9fc"
+      "published_at": "2026-12-30T06:05:31Z",
+      "view_count": 75044,
+      "duration_minutes": 31,
+      "url": "https://www.youtube.com/watch?v=yakjSDMyZ-w"
     },
     {
-      "video_id": "iiG-SIcPJEA",
-      "title": "Stripe's early support team",
-      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "channel_title": "a16z",
-      "source_type": "Venture capital",
-      "published_at": "2026-12-23T16:00:33Z",
-      "view_count": 18829,
+      "video_id": "SqWNNX5L-mA",
+      "title": "How to Compete & Win in the Age of AI | Bret Taylor, Sierra",
+      "channel_id": "UCy2FPslt0LLPsIV0iukvHpQ",
+      "channel_title": "David Senra",
+      "source_type": "Independent creator",
+      "published_at": "2026-12-27T13:00:17Z",
+      "view_count": 58702,
+      "duration_minutes": 69,
+      "url": "https://www.youtube.com/watch?v=SqWNNX5L-mA"
+    },
+    {
+      "video_id": "1efPlb3ayrQ",
+      "title": "What Actually Makes A Marriage Last?",
+      "channel_id": "UC5fI3kxC-ewZ6ZXEYgznM7g",
+      "channel_title": "Codie Sanchez",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-28T02:59:36Z",
+      "view_count": 35572,
       "duration_minutes": 1,
-      "url": "https://www.youtube.com/watch?v=iiG-SIcPJEA"
+      "url": "https://www.youtube.com/watch?v=1efPlb3ayrQ"
+    },
+    {
+      "video_id": "rv0w5sCEPkI",
+      "title": "Biggest Acquisition of 2027 | Will IPO Floodgates Open | Which Major Tech CEO Will Lose Their Job",
+      "channel_id": "UCf0PBRjhf0rF8fWBIxTuoWA",
+      "channel_title": "20VC with Harry Stebbings",
+      "source_type": "Venture capital",
+      "published_at": "2026-12-28T15:00:02Z",
+      "view_count": 18465,
+      "duration_minutes": 51,
+      "url": "https://www.youtube.com/watch?v=rv0w5sCEPkI"
     },
     {
       "video_id": "CEfWpZOM1_w",
@@ -458,9 +436,31 @@
       "channel_title": "Foundr ",
       "source_type": "Additional curated source",
       "published_at": "2026-12-24T13:00:31Z",
-      "view_count": 15694,
+      "view_count": 16259,
       "duration_minutes": 54,
       "url": "https://www.youtube.com/watch?v=CEfWpZOM1_w"
+    },
+    {
+      "video_id": "I0FtrWmzwQg",
+      "title": "3 Founder Journeys From Taipei To Silicon Valley",
+      "channel_id": "UCcefcZRL2oaA_uBNeo5UOWg",
+      "channel_title": "Y Combinator",
+      "source_type": "Accelerator",
+      "published_at": "2026-12-29T15:00:08Z",
+      "view_count": 13504,
+      "duration_minutes": 38,
+      "url": "https://www.youtube.com/watch?v=I0FtrWmzwQg"
+    },
+    {
+      "video_id": "opcy3IlEovo",
+      "title": "Hacker Steals Google Gemini AI Code",
+      "channel_id": "UCrM7B7SL_g1edFOnmj-SDKg",
+      "channel_title": "Bloomberg Tech",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-29T21:34:14Z",
+      "view_count": 13020,
+      "duration_minutes": 5,
+      "url": "https://www.youtube.com/watch?v=opcy3IlEovo"
     }
   ]
 }

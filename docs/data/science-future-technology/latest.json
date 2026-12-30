@@ -1,7 +1,7 @@
 {
   "slug": "science-future-technology",
   "title": "Science and future technology",
-  "generated_at": "2026-12-29T16:50:12.003923Z",
+  "generated_at": "2026-12-30T16:39:26.530433Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -60,7 +60,7 @@
       "handle": "@hacksmith",
       "source_type": "Official company",
       "channel_id": "UCjgpFI5dU-D1-kh9H1muoxQ",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Boston Dynamics",
@@ -74,14 +74,14 @@
       "handle": "@NASA",
       "source_type": "Government",
       "channel_id": "UCLA_DiR1FfKNvjuUpBHmylQ",
-      "recent_video_count": 7
+      "recent_video_count": 8
     },
     {
       "name": "European Space Agency",
       "handle": "@EuropeanSpaceAgency",
       "source_type": "Government",
       "channel_id": "UCIBaDdAbGlFDeS33shmlD0A",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "Cleo Abram",
@@ -102,7 +102,7 @@
       "handle": "@fullychargedshow",
       "source_type": "Editorial/media",
       "channel_id": "UCzz4CoEgSgWNs9ZAvRMhW2A",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "IBM Research",
@@ -139,14 +139,14 @@
       "handle": "@TwoBitDaVinci",
       "source_type": "Independent creator",
       "channel_id": "UCEgYhf84VjXDz-W7a9-rdCQ",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Branch Education",
       "handle": "@BranchEducation",
       "source_type": "Independent creator",
       "channel_id": "UCdp4_l1vPmpN-gDbUwhaRUQ",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "Vsauce",
@@ -167,7 +167,7 @@
       "handle": "UCZYTClx2T1of7BRZ86-8fow",
       "source_type": "Additional curated source",
       "channel_id": "UCZYTClx2T1of7BRZ86-8fow",
-      "recent_video_count": 9
+      "recent_video_count": 8
     },
     {
       "name": "minutephysics",
@@ -181,7 +181,7 @@
       "handle": "UCeiYXex_fwgYDonaTcSIk6w",
       "source_type": "Additional curated source",
       "channel_id": "UCeiYXex_fwgYDonaTcSIk6w",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "NileRed",
@@ -230,7 +230,7 @@
       "handle": "UCJ0-OtVpF0wOKEqT2Z1HEtA",
       "source_type": "Additional curated source",
       "channel_id": "UCJ0-OtVpF0wOKEqT2Z1HEtA",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "GreatScott!",
@@ -272,28 +272,28 @@
       "handle": "UC1yNl2E66ZzKApQdRuTQ4tw",
       "source_type": "Additional curated source",
       "channel_id": "UC1yNl2E66ZzKApQdRuTQ4tw",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "Anton Petrov",
       "handle": "UCciQ8wFcVoIIMi-lfu8-cjQ",
       "source_type": "Additional curated source",
       "channel_id": "UCciQ8wFcVoIIMi-lfu8-cjQ",
-      "recent_video_count": 8
+      "recent_video_count": 7
     },
     {
       "name": "Dr Becky",
       "handle": "UCYNbYGl89UUowy8oXkipC-Q",
       "source_type": "Additional curated source",
       "channel_id": "UCYNbYGl89UUowy8oXkipC-Q",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "Astrum",
       "handle": "UC-9b7aDP6ZN0coj9-xFnrtw",
       "source_type": "Additional curated source",
       "channel_id": "UC-9b7aDP6ZN0coj9-xFnrtw",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "StarTalk",
@@ -314,7 +314,7 @@
       "handle": "UCYeF244yNGuFefuFKqxIAXw",
       "source_type": "Additional curated source",
       "channel_id": "UCYeF244yNGuFefuFKqxIAXw",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "New Scientist",
@@ -335,14 +335,14 @@
       "handle": "UC6uKrU_WqJ1R2HMTY3LIx5Q",
       "source_type": "Additional curated source",
       "channel_id": "UC6uKrU_WqJ1R2HMTY3LIx5Q",
-      "recent_video_count": 3
+      "recent_video_count": 2
     },
     {
       "name": "Scott Manley",
       "handle": "UCxzC4EngIsMrPmbm6Nxvb-A",
       "source_type": "Additional curated source",
       "channel_id": "UCxzC4EngIsMrPmbm6Nxvb-A",
-      "recent_video_count": 5
+      "recent_video_count": 3
     },
     {
       "name": "Primal Space",
@@ -359,7 +359,7 @@
       "recent_video_count": 0
     }
   ],
-  "candidate_count": 77,
+  "candidate_count": 70,
   "results": [
     {
       "video_id": "DpK7YjT7sKg",
@@ -368,7 +368,7 @@
       "channel_title": "Everyday Astronaut",
       "source_type": "Additional curated source",
       "published_at": "2026-12-23T17:37:14Z",
-      "view_count": 11250749,
+      "view_count": 11355314,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=DpK7YjT7sKg"
     },
@@ -379,7 +379,7 @@
       "channel_title": "Technology Connections",
       "source_type": "Additional curated source",
       "published_at": "2026-12-25T15:19:46Z",
-      "view_count": 4039074,
+      "view_count": 4276888,
       "duration_minutes": 52,
       "url": "https://www.youtube.com/watch?v=XhxgnM3QQVk"
     },
@@ -390,20 +390,9 @@
       "channel_title": "Cleo Abram",
       "source_type": "Editorial/media",
       "published_at": "2026-12-26T15:05:19Z",
-      "view_count": 1465191,
+      "view_count": 1558090,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=MQtHyEiCqoY"
-    },
-    {
-      "video_id": "lCZOrZDBMM4",
-      "title": "Historic! SpaceX Bring Everything Home",
-      "channel_id": "UCxzC4EngIsMrPmbm6Nxvb-A",
-      "channel_title": "Scott Manley",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-23T06:59:57Z",
-      "view_count": 1139471,
-      "duration_minutes": 23,
-      "url": "https://www.youtube.com/watch?v=lCZOrZDBMM4"
     },
     {
       "video_id": "m8Iqrd9ZKpE",
@@ -412,7 +401,7 @@
       "channel_title": "Anton Petrov",
       "source_type": "Additional curated source",
       "published_at": "2026-12-26T22:00:15Z",
-      "view_count": 984329,
+      "view_count": 1030951,
       "duration_minutes": 16,
       "url": "https://www.youtube.com/watch?v=m8Iqrd9ZKpE"
     },
@@ -423,7 +412,7 @@
       "channel_title": "MinuteEarth",
       "source_type": "Additional curated source",
       "published_at": "2026-12-24T17:15:17Z",
-      "view_count": 751494,
+      "view_count": 778000,
       "duration_minutes": 3,
       "url": "https://www.youtube.com/watch?v=En5rSRdMh08"
     },
@@ -434,31 +423,9 @@
       "channel_title": "ColdFusion",
       "source_type": "Additional curated source",
       "published_at": "2026-12-23T20:24:38Z",
-      "view_count": 693429,
+      "view_count": 710990,
       "duration_minutes": 20,
       "url": "https://www.youtube.com/watch?v=31-bhwAcNe0"
-    },
-    {
-      "video_id": "DJsxaeUPXfM",
-      "title": "Jim Al-Khalili On Time",
-      "channel_id": "UCqoAEDirJPjEUFcF2FklnBA",
-      "channel_title": "StarTalk",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-22T22:31:48Z",
-      "view_count": 689891,
-      "duration_minutes": 53,
-      "url": "https://www.youtube.com/watch?v=DJsxaeUPXfM"
-    },
-    {
-      "video_id": "plci6DZ0MbA",
-      "title": "This Star Is Infected With a Parasite",
-      "channel_id": "UC-9b7aDP6ZN0coj9-xFnrtw",
-      "channel_title": "Astrum",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-23T17:00:30Z",
-      "view_count": 636218,
-      "duration_minutes": 29,
-      "url": "https://www.youtube.com/watch?v=plci6DZ0MbA"
     },
     {
       "video_id": "W9f1h89iTg0",
@@ -467,9 +434,42 @@
       "channel_title": "Sabine Hossenfelder",
       "source_type": "Additional curated source",
       "published_at": "2026-12-28T16:00:09Z",
-      "view_count": 542387,
+      "view_count": 710258,
       "duration_minutes": 7,
       "url": "https://www.youtube.com/watch?v=W9f1h89iTg0"
+    },
+    {
+      "video_id": "plci6DZ0MbA",
+      "title": "This Star Is Infected With a Parasite",
+      "channel_id": "UC-9b7aDP6ZN0coj9-xFnrtw",
+      "channel_title": "Astrum",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-23T17:00:30Z",
+      "view_count": 661258,
+      "duration_minutes": 29,
+      "url": "https://www.youtube.com/watch?v=plci6DZ0MbA"
+    },
+    {
+      "video_id": "CcHYkhb2M9Y",
+      "title": "Solving Sodium Ion Batteries Biggest Problem - Gamechanger?",
+      "channel_id": "UCEgYhf84VjXDz-W7a9-rdCQ",
+      "channel_title": "Two Bit da Vinci",
+      "source_type": "Independent creator",
+      "published_at": "2026-12-26T14:12:14Z",
+      "view_count": 349693,
+      "duration_minutes": 19,
+      "url": "https://www.youtube.com/watch?v=CcHYkhb2M9Y"
+    },
+    {
+      "video_id": "0ZozwjqRTt4",
+      "title": "U.S. Spacewalk 102",
+      "channel_id": "UCLA_DiR1FfKNvjuUpBHmylQ",
+      "channel_title": "NASA",
+      "source_type": "Government",
+      "published_at": "2026-12-24T19:30:43Z",
+      "view_count": 346589,
+      "duration_minutes": 491,
+      "url": "https://www.youtube.com/watch?v=0ZozwjqRTt4"
     }
   ]
 }

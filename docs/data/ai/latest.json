@@ -1,7 +1,7 @@
 {
   "slug": "ai",
   "title": "AI news",
-  "generated_at": "2026-12-29T16:50:12.003923Z",
+  "generated_at": "2026-12-30T16:39:26.530433Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 2,
@@ -18,7 +18,7 @@
       "handle": "@mreflow",
       "source_type": "AI-focused channel",
       "channel_id": "UChpleBmo18P08aKCIgti38g",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "TheAIGRID",
@@ -46,7 +46,7 @@
       "handle": "@aiadvantage",
       "source_type": "AI-focused channel",
       "channel_id": "UCHhYXsLBEVVnbvsq57n1MTQ",
-      "recent_video_count": 8
+      "recent_video_count": 7
     },
     {
       "name": "Aitrepreneur",
@@ -60,7 +60,7 @@
       "handle": "@TwoMinutePapers",
       "source_type": "AI-focused channel",
       "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "Google DeepMind",
@@ -74,7 +74,7 @@
       "handle": "@openai",
       "source_type": "AI-focused channel",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "recent_video_count": 7
+      "recent_video_count": 3
     },
     {
       "name": "Anthropic",
@@ -88,28 +88,28 @@
       "handle": "@HuggingFace",
       "source_type": "AI-focused channel",
       "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "Wes Roth",
       "handle": "UCqcbQf6yw5KzRoDDcZ_wBSw",
       "source_type": "AI-focused channel",
       "channel_id": "UCqcbQf6yw5KzRoDDcZ_wBSw",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "The AI Daily Brief",
       "handle": "UCKelCK4ZaO6HeEI1KQjqzWA",
       "source_type": "AI-focused channel",
       "channel_id": "UCKelCK4ZaO6HeEI1KQjqzWA",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "Nate B Jones",
       "handle": "UC0C-17n9iuUQPylguM1d-lQ",
       "source_type": "AI-focused channel",
       "channel_id": "UC0C-17n9iuUQPylguM1d-lQ",
-      "recent_video_count": 7
+      "recent_video_count": 6
     },
     {
       "name": "AI Search",
@@ -130,28 +130,28 @@
       "handle": "UCawZsQWqfGSbCI5yjkdVkTA",
       "source_type": "AI-focused channel",
       "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "recent_video_count": 20
+      "recent_video_count": 16
     },
     {
       "name": "Fireship",
       "handle": "UCsBjURrPoezykLs9EqgamOA",
       "source_type": "AI-focused channel",
       "channel_id": "UCsBjURrPoezykLs9EqgamOA",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "IBM Technology",
       "handle": "UCKWaEZ-_VweaEx1j62do_vQ",
       "source_type": "AI-focused channel",
       "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
-      "recent_video_count": 7
+      "recent_video_count": 8
     },
     {
       "name": "Theo - t3.gg",
       "handle": "UCbRP3c757lWg9M-U7TyEkXA",
       "source_type": "AI-focused channel",
       "channel_id": "UCbRP3c757lWg9M-U7TyEkXA",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "AI For Humans",
@@ -165,7 +165,7 @@
       "handle": "UCZcR2SVWaGWNlMqPxvQS3vw",
       "source_type": "AI-focused channel",
       "channel_id": "UCZcR2SVWaGWNlMqPxvQS3vw",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "TechLinked",
@@ -186,21 +186,21 @@
       "handle": "UCddiUEpeqJcYeBxX1IVBKvQ",
       "source_type": "AI-focused channel",
       "channel_id": "UCddiUEpeqJcYeBxX1IVBKvQ",
-      "recent_video_count": 8
+      "recent_video_count": 7
     },
     {
       "name": "Bloomberg Technology",
       "handle": "UCrM7B7SL_g1edFOnmj-SDKg",
       "source_type": "AI-focused channel",
       "channel_id": "UCrM7B7SL_g1edFOnmj-SDKg",
-      "recent_video_count": 8
+      "recent_video_count": 10
     },
     {
       "name": "CNBC Television",
       "handle": "UCrp_UI8XtuYfpiqluWLD7Lw",
       "source_type": "AI-focused channel",
       "channel_id": "UCrp_UI8XtuYfpiqluWLD7Lw",
-      "recent_video_count": 79
+      "recent_video_count": 93
     },
     {
       "name": "TechCrunch",
@@ -242,7 +242,7 @@
       "handle": "UCUzGQrN-lyyc0BWTYoJM_Sg",
       "source_type": "AI-focused channel",
       "channel_id": "UCUzGQrN-lyyc0BWTYoJM_Sg",
-      "recent_video_count": 10
+      "recent_video_count": 8
     },
     {
       "name": "Dr Alan D. Thompson",
@@ -256,7 +256,7 @@
       "handle": "UCZHmQk67mSJgfCCTn7xBfew",
       "source_type": "AI-focused channel",
       "channel_id": "UCZHmQk67mSJgfCCTn7xBfew",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "bycloud",
@@ -277,7 +277,7 @@
       "handle": "UCHuiy8bXnmK5nisYHUd1J5g",
       "source_type": "AI-focused channel",
       "channel_id": "UCHuiy8bXnmK5nisYHUd1J5g",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Microsoft",
@@ -291,7 +291,7 @@
       "handle": "UCK8sQmJBp8GCxrOtXWBpyEA",
       "source_type": "AI-focused channel",
       "channel_id": "UCK8sQmJBp8GCxrOtXWBpyEA",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Meta AI",
@@ -333,7 +333,7 @@
       "handle": "UCLKPca3kwwd-B59HNr-_lvA",
       "source_type": "AI-focused channel",
       "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
-      "recent_video_count": 8
+      "recent_video_count": 10
     },
     {
       "name": "David Shapiro",
@@ -347,22 +347,11 @@
       "handle": "UCdHpbfqjELZmhqY3k0ELGcQ",
       "source_type": "AI-focused channel",
       "channel_id": "UCdHpbfqjELZmhqY3k0ELGcQ",
-      "recent_video_count": 6
+      "recent_video_count": 7
     }
   ],
-  "candidate_count": 235,
+  "candidate_count": 239,
   "results": [
-    {
-      "video_id": "aPqG5OIbiJo",
-      "title": "Anthropic's best model now comes with a very long naughty list...",
-      "channel_id": "UCsBjURrPoezykLs9EqgamOA",
-      "channel_title": "Fireship",
-      "source_type": "AI-focused channel",
-      "published_at": "2026-12-22T20:12:56Z",
-      "view_count": 2786768,
-      "duration_minutes": 6,
-      "url": "https://www.youtube.com/watch?v=aPqG5OIbiJo"
-    },
     {
       "video_id": "U0vZGrnEKIo",
       "title": "We all saw this coming",
@@ -370,7 +359,7 @@
       "channel_title": "TechLinked",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-24T02:08:20Z",
-      "view_count": 604532,
+      "view_count": 613221,
       "duration_minutes": 12,
       "url": "https://www.youtube.com/watch?v=U0vZGrnEKIo"
     },
@@ -381,31 +370,31 @@
       "channel_title": "AI Search",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-25T03:25:52Z",
-      "view_count": 467810,
+      "view_count": 492599,
       "duration_minutes": 27,
       "url": "https://www.youtube.com/watch?v=gnu19oapAd4"
     },
     {
-      "video_id": "3Zat8CbqKqw",
-      "title": "What's new in ChatGPT for Financial Services",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_title": "OpenAI",
-      "source_type": "AI-focused channel",
-      "published_at": "2026-12-22T19:47:14Z",
-      "view_count": 319111,
-      "duration_minutes": 2,
-      "url": "https://www.youtube.com/watch?v=3Zat8CbqKqw"
-    },
-    {
-      "video_id": "eDYEtCdAZlA",
-      "title": "What the Hell Is Anthropic Doing?",
+      "video_id": "X0w_iz7OM_o",
+      "title": "What Anthropic Hid Inside Claude Desktop",
       "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
       "channel_title": "Matthew Berman",
       "source_type": "AI-focused channel",
-      "published_at": "2026-12-22T19:24:21Z",
-      "view_count": 309920,
-      "duration_minutes": 24,
-      "url": "https://www.youtube.com/watch?v=eDYEtCdAZlA"
+      "published_at": "2026-12-29T16:13:51Z",
+      "view_count": 269758,
+      "duration_minutes": 19,
+      "url": "https://www.youtube.com/watch?v=X0w_iz7OM_o"
+    },
+    {
+      "video_id": "0R96QvzoPfI",
+      "title": "Get the most out of GPT-6.3 Astra",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_title": "OpenAI",
+      "source_type": "AI-focused channel",
+      "published_at": "2026-12-24T17:00:02Z",
+      "view_count": 267308,
+      "duration_minutes": 4,
+      "url": "https://www.youtube.com/watch?v=0R96QvzoPfI"
     },
     {
       "video_id": "vndWIXZtD1A",
@@ -414,7 +403,7 @@
       "channel_title": "Theo - t3․gg",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-24T16:46:30Z",
-      "view_count": 255966,
+      "view_count": 259101,
       "duration_minutes": 39,
       "url": "https://www.youtube.com/watch?v=vndWIXZtD1A"
     },
@@ -425,20 +414,9 @@
       "channel_title": "CNBC Television",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-24T17:11:34Z",
-      "view_count": 225546,
+      "view_count": 234354,
       "duration_minutes": 5,
       "url": "https://www.youtube.com/watch?v=aKJ9QLnPGsU"
-    },
-    {
-      "video_id": "khfXTLDG_go",
-      "title": "Model 7 Is About To Change 2027",
-      "channel_id": "UCbY9xX3_jW5c2fjlZVBI4cg",
-      "channel_title": "TheAIGRID",
-      "source_type": "AI-focused channel",
-      "published_at": "2026-12-26T18:15:24Z",
-      "view_count": 176336,
-      "duration_minutes": 32,
-      "url": "https://www.youtube.com/watch?v=khfXTLDG_go"
     },
     {
       "video_id": "Yw-A3DE1V0w",
@@ -447,20 +425,42 @@
       "channel_title": "IBM Technology",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-28T12:00:23Z",
-      "view_count": 134674,
+      "view_count": 229141,
       "duration_minutes": 20,
       "url": "https://www.youtube.com/watch?v=Yw-A3DE1V0w"
     },
     {
-      "video_id": "DUvM458rSL4",
-      "title": "OpenAI Just Dropped A Million Dollar Math Bombshell",
-      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
-      "channel_title": "Two Minute Papers",
+      "video_id": "khfXTLDG_go",
+      "title": "Model 7 Is About To Change 2027",
+      "channel_id": "UCbY9xX3_jW5c2fjlZVBI4cg",
+      "channel_title": "TheAIGRID",
       "source_type": "AI-focused channel",
-      "published_at": "2026-12-22T17:09:08Z",
-      "view_count": 129104,
-      "duration_minutes": 8,
-      "url": "https://www.youtube.com/watch?v=DUvM458rSL4"
+      "published_at": "2026-12-26T18:15:24Z",
+      "view_count": 179130,
+      "duration_minutes": 32,
+      "url": "https://www.youtube.com/watch?v=khfXTLDG_go"
+    },
+    {
+      "video_id": "yOYZ9heWHWs",
+      "title": "Anthropic just got CAUGHT red handed...",
+      "channel_id": "UCqcbQf6yw5KzRoDDcZ_wBSw",
+      "channel_title": "Wes Roth",
+      "source_type": "AI-focused channel",
+      "published_at": "2026-12-29T10:57:05Z",
+      "view_count": 115809,
+      "duration_minutes": 16,
+      "url": "https://www.youtube.com/watch?v=yOYZ9heWHWs"
+    },
+    {
+      "video_id": "kImOvvzNGw4",
+      "title": "Grok 4.8 HUGE LEAK! Gemini 4 Neon 2, Fable 5.5, MAGI-2 & More! AI NEWS",
+      "channel_id": "UC2WmuBuFq6gL08QYG-JjXKw",
+      "channel_title": "WorldofAI",
+      "source_type": "AI-focused channel",
+      "published_at": "2026-12-29T07:12:10Z",
+      "view_count": 62242,
+      "duration_minutes": 43,
+      "url": "https://www.youtube.com/watch?v=kImOvvzNGw4"
     }
   ]
 }

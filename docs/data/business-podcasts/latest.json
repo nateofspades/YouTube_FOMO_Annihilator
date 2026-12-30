@@ -1,7 +1,7 @@
 {
   "slug": "business-podcasts",
   "title": "Business podcasts",
-  "generated_at": "2026-12-29T16:50:12.003923Z",
+  "generated_at": "2026-12-30T16:39:26.530433Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -18,7 +18,7 @@
       "handle": "@MyFirstMillionPod",
       "source_type": "Business podcast",
       "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
-      "recent_video_count": 5
+      "recent_video_count": 6
     },
     {
       "name": "Acquired",
@@ -32,7 +32,7 @@
       "handle": "@allin",
       "source_type": "Business podcast",
       "channel_id": "UCESLZhusAkFfsNsApnjF_Cg",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "Guy Raz / How I Built This",
@@ -88,14 +88,14 @@
       "handle": "@20VC",
       "source_type": "Business podcast",
       "channel_id": "UCf0PBRjhf0rF8fWBIxTuoWA",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "a16z",
       "handle": "@a16z",
       "source_type": "Business podcast",
       "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "recent_video_count": 3
+      "recent_video_count": 1
     },
     {
       "name": "The Prof G Pod – Scott Galloway",
@@ -116,7 +116,7 @@
       "handle": "@timferriss",
       "source_type": "Business podcast",
       "channel_id": "UCznv7Vf9nBdJYvBagFdAHWw",
-      "recent_video_count": 6
+      "recent_video_count": 7
     },
     {
       "name": "Young and Profiting",
@@ -158,21 +158,21 @@
       "handle": "UCGX7nGXpz-CmO_Arg-cgJ7A",
       "source_type": "Business podcast",
       "channel_id": "UCGX7nGXpz-CmO_Arg-cgJ7A",
-      "recent_video_count": 32
+      "recent_video_count": 30
     },
     {
       "name": "The Jordan Harbinger Show",
       "handle": "UCGLcx_fFZ3GlLXO5anHSm9w",
       "source_type": "Business podcast",
       "channel_id": "UCGLcx_fFZ3GlLXO5anHSm9w",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "The Iced Coffee Hour",
       "handle": "UCMSYZVlQmyG8_2MkIKzg0kw",
       "source_type": "Business podcast",
       "channel_id": "UCMSYZVlQmyG8_2MkIKzg0kw",
-      "recent_video_count": 9
+      "recent_video_count": 10
     },
     {
       "name": "The Money Mondays",
@@ -193,14 +193,14 @@
       "handle": "UCncFI0XEvTu7k4er6BgVN9g",
       "source_type": "Business podcast",
       "channel_id": "UCncFI0XEvTu7k4er6BgVN9g",
-      "recent_video_count": 22
+      "recent_video_count": 21
     },
     {
       "name": "Smart Passive Income",
       "handle": "UCcVgQ0ziCT3cIYSfs6uaHQg",
       "source_type": "Business podcast",
       "channel_id": "UCcVgQ0ziCT3cIYSfs6uaHQg",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "Entrepreneurs on Fire",
@@ -221,21 +221,21 @@
       "handle": "UCly3md3CbnTFJP83lVUEcjw",
       "source_type": "Business podcast",
       "channel_id": "UCly3md3CbnTFJP83lVUEcjw",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "Marketing Against the Grain",
       "handle": "UCGtXqPiNV8YC0GMUzY-EUFg",
       "source_type": "Business podcast",
       "channel_id": "UCGtXqPiNV8YC0GMUzY-EUFg",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Marketing School",
       "handle": "UCTJmkA2-u7Kyblm5_P6tKdA",
       "source_type": "Business podcast",
       "channel_id": "UCTJmkA2-u7Kyblm5_P6tKdA",
-      "recent_video_count": 11
+      "recent_video_count": 13
     },
     {
       "name": "The Colin and Samir Show",
@@ -256,7 +256,7 @@
       "playlist_id": "PLMG5w22POeeykqONbfGi00m4AqxhnzmWc",
       "source_type": "Business podcast",
       "channel_id": "UCKsP3v2JeT2hWI_HzkxWiMA",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "Impact Theory",
@@ -284,7 +284,7 @@
       "playlist_id": "PLZgCX3KJ3XGCNSt9ynclginAZzAvgmzk3",
       "source_type": "Business podcast",
       "channel_id": "UCBRpqrzuuqE8TZcWw75JSdw",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Masters in Business",
@@ -340,7 +340,7 @@
       "playlist_id": "PLj561ehA3vjbTzFM3ToFMzjgk2eStZF4X",
       "source_type": "Business podcast",
       "channel_id": "UCzOAAJUiSO2uyu1xyxw__2Q",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "HBR IdeaCast",
@@ -350,7 +350,7 @@
       "recent_video_count": 0
     }
   ],
-  "candidate_count": 186,
+  "candidate_count": 185,
   "results": [
     {
       "video_id": "cZsGxbTu6cg",
@@ -359,7 +359,7 @@
       "channel_title": "The Diary Of A CEO",
       "source_type": "Business podcast",
       "published_at": "2026-12-24T08:00:32Z",
-      "view_count": 1963474,
+      "view_count": 2127459,
       "duration_minutes": 124,
       "url": "https://www.youtube.com/watch?v=cZsGxbTu6cg"
     },
@@ -370,7 +370,7 @@
       "channel_title": "The Iced Coffee Hour",
       "source_type": "Business podcast",
       "published_at": "2026-12-27T17:00:35Z",
-      "view_count": 520507,
+      "view_count": 658151,
       "duration_minutes": 146,
       "url": "https://www.youtube.com/watch?v=B0_Z93_7IfI"
     },
@@ -381,7 +381,7 @@
       "channel_title": "PBD Podcast",
       "source_type": "Business podcast",
       "published_at": "2026-12-28T16:47:51Z",
-      "view_count": 439404,
+      "view_count": 495429,
       "duration_minutes": 138,
       "url": "https://www.youtube.com/watch?v=eIWMSIQhe9M"
     },
@@ -392,7 +392,7 @@
       "channel_title": "All-In Podcast",
       "source_type": "Business podcast",
       "published_at": "2026-12-23T18:32:08Z",
-      "view_count": 406942,
+      "view_count": 446033,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=Pji93EeJz1Y"
     },
@@ -403,20 +403,9 @@
       "channel_title": "The Prof G Pod – Scott Galloway",
       "source_type": "Business podcast",
       "published_at": "2026-12-23T22:00:21Z",
-      "view_count": 337574,
+      "view_count": 339192,
       "duration_minutes": 12,
       "url": "https://www.youtube.com/watch?v=k3oMxiOo3v8"
-    },
-    {
-      "video_id": "Y3W1Es5xiMo",
-      "title": "Claude 3D Builds Will Create 1,000 Millionaires",
-      "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
-      "channel_title": "Greg Isenberg",
-      "source_type": "Business podcast",
-      "published_at": "2026-12-27T15:00:05Z",
-      "view_count": 144110,
-      "duration_minutes": 23,
-      "url": "https://www.youtube.com/watch?v=Y3W1Es5xiMo"
     },
     {
       "video_id": "l83bY2n9a1w",
@@ -425,20 +414,31 @@
       "channel_title": "My First Million",
       "source_type": "Business podcast",
       "published_at": "2026-12-28T22:00:35Z",
-      "view_count": 119698,
+      "view_count": 183398,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=l83bY2n9a1w"
     },
     {
-      "video_id": "kY4R3038RA0",
-      "title": "Dating Psychologist: One of the sneakiest red flags during a date",
-      "channel_id": "UCGLcx_fFZ3GlLXO5anHSm9w",
-      "channel_title": "The Jordan Harbinger Show",
+      "video_id": "Y3W1Es5xiMo",
+      "title": "Claude 3D Builds Will Create 1,000 Millionaires",
+      "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
+      "channel_title": "Greg Isenberg",
       "source_type": "Business podcast",
-      "published_at": "2026-12-26T17:00:38Z",
-      "view_count": 58474,
-      "duration_minutes": 16,
-      "url": "https://www.youtube.com/watch?v=kY4R3038RA0"
+      "published_at": "2026-12-27T15:00:05Z",
+      "view_count": 176118,
+      "duration_minutes": 23,
+      "url": "https://www.youtube.com/watch?v=Y3W1Es5xiMo"
+    },
+    {
+      "video_id": "MKUHTc9bWTQ",
+      "title": "Kara & Scott's 2027 Predictions: AI, Trump, Markets and… President Scaramucci?",
+      "channel_id": "UCBHGZpDF2fsqPIPi0pNyuTg",
+      "channel_title": "Pivot with Kara Swisher and Scott Galloway",
+      "source_type": "Business podcast",
+      "published_at": "2026-12-29T14:00:27Z",
+      "view_count": 161988,
+      "duration_minutes": 45,
+      "url": "https://www.youtube.com/watch?v=MKUHTc9bWTQ"
     },
     {
       "video_id": "EmvwvaCjDjk",
@@ -447,20 +447,20 @@
       "channel_title": "Lewis Howes",
       "source_type": "Business podcast",
       "published_at": "2026-12-28T14:30:39Z",
-      "view_count": 55472,
+      "view_count": 98961,
       "duration_minutes": 79,
       "url": "https://www.youtube.com/watch?v=EmvwvaCjDjk"
     },
     {
-      "video_id": "oFY4jggcrD0",
-      "title": "How Pablo Torre Transformed Sports Media | Odd Lots",
-      "channel_id": "UChF5O40UBqAc82I7-i5ig6A",
-      "channel_title": "Bloomberg Podcasts",
+      "video_id": "kY4R3038RA0",
+      "title": "Dating Psychologist: One of the sneakiest red flags during a date",
+      "channel_id": "UCGLcx_fFZ3GlLXO5anHSm9w",
+      "channel_title": "The Jordan Harbinger Show",
       "source_type": "Business podcast",
-      "published_at": "2026-12-24T09:06:40Z",
-      "view_count": 36905,
-      "duration_minutes": 29,
-      "url": "https://www.youtube.com/watch?v=oFY4jggcrD0"
+      "published_at": "2026-12-26T17:00:38Z",
+      "view_count": 72274,
+      "duration_minutes": 16,
+      "url": "https://www.youtube.com/watch?v=kY4R3038RA0"
     }
   ]
 }
