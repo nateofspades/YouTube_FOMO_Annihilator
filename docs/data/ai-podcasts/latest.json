@@ -1,7 +1,7 @@
 {
   "slug": "ai-podcasts",
   "title": "AI podcasts",
-  "generated_at": "2026-12-30T16:39:26.530433Z",
+  "generated_at": "2026-12-31T16:49:50.260933Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,7 +11,7 @@
       "handle": "UCJIfeSCssxSC_Dhc5s7woww",
       "source_type": "AI podcast",
       "channel_id": "UCJIfeSCssxSC_Dhc5s7woww",
-      "recent_video_count": 15
+      "recent_video_count": 11
     },
     {
       "name": "Dwarkesh Patel",
@@ -25,14 +25,14 @@
       "handle": "UCxBcwypKK-W3GHd_RZ9FZrQ",
       "source_type": "AI podcast",
       "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "Cognitive Revolution",
       "handle": "UCjNRVMBVI30Sak_p6HRWhIA",
       "source_type": "AI podcast",
       "channel_id": "UCjNRVMBVI30Sak_p6HRWhIA",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "No Priors",
@@ -67,7 +67,7 @@
       "handle": "UCdHpbfqjELZmhqY3k0ELGcQ",
       "source_type": "AI podcast",
       "channel_id": "UCdHpbfqjELZmhqY3k0ELGcQ",
-      "recent_video_count": 7
+      "recent_video_count": 6
     },
     {
       "name": "The Gradient",
@@ -102,7 +102,7 @@
       "handle": "UCKelCK4ZaO6HeEI1KQjqzWA",
       "source_type": "AI podcast",
       "channel_id": "UCKelCK4ZaO6HeEI1KQjqzWA",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "Hard Fork",
@@ -116,7 +116,7 @@
       "handle": "UCMLtBahI5DMrt0NPvDSoIRQ",
       "source_type": "AI podcast",
       "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-      "recent_video_count": 13
+      "recent_video_count": 16
     },
     {
       "name": "Eye on AI",
@@ -144,7 +144,7 @@
       "handle": "UCG6qpjVnBTTT8wLGBygANOQ",
       "source_type": "AI podcast",
       "channel_id": "UCG6qpjVnBTTT8wLGBygANOQ",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "Interconnects",
@@ -165,7 +165,7 @@
       "handle": "UCaKiCexVhZ459j9sZ2e7XdQ",
       "source_type": "AI podcast",
       "channel_id": "UCaKiCexVhZ459j9sZ2e7XdQ",
-      "recent_video_count": 6
+      "recent_video_count": 8
     },
     {
       "name": "Data Skeptic",
@@ -186,7 +186,7 @@
       "handle": "UCRYY7IEbkHLH_ScJCu9eWDQ",
       "source_type": "AI podcast",
       "channel_id": "UCRYY7IEbkHLH_ScJCu9eWDQ",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "Software Engineering Daily",
@@ -207,7 +207,7 @@
       "handle": "UCKPSmMfDsXTKrCZApukcJ7A",
       "source_type": "AI podcast",
       "channel_id": "UCKPSmMfDsXTKrCZApukcJ7A",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "ChinaTalk",
@@ -235,7 +235,7 @@
       "handle": "UCYRwJnCWfBqFHEHrgc18FFw",
       "source_type": "AI podcast",
       "channel_id": "UCYRwJnCWfBqFHEHrgc18FFw",
-      "recent_video_count": 10
+      "recent_video_count": 7
     },
     {
       "name": "The Vergecast",
@@ -256,7 +256,7 @@
       "handle": "UCXi7Hg2nSB40ujzM2CMtF-Q",
       "source_type": "AI podcast",
       "channel_id": "UCXi7Hg2nSB40ujzM2CMtF-Q",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "Gradient Dissent",
@@ -340,22 +340,11 @@
       "playlist_id": "PL-BRtcBm4Yj4aKn72p4PjyqHh0ZQFdI1A",
       "source_type": "AI podcast",
       "channel_id": "UCafjal1QYJ3rb0Y9xZk1Ezg",
-      "recent_video_count": 1
+      "recent_video_count": 0
     }
   ],
-  "candidate_count": 115,
+  "candidate_count": 114,
   "results": [
-    {
-      "video_id": "i69vOaulJDc",
-      "title": "Anthropic vs OpenAI vs Google: Who will win? - Anthropic team on competitors | Lex Fridman",
-      "channel_id": "UCJIfeSCssxSC_Dhc5s7woww",
-      "channel_title": "Lex Clips",
-      "source_type": "AI podcast",
-      "published_at": "2026-12-23T21:00:12Z",
-      "view_count": 268552,
-      "duration_minutes": 18,
-      "url": "https://www.youtube.com/watch?v=i69vOaulJDc"
-    },
     {
       "video_id": "qOfnhYx45o0",
       "title": "The Kitten Experiment That Explains What AI Is Missing - Sergey Levine",
@@ -363,20 +352,20 @@
       "channel_title": "Dwarkesh Patel",
       "source_type": "AI podcast",
       "published_at": "2026-12-26T18:45:34Z",
-      "view_count": 186817,
+      "view_count": 212346,
       "duration_minutes": 2,
       "url": "https://www.youtube.com/watch?v=qOfnhYx45o0"
     },
     {
-      "video_id": "6JWQHpYqIsc",
-      "title": "What 7 AI Whistleblowers Just Told a Court",
-      "channel_id": "UCafjal1QYJ3rb0Y9xZk1Ezg",
-      "channel_title": "80,000 Hours",
+      "video_id": "8Kr3vTXwLxQ",
+      "title": "Best programming language for AI - Claude Code creator explains | Anthropic Engineering Team",
+      "channel_id": "UCJIfeSCssxSC_Dhc5s7woww",
+      "channel_title": "Lex Clips",
       "source_type": "AI podcast",
-      "published_at": "2026-12-23T17:22:18Z",
-      "view_count": 68414,
-      "duration_minutes": 19,
-      "url": "https://www.youtube.com/watch?v=6JWQHpYqIsc"
+      "published_at": "2026-12-24T21:00:10Z",
+      "view_count": 170169,
+      "duration_minutes": 7,
+      "url": "https://www.youtube.com/watch?v=8Kr3vTXwLxQ"
     },
     {
       "video_id": "gNyceR67wOg",
@@ -385,7 +374,7 @@
       "channel_title": "Machine Learning Street Talk",
       "source_type": "AI podcast",
       "published_at": "2026-12-24T17:45:02Z",
-      "view_count": 31892,
+      "view_count": 32420,
       "duration_minutes": 80,
       "url": "https://www.youtube.com/watch?v=gNyceR67wOg"
     },
@@ -396,7 +385,7 @@
       "channel_title": "AI Agents Podcast",
       "source_type": "AI podcast",
       "published_at": "2026-12-29T14:39:13Z",
-      "view_count": 20773,
+      "view_count": 20709,
       "duration_minutes": 43,
       "url": "https://www.youtube.com/watch?v=-1Ahyu2Fe-w"
     },
@@ -407,20 +396,9 @@
       "channel_title": "Latent Space",
       "source_type": "AI podcast",
       "published_at": "2026-12-26T23:22:00Z",
-      "view_count": 10546,
+      "view_count": 14284,
       "duration_minutes": 92,
       "url": "https://www.youtube.com/watch?v=ftEec0Ein6E"
-    },
-    {
-      "video_id": "mTc2cOyHZ-8",
-      "title": "How Anthropic tanked its own reputation",
-      "channel_id": "UCYRwJnCWfBqFHEHrgc18FFw",
-      "channel_title": "Decoder with Nilay Patel",
-      "source_type": "AI podcast",
-      "published_at": "2026-12-24T15:00:02Z",
-      "view_count": 8758,
-      "duration_minutes": 1,
-      "url": "https://www.youtube.com/watch?v=mTc2cOyHZ-8"
     },
     {
       "video_id": "1UDYWmmcplE",
@@ -429,20 +407,9 @@
       "channel_title": "The AI Daily Brief: Artificial Intelligence News",
       "source_type": "AI podcast",
       "published_at": "2026-12-28T13:13:25Z",
-      "view_count": 7506,
+      "view_count": 7846,
       "duration_minutes": 33,
       "url": "https://www.youtube.com/watch?v=1UDYWmmcplE"
-    },
-    {
-      "video_id": "T4v1HNh3sy8",
-      "title": "CPU crunch - Anthropic is even feeling it",
-      "channel_id": "UCPbwhExawYrn9xxI21TFfyw",
-      "channel_title": "The Pragmatic Engineer",
-      "source_type": "AI podcast",
-      "published_at": "2026-12-26T18:00:17Z",
-      "view_count": 6442,
-      "duration_minutes": 1,
-      "url": "https://www.youtube.com/watch?v=T4v1HNh3sy8"
     },
     {
       "video_id": "8-PWQD1OAfk",
@@ -451,9 +418,42 @@
       "channel_title": "How I AI",
       "source_type": "AI podcast",
       "published_at": "2026-12-28T13:00:08Z",
-      "view_count": 5778,
+      "view_count": 6869,
       "duration_minutes": 27,
       "url": "https://www.youtube.com/watch?v=8-PWQD1OAfk"
+    },
+    {
+      "video_id": "T4v1HNh3sy8",
+      "title": "CPU crunch - Anthropic is even feeling it",
+      "channel_id": "UCPbwhExawYrn9xxI21TFfyw",
+      "channel_title": "The Pragmatic Engineer",
+      "source_type": "AI podcast",
+      "published_at": "2026-12-26T18:00:17Z",
+      "view_count": 6655,
+      "duration_minutes": 1,
+      "url": "https://www.youtube.com/watch?v=T4v1HNh3sy8"
+    },
+    {
+      "video_id": "7aYIkGpboY8",
+      "title": "AI does not have a marketing problem",
+      "channel_id": "UCYRwJnCWfBqFHEHrgc18FFw",
+      "channel_title": "Decoder with Nilay Patel",
+      "source_type": "AI podcast",
+      "published_at": "2026-12-28T15:00:18Z",
+      "view_count": 2568,
+      "duration_minutes": 1,
+      "url": "https://www.youtube.com/watch?v=7aYIkGpboY8"
+    },
+    {
+      "video_id": "bUArt8uaG34",
+      "title": "Will AI start building itself in 2027?",
+      "channel_id": "UCgx8lqX3QsHgH0bQq7-EHVg",
+      "channel_title": "Machine Gods",
+      "source_type": "AI podcast",
+      "published_at": "2026-12-29T00:00:35Z",
+      "view_count": 1596,
+      "duration_minutes": 1,
+      "url": "https://www.youtube.com/watch?v=bUArt8uaG34"
     }
   ]
 }

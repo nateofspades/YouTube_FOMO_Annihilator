@@ -1,7 +1,7 @@
 {
   "slug": "software-developer-tools",
   "title": "Software and developer tools",
-  "generated_at": "2026-12-30T16:39:26.530433Z",
+  "generated_at": "2026-12-31T16:49:50.260933Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,14 +11,14 @@
       "handle": "@GitHub",
       "source_type": "Official company",
       "channel_id": "UC7c3Kb6jYCRj4JOHHZTxKsQ",
-      "recent_video_count": 9
+      "recent_video_count": 10
     },
     {
       "name": "Google for Developers",
       "handle": "@GoogleDevelopers",
       "source_type": "Official company",
       "channel_id": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Microsoft Developer",
@@ -32,14 +32,14 @@
       "handle": "@awsdevelopers",
       "source_type": "Official company",
       "channel_id": "UCT-nPlVzJI-ccQXlxjSvJmw",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "Google Cloud Tech",
       "handle": "@googlecloudtech",
       "source_type": "Official company",
       "channel_id": "UCJS9pqu9BzkAMNTmzNMNhvg",
-      "recent_video_count": 6
+      "recent_video_count": 4
     },
     {
       "name": "Cloudflare",
@@ -95,14 +95,14 @@
       "handle": "@TraversyMedia",
       "source_type": "Independent creator",
       "channel_id": "UC29ju8bIPH5as8OGnQzwJyA",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Web Dev Simplified",
       "handle": "@WebDevSimplified",
       "source_type": "Independent creator",
       "channel_id": "UCFbNIlppjAuEX4znoulh0Cw",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Theo",
@@ -174,7 +174,7 @@
       "handle": "UCJZv4d5rbIKd4QHMPkcABCw",
       "source_type": "Additional curated source",
       "channel_id": "UCJZv4d5rbIKd4QHMPkcABCw",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "The Coding Train",
@@ -202,7 +202,7 @@
       "handle": "UC2KfmYEM4KCuA1ZurravgYw",
       "source_type": "Additional curated source",
       "channel_id": "UC2KfmYEM4KCuA1ZurravgYw",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "CodeAesthetic",
@@ -251,7 +251,7 @@
       "handle": "UC80PWRj_ZU8Zu0HSMNVwKWw",
       "source_type": "Additional curated source",
       "channel_id": "UC80PWRj_ZU8Zu0HSMNVwKWw",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "JavaScript Mastery",
@@ -356,10 +356,10 @@
       "handle": "UCNTVzV1InxHV-YR0fSajqPQ",
       "source_type": "Additional curated source",
       "channel_id": "UCNTVzV1InxHV-YR0fSajqPQ",
-      "recent_video_count": 3
+      "recent_video_count": 2
     }
   ],
-  "candidate_count": 70,
+  "candidate_count": 65,
   "results": [
     {
       "video_id": "pEJN-hEpYBM",
@@ -368,20 +368,9 @@
       "channel_title": "NeetCode",
       "source_type": "Additional curated source",
       "published_at": "2026-12-30T06:48:41Z",
-      "view_count": 150056,
+      "view_count": 299709,
       "duration_minutes": 10,
       "url": "https://www.youtube.com/watch?v=pEJN-hEpYBM"
-    },
-    {
-      "video_id": "2wvRG12xP1c",
-      "title": "Hardware hacking with Gemini Neon in Google Antigravity",
-      "channel_id": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
-      "channel_title": "Google for Developers",
-      "source_type": "Official company",
-      "published_at": "2026-12-23T20:00:01Z",
-      "view_count": 150018,
-      "duration_minutes": 5,
-      "url": "https://www.youtube.com/watch?v=2wvRG12xP1c"
     },
     {
       "video_id": "yK7MFJaP8CU",
@@ -390,20 +379,9 @@
       "channel_title": "KodeKloud",
       "source_type": "Additional curated source",
       "published_at": "2026-12-25T15:07:19Z",
-      "view_count": 91482,
+      "view_count": 93657,
       "duration_minutes": 3,
       "url": "https://www.youtube.com/watch?v=yK7MFJaP8CU"
-    },
-    {
-      "video_id": "83OJBMyteWk",
-      "title": "Your App Is Less Secure Than You Think",
-      "channel_id": "UCFbNIlppjAuEX4znoulh0Cw",
-      "channel_title": "Web Dev Simplified",
-      "source_type": "Independent creator",
-      "published_at": "2026-12-23T17:06:41Z",
-      "view_count": 68526,
-      "duration_minutes": 31,
-      "url": "https://www.youtube.com/watch?v=83OJBMyteWk"
     },
     {
       "video_id": "2JahoOOwHrQ",
@@ -412,7 +390,7 @@
       "channel_title": "ArjanCodes",
       "source_type": "Additional curated source",
       "published_at": "2026-12-25T16:00:12Z",
-      "view_count": 59774,
+      "view_count": 61150,
       "duration_minutes": 11,
       "url": "https://www.youtube.com/watch?v=2JahoOOwHrQ"
     },
@@ -423,7 +401,7 @@
       "channel_title": "JS Mastery",
       "source_type": "Additional curated source",
       "published_at": "2026-12-29T14:50:13Z",
-      "view_count": 44208,
+      "view_count": 53792,
       "duration_minutes": 168,
       "url": "https://www.youtube.com/watch?v=kfDtf3JMy7Y"
     },
@@ -434,20 +412,9 @@
       "channel_title": "Gaurav Sen",
       "source_type": "Additional curated source",
       "published_at": "2026-12-25T13:57:20Z",
-      "view_count": 44189,
+      "view_count": 46165,
       "duration_minutes": 13,
       "url": "https://www.youtube.com/watch?v=vpNgcDZee4c"
-    },
-    {
-      "video_id": "BB97hQ1RvMQ",
-      "title": "Subagents, Boost, Workflows, Swarm, or Teamwork? Antigravity multi-agent guide",
-      "channel_id": "UCJS9pqu9BzkAMNTmzNMNhvg",
-      "channel_title": "Google Cloud Tech",
-      "source_type": "Official company",
-      "published_at": "2026-12-26T17:00:12Z",
-      "view_count": 43720,
-      "duration_minutes": 4,
-      "url": "https://www.youtube.com/watch?v=BB97hQ1RvMQ"
     },
     {
       "video_id": "3ENWTiXvEiI",
@@ -456,20 +423,53 @@
       "channel_title": "Computerphile",
       "source_type": "Additional curated source",
       "published_at": "2026-12-29T14:00:18Z",
-      "view_count": 38178,
+      "view_count": 45416,
       "duration_minutes": 11,
       "url": "https://www.youtube.com/watch?v=3ENWTiXvEiI"
     },
     {
-      "video_id": "ciaK4u1QF8o",
-      "title": "How The Web Works & Why It's Important When Building With AI",
-      "channel_id": "UC29ju8bIPH5as8OGnQzwJyA",
-      "channel_title": "Traversy Media",
+      "video_id": "BB97hQ1RvMQ",
+      "title": "Subagents, Boost, Workflows, Swarm, or Teamwork? Antigravity multi-agent guide",
+      "channel_id": "UCJS9pqu9BzkAMNTmzNMNhvg",
+      "channel_title": "Google Cloud Tech",
+      "source_type": "Official company",
+      "published_at": "2026-12-26T17:00:12Z",
+      "view_count": 44874,
+      "duration_minutes": 4,
+      "url": "https://www.youtube.com/watch?v=BB97hQ1RvMQ"
+    },
+    {
+      "video_id": "Dp312BCUUTk",
+      "title": "If You're a Software Engineer Watch This Before 2027",
+      "channel_id": "UC2KfmYEM4KCuA1ZurravgYw",
+      "channel_title": "Amigoscode",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-29T17:27:15Z",
+      "view_count": 27225,
+      "duration_minutes": 10,
+      "url": "https://www.youtube.com/watch?v=Dp312BCUUTk"
+    },
+    {
+      "video_id": "BNmd3Idxx24",
+      "title": "OAuth 2 Explained in 6 Minutes (with AI Agents)",
+      "channel_id": "UCZgt6AzoyjslHTC9dz0UoTw",
+      "channel_title": "ByteByteGo",
       "source_type": "Independent creator",
-      "published_at": "2026-12-23T17:23:23Z",
-      "view_count": 36770,
-      "duration_minutes": 16,
-      "url": "https://www.youtube.com/watch?v=ciaK4u1QF8o"
+      "published_at": "2026-12-30T16:00:16Z",
+      "view_count": 26013,
+      "duration_minutes": 7,
+      "url": "https://www.youtube.com/watch?v=BNmd3Idxx24"
+    },
+    {
+      "video_id": "TJsqFBw_cB4",
+      "title": "I Replaced Excalidraw+ With Self-Hosted ExcaliDash!",
+      "channel_id": "UCZNhwA1B5YqiY1nLzmM0ZRg",
+      "channel_title": "Christian Lempa",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-30T15:00:25Z",
+      "view_count": 23901,
+      "duration_minutes": 14,
+      "url": "https://www.youtube.com/watch?v=TJsqFBw_cB4"
     }
   ]
 }

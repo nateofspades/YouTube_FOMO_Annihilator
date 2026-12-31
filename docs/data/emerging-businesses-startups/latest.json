@@ -1,7 +1,7 @@
 {
   "slug": "emerging-businesses-startups",
   "title": "Emerging businesses and startups",
-  "generated_at": "2026-12-30T16:39:26.530433Z",
+  "generated_at": "2026-12-31T16:49:50.260933Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -67,7 +67,7 @@
       "handle": "@mastersofscale_",
       "source_type": "Editorial/media",
       "channel_id": "UCiemDAS1bXMBTx3jIIOukFg",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "My First Million",
@@ -144,14 +144,14 @@
       "handle": "@DavidSenra",
       "source_type": "Independent creator",
       "channel_id": "UCy2FPslt0LLPsIV0iukvHpQ",
-      "recent_video_count": 12
+      "recent_video_count": 11
     },
     {
       "name": "Starter Story",
       "handle": "UChhw6DlKKTQ9mYSpTfXUYqA",
       "source_type": "Additional curated source",
       "channel_id": "UChhw6DlKKTQ9mYSpTfXUYqA",
-      "recent_video_count": 7
+      "recent_video_count": 8
     },
     {
       "name": "Greg Isenberg",
@@ -179,7 +179,7 @@
       "handle": "UChpWgrkJY_i7F6wwI_TOnrg",
       "source_type": "Additional curated source",
       "channel_id": "UChpWgrkJY_i7F6wwI_TOnrg",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "Entrepreneur",
@@ -200,7 +200,7 @@
       "handle": "UCrM7B7SL_g1edFOnmj-SDKg",
       "source_type": "Additional curated source",
       "channel_id": "UCrM7B7SL_g1edFOnmj-SDKg",
-      "recent_video_count": 10
+      "recent_video_count": 3
     },
     {
       "name": "PitchBook",
@@ -305,7 +305,7 @@
       "handle": "UCJ4E393uI8mWRlSqgoeUKKw",
       "source_type": "Additional curated source",
       "channel_id": "UCJ4E393uI8mWRlSqgoeUKKw",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "Rob Walling",
@@ -326,7 +326,7 @@
       "handle": "UC12JO2IPlEViR-o6SLXKx1A",
       "source_type": "Additional curated source",
       "channel_id": "UC12JO2IPlEViR-o6SLXKx1A",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Arvid Kahl",
@@ -340,29 +340,18 @@
       "handle": "UCA-mWX9CvCTVFWRMb9bKc9w",
       "source_type": "Additional curated source",
       "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
-      "recent_video_count": 16
+      "recent_video_count": 15
     },
     {
       "name": "Codie Sanchez",
       "handle": "UC5fI3kxC-ewZ6ZXEYgznM7g",
       "source_type": "Additional curated source",
       "channel_id": "UC5fI3kxC-ewZ6ZXEYgznM7g",
-      "recent_video_count": 6
+      "recent_video_count": 5
     }
   ],
-  "candidate_count": 120,
+  "candidate_count": 111,
   "results": [
-    {
-      "video_id": "WvUO9rmTiw8",
-      "title": "I Built an App That Makes $20K PER DAY",
-      "channel_id": "UChhw6DlKKTQ9mYSpTfXUYqA",
-      "channel_title": "Starter Story",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-23T18:00:28Z",
-      "view_count": 250996,
-      "duration_minutes": 14,
-      "url": "https://www.youtube.com/watch?v=WvUO9rmTiw8"
-    },
     {
       "video_id": "l83bY2n9a1w",
       "title": "The Only Person Elon Musk Says \"Yes, Sir\" To",
@@ -370,20 +359,9 @@
       "channel_title": "My First Million",
       "source_type": "Independent creator",
       "published_at": "2026-12-28T22:00:35Z",
-      "view_count": 183398,
+      "view_count": 221002,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=l83bY2n9a1w"
-    },
-    {
-      "video_id": "Y3W1Es5xiMo",
-      "title": "Claude 3D Builds Will Create 1,000 Millionaires",
-      "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
-      "channel_title": "Greg Isenberg",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-27T15:00:05Z",
-      "view_count": 176118,
-      "duration_minutes": 23,
-      "url": "https://www.youtube.com/watch?v=Y3W1Es5xiMo"
     },
     {
       "video_id": "yakjSDMyZ-w",
@@ -392,9 +370,20 @@
       "channel_title": "Slidebean",
       "source_type": "Official company",
       "published_at": "2026-12-30T06:05:31Z",
-      "view_count": 75044,
+      "view_count": 206719,
       "duration_minutes": 31,
       "url": "https://www.youtube.com/watch?v=yakjSDMyZ-w"
+    },
+    {
+      "video_id": "Y3W1Es5xiMo",
+      "title": "Claude 3D Builds Will Create 1,000 Millionaires",
+      "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
+      "channel_title": "Greg Isenberg",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-27T15:00:05Z",
+      "view_count": 194936,
+      "duration_minutes": 23,
+      "url": "https://www.youtube.com/watch?v=Y3W1Es5xiMo"
     },
     {
       "video_id": "SqWNNX5L-mA",
@@ -403,9 +392,20 @@
       "channel_title": "David Senra",
       "source_type": "Independent creator",
       "published_at": "2026-12-27T13:00:17Z",
-      "view_count": 58702,
+      "view_count": 61926,
       "duration_minutes": 69,
       "url": "https://www.youtube.com/watch?v=SqWNNX5L-mA"
+    },
+    {
+      "video_id": "62rs5mQlPoM",
+      "title": "I Started This Business In College. It's About To Hit $5M ARR",
+      "channel_id": "UChhw6DlKKTQ9mYSpTfXUYqA",
+      "channel_title": "Starter Story",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-27T18:00:09Z",
+      "view_count": 41775,
+      "duration_minutes": 18,
+      "url": "https://www.youtube.com/watch?v=62rs5mQlPoM"
     },
     {
       "video_id": "1efPlb3ayrQ",
@@ -414,7 +414,7 @@
       "channel_title": "Codie Sanchez",
       "source_type": "Additional curated source",
       "published_at": "2026-12-28T02:59:36Z",
-      "view_count": 35572,
+      "view_count": 36916,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=1efPlb3ayrQ"
     },
@@ -425,31 +425,9 @@
       "channel_title": "20VC with Harry Stebbings",
       "source_type": "Venture capital",
       "published_at": "2026-12-28T15:00:02Z",
-      "view_count": 18465,
+      "view_count": 20666,
       "duration_minutes": 51,
       "url": "https://www.youtube.com/watch?v=rv0w5sCEPkI"
-    },
-    {
-      "video_id": "CEfWpZOM1_w",
-      "title": "I Sold Toothpaste on Etsy as a Side Hustle - Now it’s an 8-Figure Brand",
-      "channel_id": "UChpWgrkJY_i7F6wwI_TOnrg",
-      "channel_title": "Foundr ",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-24T13:00:31Z",
-      "view_count": 16259,
-      "duration_minutes": 54,
-      "url": "https://www.youtube.com/watch?v=CEfWpZOM1_w"
-    },
-    {
-      "video_id": "I0FtrWmzwQg",
-      "title": "3 Founder Journeys From Taipei To Silicon Valley",
-      "channel_id": "UCcefcZRL2oaA_uBNeo5UOWg",
-      "channel_title": "Y Combinator",
-      "source_type": "Accelerator",
-      "published_at": "2026-12-29T15:00:08Z",
-      "view_count": 13504,
-      "duration_minutes": 38,
-      "url": "https://www.youtube.com/watch?v=I0FtrWmzwQg"
     },
     {
       "video_id": "opcy3IlEovo",
@@ -458,9 +436,31 @@
       "channel_title": "Bloomberg Tech",
       "source_type": "Additional curated source",
       "published_at": "2026-12-29T21:34:14Z",
-      "view_count": 13020,
+      "view_count": 16904,
       "duration_minutes": 5,
       "url": "https://www.youtube.com/watch?v=opcy3IlEovo"
+    },
+    {
+      "video_id": "I0FtrWmzwQg",
+      "title": "3 Founder Journeys From Taipei To Silicon Valley",
+      "channel_id": "UCcefcZRL2oaA_uBNeo5UOWg",
+      "channel_title": "Y Combinator",
+      "source_type": "Accelerator",
+      "published_at": "2026-12-29T15:00:08Z",
+      "view_count": 16451,
+      "duration_minutes": 38,
+      "url": "https://www.youtube.com/watch?v=I0FtrWmzwQg"
+    },
+    {
+      "video_id": "FsuogNBZxPk",
+      "title": "Kevin Systrom on starting a company",
+      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channel_title": "a16z",
+      "source_type": "Venture capital",
+      "published_at": "2026-12-28T16:00:24Z",
+      "view_count": 7692,
+      "duration_minutes": 0,
+      "url": "https://www.youtube.com/watch?v=FsuogNBZxPk"
     }
   ]
 }

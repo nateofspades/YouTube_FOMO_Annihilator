@@ -1,7 +1,7 @@
 {
   "slug": "science-future-technology",
   "title": "Science and future technology",
-  "generated_at": "2026-12-30T16:39:26.530433Z",
+  "generated_at": "2026-12-31T16:49:50.260933Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -18,7 +18,7 @@
       "handle": "@veritasium",
       "source_type": "Independent creator",
       "channel_id": "UCHnyfMqiRRG1u-2MsSQLbXA",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "PBS Space Time",
@@ -74,7 +74,7 @@
       "handle": "@NASA",
       "source_type": "Government",
       "channel_id": "UCLA_DiR1FfKNvjuUpBHmylQ",
-      "recent_video_count": 8
+      "recent_video_count": 7
     },
     {
       "name": "European Space Agency",
@@ -167,7 +167,7 @@
       "handle": "UCZYTClx2T1of7BRZ86-8fow",
       "source_type": "Additional curated source",
       "channel_id": "UCZYTClx2T1of7BRZ86-8fow",
-      "recent_video_count": 8
+      "recent_video_count": 7
     },
     {
       "name": "minutephysics",
@@ -272,7 +272,7 @@
       "handle": "UC1yNl2E66ZzKApQdRuTQ4tw",
       "source_type": "Additional curated source",
       "channel_id": "UC1yNl2E66ZzKApQdRuTQ4tw",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "Anton Petrov",
@@ -286,7 +286,7 @@
       "handle": "UCYNbYGl89UUowy8oXkipC-Q",
       "source_type": "Additional curated source",
       "channel_id": "UCYNbYGl89UUowy8oXkipC-Q",
-      "recent_video_count": 5
+      "recent_video_count": 6
     },
     {
       "name": "Astrum",
@@ -321,7 +321,7 @@
       "handle": "UCt5OA3LingpZBeEyPYmputQ",
       "source_type": "Additional curated source",
       "channel_id": "UCt5OA3LingpZBeEyPYmputQ",
-      "recent_video_count": 6
+      "recent_video_count": 7
     },
     {
       "name": "SpaceX",
@@ -335,14 +335,14 @@
       "handle": "UC6uKrU_WqJ1R2HMTY3LIx5Q",
       "source_type": "Additional curated source",
       "channel_id": "UC6uKrU_WqJ1R2HMTY3LIx5Q",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Scott Manley",
       "handle": "UCxzC4EngIsMrPmbm6Nxvb-A",
       "source_type": "Additional curated source",
       "channel_id": "UCxzC4EngIsMrPmbm6Nxvb-A",
-      "recent_video_count": 3
+      "recent_video_count": 1
     },
     {
       "name": "Primal Space",
@@ -359,19 +359,8 @@
       "recent_video_count": 0
     }
   ],
-  "candidate_count": 70,
+  "candidate_count": 69,
   "results": [
-    {
-      "video_id": "DpK7YjT7sKg",
-      "title": "Incredible footage of Starship S43 being caught by the “Mechazilla” chopsticks!",
-      "channel_id": "UC6uKrU_WqJ1R2HMTY3LIx5Q",
-      "channel_title": "Everyday Astronaut",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-23T17:37:14Z",
-      "view_count": 11355314,
-      "duration_minutes": 1,
-      "url": "https://www.youtube.com/watch?v=DpK7YjT7sKg"
-    },
     {
       "video_id": "XhxgnM3QQVk",
       "title": "Batteries are really good now",
@@ -379,7 +368,7 @@
       "channel_title": "Technology Connections",
       "source_type": "Additional curated source",
       "published_at": "2026-12-25T15:19:46Z",
-      "view_count": 4276888,
+      "view_count": 4411926,
       "duration_minutes": 52,
       "url": "https://www.youtube.com/watch?v=XhxgnM3QQVk"
     },
@@ -390,9 +379,20 @@
       "channel_title": "Cleo Abram",
       "source_type": "Editorial/media",
       "published_at": "2026-12-26T15:05:19Z",
-      "view_count": 1558090,
+      "view_count": 1615286,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=MQtHyEiCqoY"
+    },
+    {
+      "video_id": "_lvztttSpS8",
+      "title": "Radon is a bigger problem than we thought",
+      "channel_id": "UCHnyfMqiRRG1u-2MsSQLbXA",
+      "channel_title": "Veritasium",
+      "source_type": "Independent creator",
+      "published_at": "2026-12-31T02:23:14Z",
+      "view_count": 1429145,
+      "duration_minutes": 41,
+      "url": "https://www.youtube.com/watch?v=_lvztttSpS8"
     },
     {
       "video_id": "m8Iqrd9ZKpE",
@@ -401,7 +401,7 @@
       "channel_title": "Anton Petrov",
       "source_type": "Additional curated source",
       "published_at": "2026-12-26T22:00:15Z",
-      "view_count": 1030951,
+      "view_count": 1047013,
       "duration_minutes": 16,
       "url": "https://www.youtube.com/watch?v=m8Iqrd9ZKpE"
     },
@@ -412,20 +412,9 @@
       "channel_title": "MinuteEarth",
       "source_type": "Additional curated source",
       "published_at": "2026-12-24T17:15:17Z",
-      "view_count": 778000,
+      "view_count": 795995,
       "duration_minutes": 3,
       "url": "https://www.youtube.com/watch?v=En5rSRdMh08"
-    },
-    {
-      "video_id": "31-bhwAcNe0",
-      "title": "Inside the $6.3 Billion Heist That Shook Crypto",
-      "channel_id": "UC4QZ_LsYcvcq7qOsOhpAX4A",
-      "channel_title": "ColdFusion",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-23T20:24:38Z",
-      "view_count": 710990,
-      "duration_minutes": 20,
-      "url": "https://www.youtube.com/watch?v=31-bhwAcNe0"
     },
     {
       "video_id": "W9f1h89iTg0",
@@ -434,20 +423,31 @@
       "channel_title": "Sabine Hossenfelder",
       "source_type": "Additional curated source",
       "published_at": "2026-12-28T16:00:09Z",
-      "view_count": 710258,
+      "view_count": 781594,
       "duration_minutes": 7,
       "url": "https://www.youtube.com/watch?v=W9f1h89iTg0"
     },
     {
-      "video_id": "plci6DZ0MbA",
-      "title": "This Star Is Infected With a Parasite",
+      "video_id": "gxHdIwVCo_w",
+      "title": "Scientists Waited 16 Years For These Images",
       "channel_id": "UC-9b7aDP6ZN0coj9-xFnrtw",
       "channel_title": "Astrum",
       "source_type": "Additional curated source",
-      "published_at": "2026-12-23T17:00:30Z",
-      "view_count": 661258,
-      "duration_minutes": 29,
-      "url": "https://www.youtube.com/watch?v=plci6DZ0MbA"
+      "published_at": "2026-12-30T17:00:23Z",
+      "view_count": 688196,
+      "duration_minutes": 32,
+      "url": "https://www.youtube.com/watch?v=gxHdIwVCo_w"
+    },
+    {
+      "video_id": "n0xHyQh5eIo",
+      "title": "The Bizarre Worldwide Hum Only Some People Can Hear",
+      "channel_id": "UCZYTClx2T1of7BRZ86-8fow",
+      "channel_title": "SciShow",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-30T18:00:39Z",
+      "view_count": 406458,
+      "duration_minutes": 6,
+      "url": "https://www.youtube.com/watch?v=n0xHyQh5eIo"
     },
     {
       "video_id": "CcHYkhb2M9Y",
@@ -456,7 +456,7 @@
       "channel_title": "Two Bit da Vinci",
       "source_type": "Independent creator",
       "published_at": "2026-12-26T14:12:14Z",
-      "view_count": 349693,
+      "view_count": 354176,
       "duration_minutes": 19,
       "url": "https://www.youtube.com/watch?v=CcHYkhb2M9Y"
     },
@@ -467,7 +467,7 @@
       "channel_title": "NASA",
       "source_type": "Government",
       "published_at": "2026-12-24T19:30:43Z",
-      "view_count": 346589,
+      "view_count": 347804,
       "duration_minutes": 491,
       "url": "https://www.youtube.com/watch?v=0ZozwjqRTt4"
     }
