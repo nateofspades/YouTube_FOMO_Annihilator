@@ -1,7 +1,7 @@
 {
   "slug": "software-developer-tools",
   "title": "Software and developer tools",
-  "generated_at": "2026-12-31T16:49:50.260933Z",
+  "generated_at": "2027-01-01T16:58:02.426510Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -11,7 +11,7 @@
       "handle": "@GitHub",
       "source_type": "Official company",
       "channel_id": "UC7c3Kb6jYCRj4JOHHZTxKsQ",
-      "recent_video_count": 10
+      "recent_video_count": 9
     },
     {
       "name": "Google for Developers",
@@ -32,7 +32,7 @@
       "handle": "@awsdevelopers",
       "source_type": "Official company",
       "channel_id": "UCT-nPlVzJI-ccQXlxjSvJmw",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Google Cloud Tech",
@@ -202,7 +202,7 @@
       "handle": "UC2KfmYEM4KCuA1ZurravgYw",
       "source_type": "Additional curated source",
       "channel_id": "UC2KfmYEM4KCuA1ZurravgYw",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "CodeAesthetic",
@@ -286,7 +286,7 @@
       "handle": "UCSWj8mqQCcrcBlXPi4ThRDQ",
       "source_type": "Additional curated source",
       "channel_id": "UCSWj8mqQCcrcBlXPi4ThRDQ",
-      "recent_video_count": 11
+      "recent_video_count": 12
     },
     {
       "name": "Bret Fisher Docker and DevOps",
@@ -321,7 +321,7 @@
       "handle": "UCRPMAqdtSgd0Ipeef7iFsKw",
       "source_type": "Additional curated source",
       "channel_id": "UCRPMAqdtSgd0Ipeef7iFsKw",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "CodeOpinion",
@@ -349,17 +349,17 @@
       "handle": "UCyU5wkjgQYGRB0hIHMwm2Sg",
       "source_type": "Additional curated source",
       "channel_id": "UCyU5wkjgQYGRB0hIHMwm2Sg",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "Supabase",
       "handle": "UCNTVzV1InxHV-YR0fSajqPQ",
       "source_type": "Additional curated source",
       "channel_id": "UCNTVzV1InxHV-YR0fSajqPQ",
-      "recent_video_count": 2
+      "recent_video_count": 3
     }
   ],
-  "candidate_count": 65,
+  "candidate_count": 64,
   "results": [
     {
       "video_id": "pEJN-hEpYBM",
@@ -368,31 +368,9 @@
       "channel_title": "NeetCode",
       "source_type": "Additional curated source",
       "published_at": "2026-12-30T06:48:41Z",
-      "view_count": 299709,
+      "view_count": 354237,
       "duration_minutes": 10,
       "url": "https://www.youtube.com/watch?v=pEJN-hEpYBM"
-    },
-    {
-      "video_id": "yK7MFJaP8CU",
-      "title": "AI Code Review: How Uber, OpenAI and Anthropic Do It",
-      "channel_id": "UCSWj8mqQCcrcBlXPi4ThRDQ",
-      "channel_title": "KodeKloud",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-25T15:07:19Z",
-      "view_count": 93657,
-      "duration_minutes": 3,
-      "url": "https://www.youtube.com/watch?v=yK7MFJaP8CU"
-    },
-    {
-      "video_id": "2JahoOOwHrQ",
-      "title": "15 AI Agent Patterns (And Which Ones You Actually Need)",
-      "channel_id": "UCVhQ2NnY5Rskt6UjCUkJ_DA",
-      "channel_title": "ArjanCodes",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-25T16:00:12Z",
-      "view_count": 61150,
-      "duration_minutes": 11,
-      "url": "https://www.youtube.com/watch?v=2JahoOOwHrQ"
     },
     {
       "video_id": "kfDtf3JMy7Y",
@@ -401,20 +379,9 @@
       "channel_title": "JS Mastery",
       "source_type": "Additional curated source",
       "published_at": "2026-12-29T14:50:13Z",
-      "view_count": 53792,
+      "view_count": 57814,
       "duration_minutes": 168,
       "url": "https://www.youtube.com/watch?v=kfDtf3JMy7Y"
-    },
-    {
-      "video_id": "vpNgcDZee4c",
-      "title": "Running AI on c̶l̶o̶u̶d̶ local boxes! (GIGABYTE AI TOP ATOM Review)",
-      "channel_id": "UCRPMAqdtSgd0Ipeef7iFsKw",
-      "channel_title": "Gaurav Sen",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-25T13:57:20Z",
-      "view_count": 46165,
-      "duration_minutes": 13,
-      "url": "https://www.youtube.com/watch?v=vpNgcDZee4c"
     },
     {
       "video_id": "3ENWTiXvEiI",
@@ -423,9 +390,20 @@
       "channel_title": "Computerphile",
       "source_type": "Additional curated source",
       "published_at": "2026-12-29T14:00:18Z",
-      "view_count": 45416,
+      "view_count": 49618,
       "duration_minutes": 11,
       "url": "https://www.youtube.com/watch?v=3ENWTiXvEiI"
+    },
+    {
+      "video_id": "pvvBmIaEtpM",
+      "title": "How to Design Blob Storage Like AWS S3?",
+      "channel_id": "UCSWj8mqQCcrcBlXPi4ThRDQ",
+      "channel_title": "KodeKloud",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-29T13:49:34Z",
+      "view_count": 47448,
+      "duration_minutes": 3,
+      "url": "https://www.youtube.com/watch?v=pvvBmIaEtpM"
     },
     {
       "video_id": "BB97hQ1RvMQ",
@@ -434,20 +412,9 @@
       "channel_title": "Google Cloud Tech",
       "source_type": "Official company",
       "published_at": "2026-12-26T17:00:12Z",
-      "view_count": 44874,
+      "view_count": 45960,
       "duration_minutes": 4,
       "url": "https://www.youtube.com/watch?v=BB97hQ1RvMQ"
-    },
-    {
-      "video_id": "Dp312BCUUTk",
-      "title": "If You're a Software Engineer Watch This Before 2027",
-      "channel_id": "UC2KfmYEM4KCuA1ZurravgYw",
-      "channel_title": "Amigoscode",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-29T17:27:15Z",
-      "view_count": 27225,
-      "duration_minutes": 10,
-      "url": "https://www.youtube.com/watch?v=Dp312BCUUTk"
     },
     {
       "video_id": "BNmd3Idxx24",
@@ -456,7 +423,7 @@
       "channel_title": "ByteByteGo",
       "source_type": "Independent creator",
       "published_at": "2026-12-30T16:00:16Z",
-      "view_count": 26013,
+      "view_count": 35193,
       "duration_minutes": 7,
       "url": "https://www.youtube.com/watch?v=BNmd3Idxx24"
     },
@@ -467,9 +434,42 @@
       "channel_title": "Christian Lempa",
       "source_type": "Additional curated source",
       "published_at": "2026-12-30T15:00:25Z",
-      "view_count": 23901,
+      "view_count": 31716,
       "duration_minutes": 14,
       "url": "https://www.youtube.com/watch?v=TJsqFBw_cB4"
+    },
+    {
+      "video_id": "Dp312BCUUTk",
+      "title": "If You're a Software Engineer Learn This In 2027",
+      "channel_id": "UC2KfmYEM4KCuA1ZurravgYw",
+      "channel_title": "Amigoscode",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-29T17:27:15Z",
+      "view_count": 29888,
+      "duration_minutes": 10,
+      "url": "https://www.youtube.com/watch?v=Dp312BCUUTk"
+    },
+    {
+      "video_id": "BrKY6Zw6wKI",
+      "title": "Tooltips are now easier than ever",
+      "channel_id": "UCJZv4d5rbIKd4QHMPkcABCw",
+      "channel_title": "Kevin Powell",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-31T14:00:17Z",
+      "view_count": 26761,
+      "duration_minutes": 7,
+      "url": "https://www.youtube.com/watch?v=BrKY6Zw6wKI"
+    },
+    {
+      "video_id": "Zw013tn4kbc",
+      "title": "WHAT A F$#KING YEAR",
+      "channel_id": "UCyU5wkjgQYGRB0hIHMwm2Sg",
+      "channel_title": "Syntax",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-30T12:00:32Z",
+      "view_count": 23655,
+      "duration_minutes": 42,
+      "url": "https://www.youtube.com/watch?v=Zw013tn4kbc"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "slug": "business-podcasts",
   "title": "Business podcasts",
-  "generated_at": "2026-12-31T16:49:50.260933Z",
+  "generated_at": "2027-01-01T16:58:02.426510Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -18,7 +18,7 @@
       "handle": "@MyFirstMillionPod",
       "source_type": "Business podcast",
       "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
-      "recent_video_count": 6
+      "recent_video_count": 7
     },
     {
       "name": "Acquired",
@@ -32,7 +32,7 @@
       "handle": "@allin",
       "source_type": "Business podcast",
       "channel_id": "UCESLZhusAkFfsNsApnjF_Cg",
-      "recent_video_count": 4
+      "recent_video_count": 6
     },
     {
       "name": "Guy Raz / How I Built This",
@@ -46,7 +46,7 @@
       "handle": "@founderspodcast1",
       "source_type": "Business podcast",
       "channel_id": "UCQ-rrUCsJLNjFdPtKq0YOfA",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Lenny's Podcast",
@@ -74,7 +74,7 @@
       "handle": "@tkppodcast",
       "source_type": "Business podcast",
       "channel_id": "UCLtTf_uKt0Itd0NG7txrwXA",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "This Week in Startups",
@@ -88,7 +88,7 @@
       "handle": "@20VC",
       "source_type": "Business podcast",
       "channel_id": "UCf0PBRjhf0rF8fWBIxTuoWA",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "a16z",
@@ -109,14 +109,14 @@
       "handle": "@pivot",
       "source_type": "Business podcast",
       "channel_id": "UCBHGZpDF2fsqPIPi0pNyuTg",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "Tim Ferriss",
       "handle": "@timferriss",
       "source_type": "Business podcast",
       "channel_id": "UCznv7Vf9nBdJYvBagFdAHWw",
-      "recent_video_count": 6
+      "recent_video_count": 5
     },
     {
       "name": "Young and Profiting",
@@ -130,7 +130,7 @@
       "handle": "@AlexHormozi",
       "source_type": "Business podcast",
       "channel_id": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "recent_video_count": 20
+      "recent_video_count": 21
     },
     {
       "name": "Startups for the Rest of Us",
@@ -221,7 +221,7 @@
       "handle": "UCly3md3CbnTFJP83lVUEcjw",
       "source_type": "Business podcast",
       "channel_id": "UCly3md3CbnTFJP83lVUEcjw",
-      "recent_video_count": 3
+      "recent_video_count": 4
     },
     {
       "name": "Marketing Against the Grain",
@@ -235,7 +235,7 @@
       "handle": "UCTJmkA2-u7Kyblm5_P6tKdA",
       "source_type": "Business podcast",
       "channel_id": "UCTJmkA2-u7Kyblm5_P6tKdA",
-      "recent_video_count": 12
+      "recent_video_count": 14
     },
     {
       "name": "The Colin and Samir Show",
@@ -249,7 +249,7 @@
       "playlist_id": "PLkL7BvJXiqSQu3i72hSrG4vUkDuaneHuB",
       "source_type": "Business podcast",
       "channel_id": "UCIaH-gZIVC432YRjNVvnyCA",
-      "recent_video_count": 2
+      "recent_video_count": 3
     },
     {
       "name": "The School of Greatness",
@@ -277,7 +277,7 @@
       "playlist_id": "PLZgCX3KJ3XGAq-6Ewy4ClI88EIYDxJsaS",
       "source_type": "Business podcast",
       "channel_id": "UCBRpqrzuuqE8TZcWw75JSdw",
-      "recent_video_count": 0
+      "recent_video_count": 1
     },
     {
       "name": "Animal Spirits Podcast",
@@ -350,8 +350,19 @@
       "recent_video_count": 0
     }
   ],
-  "candidate_count": 178,
+  "candidate_count": 186,
   "results": [
+    {
+      "video_id": "qsc5IrKVDPg",
+      "title": "The SHOCKING Truth About The Pyramids No One Tells You | Graham Hancock & More",
+      "channel_id": "UCGq-a57w-aPwyi3pW7XLiHw",
+      "channel_title": "The Diary Of A CEO",
+      "source_type": "Business podcast",
+      "published_at": "2026-12-31T08:00:11Z",
+      "view_count": 1856412,
+      "duration_minutes": 83,
+      "url": "https://www.youtube.com/watch?v=qsc5IrKVDPg"
+    },
     {
       "video_id": "B0_Z93_7IfI",
       "title": "Stevewilldoit Breaks Silence On $65M Income, Spending EVERYTHING, & Bringing Back NELK",
@@ -359,7 +370,7 @@
       "channel_title": "The Iced Coffee Hour",
       "source_type": "Business podcast",
       "published_at": "2026-12-27T17:00:35Z",
-      "view_count": 735953,
+      "view_count": 797230,
       "duration_minutes": 146,
       "url": "https://www.youtube.com/watch?v=B0_Z93_7IfI"
     },
@@ -370,20 +381,20 @@
       "channel_title": "PBD Podcast",
       "source_type": "Business podcast",
       "published_at": "2026-12-28T16:47:51Z",
-      "view_count": 517400,
+      "view_count": 524090,
       "duration_minutes": 138,
       "url": "https://www.youtube.com/watch?v=eIWMSIQhe9M"
     },
     {
-      "video_id": "qsc5IrKVDPg",
-      "title": "The SHOCKING Truth About The Pyramids No One Tells You | Graham Hancock & More",
-      "channel_id": "UCGq-a57w-aPwyi3pW7XLiHw",
-      "channel_title": "The Diary Of A CEO",
+      "video_id": "jCzAQb0EQgE",
+      "title": "All-In's 2026 Bestie Awards and Reactions to the US bombing Cuba",
+      "channel_id": "UCESLZhusAkFfsNsApnjF_Cg",
+      "channel_title": "All-In Podcast",
       "source_type": "Business podcast",
-      "published_at": "2026-12-31T08:00:11Z",
-      "view_count": 307457,
-      "duration_minutes": 83,
-      "url": "https://www.youtube.com/watch?v=qsc5IrKVDPg"
+      "published_at": "2026-12-30T20:26:52Z",
+      "view_count": 364941,
+      "duration_minutes": 81,
+      "url": "https://www.youtube.com/watch?v=jCzAQb0EQgE"
     },
     {
       "video_id": "l83bY2n9a1w",
@@ -392,7 +403,7 @@
       "channel_title": "My First Million",
       "source_type": "Business podcast",
       "published_at": "2026-12-28T22:00:35Z",
-      "view_count": 221002,
+      "view_count": 283495,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=l83bY2n9a1w"
     },
@@ -403,20 +414,9 @@
       "channel_title": "Pivot with Kara Swisher and Scott Galloway",
       "source_type": "Business podcast",
       "published_at": "2026-12-29T14:00:27Z",
-      "view_count": 218858,
+      "view_count": 250437,
       "duration_minutes": 45,
       "url": "https://www.youtube.com/watch?v=MKUHTc9bWTQ"
-    },
-    {
-      "video_id": "jCzAQb0EQgE",
-      "title": "All-In's 2026 Bestie Awards and Reactions to the US bombing Cuba",
-      "channel_id": "UCESLZhusAkFfsNsApnjF_Cg",
-      "channel_title": "All-In Podcast",
-      "source_type": "Business podcast",
-      "published_at": "2026-12-30T20:26:52Z",
-      "view_count": 216680,
-      "duration_minutes": 81,
-      "url": "https://www.youtube.com/watch?v=jCzAQb0EQgE"
     },
     {
       "video_id": "Y3W1Es5xiMo",
@@ -425,7 +425,7 @@
       "channel_title": "Greg Isenberg",
       "source_type": "Business podcast",
       "published_at": "2026-12-27T15:00:05Z",
-      "view_count": 194936,
+      "view_count": 210568,
       "duration_minutes": 23,
       "url": "https://www.youtube.com/watch?v=Y3W1Es5xiMo"
     },
@@ -436,7 +436,7 @@
       "channel_title": "Lewis Howes",
       "source_type": "Business podcast",
       "published_at": "2026-12-28T14:30:39Z",
-      "view_count": 133398,
+      "view_count": 156451,
       "duration_minutes": 79,
       "url": "https://www.youtube.com/watch?v=EmvwvaCjDjk"
     },
@@ -447,7 +447,7 @@
       "channel_title": "The Prof G Pod – Scott Galloway",
       "source_type": "Business podcast",
       "published_at": "2026-12-29T12:00:01Z",
-      "view_count": 95624,
+      "view_count": 107380,
       "duration_minutes": 46,
       "url": "https://www.youtube.com/watch?v=rO5FQIS1aZw"
     },
@@ -458,7 +458,7 @@
       "channel_title": "The Jordan Harbinger Show",
       "source_type": "Business podcast",
       "published_at": "2026-12-26T17:00:38Z",
-      "view_count": 79762,
+      "view_count": 85998,
       "duration_minutes": 16,
       "url": "https://www.youtube.com/watch?v=kY4R3038RA0"
     }

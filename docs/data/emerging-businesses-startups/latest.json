@@ -1,7 +1,7 @@
 {
   "slug": "emerging-businesses-startups",
   "title": "Emerging businesses and startups",
-  "generated_at": "2026-12-31T16:49:50.260933Z",
+  "generated_at": "2027-01-01T16:58:02.426510Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -53,7 +53,7 @@
       "handle": "@20vc",
       "source_type": "Venture capital",
       "channel_id": "UCf0PBRjhf0rF8fWBIxTuoWA",
-      "recent_video_count": 5
+      "recent_video_count": 4
     },
     {
       "name": "Acquired",
@@ -74,7 +74,7 @@
       "handle": "@myfirstmillionpod",
       "source_type": "Independent creator",
       "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
-      "recent_video_count": 6
+      "recent_video_count": 7
     },
     {
       "name": "MicroConf",
@@ -95,7 +95,7 @@
       "handle": "@Slidebean",
       "source_type": "Official company",
       "channel_id": "UC4bq21IPPbpu0Qrsl7LW0sw",
-      "recent_video_count": 6
+      "recent_video_count": 7
     },
     {
       "name": "Bessemer Venture Partners",
@@ -115,8 +115,10 @@
       "name": "Khosla Ventures",
       "handle": "@KhoslaVentures1",
       "source_type": "Venture capital",
-      "channel_id": "UCF92qR15QflJFGO7c_PeT-g",
-      "recent_video_count": 0
+      "channel_id": null,
+      "recent_video_count": 0,
+      "status": "unavailable",
+      "error": "No YouTube channel found for handle @KhoslaVentures1"
     },
     {
       "name": "NFX",
@@ -151,14 +153,14 @@
       "handle": "UChhw6DlKKTQ9mYSpTfXUYqA",
       "source_type": "Additional curated source",
       "channel_id": "UChhw6DlKKTQ9mYSpTfXUYqA",
-      "recent_video_count": 8
+      "recent_video_count": 7
     },
     {
       "name": "Greg Isenberg",
       "handle": "UCPjNBjflYl0-HQtUvOx0Ibw",
       "source_type": "Additional curated source",
       "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
-      "recent_video_count": 8
+      "recent_video_count": 11
     },
     {
       "name": "TBPN",
@@ -179,7 +181,7 @@
       "handle": "UChpWgrkJY_i7F6wwI_TOnrg",
       "source_type": "Additional curated source",
       "channel_id": "UChpWgrkJY_i7F6wwI_TOnrg",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "Entrepreneur",
@@ -193,7 +195,7 @@
       "handle": "UCH5_L3ytGbBziX0CLuYdQ1Q",
       "source_type": "Additional curated source",
       "channel_id": "UCH5_L3ytGbBziX0CLuYdQ1Q",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "Bloomberg Technology",
@@ -228,7 +230,7 @@
       "handle": "UClebMzrpRNTWVfZXw2jfsSw",
       "source_type": "Additional curated source",
       "channel_id": "UClebMzrpRNTWVfZXw2jfsSw",
-      "recent_video_count": 9
+      "recent_video_count": 8
     },
     {
       "name": "500 Global",
@@ -347,22 +349,11 @@
       "handle": "UC5fI3kxC-ewZ6ZXEYgznM7g",
       "source_type": "Additional curated source",
       "channel_id": "UC5fI3kxC-ewZ6ZXEYgznM7g",
-      "recent_video_count": 5
+      "recent_video_count": 6
     }
   ],
-  "candidate_count": 111,
+  "candidate_count": 114,
   "results": [
-    {
-      "video_id": "l83bY2n9a1w",
-      "title": "The Only Person Elon Musk Says \"Yes, Sir\" To",
-      "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
-      "channel_title": "My First Million",
-      "source_type": "Independent creator",
-      "published_at": "2026-12-28T22:00:35Z",
-      "view_count": 221002,
-      "duration_minutes": 1,
-      "url": "https://www.youtube.com/watch?v=l83bY2n9a1w"
-    },
     {
       "video_id": "yakjSDMyZ-w",
       "title": "The biggest mistake in the history of home releases",
@@ -370,9 +361,20 @@
       "channel_title": "Slidebean",
       "source_type": "Official company",
       "published_at": "2026-12-30T06:05:31Z",
-      "view_count": 206719,
+      "view_count": 287964,
       "duration_minutes": 31,
       "url": "https://www.youtube.com/watch?v=yakjSDMyZ-w"
+    },
+    {
+      "video_id": "l83bY2n9a1w",
+      "title": "The Only Person Elon Musk Says \"Yes, Sir\" To",
+      "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
+      "channel_title": "My First Million",
+      "source_type": "Independent creator",
+      "published_at": "2026-12-28T22:00:35Z",
+      "view_count": 283495,
+      "duration_minutes": 1,
+      "url": "https://www.youtube.com/watch?v=l83bY2n9a1w"
     },
     {
       "video_id": "Y3W1Es5xiMo",
@@ -381,7 +383,7 @@
       "channel_title": "Greg Isenberg",
       "source_type": "Additional curated source",
       "published_at": "2026-12-27T15:00:05Z",
-      "view_count": 194936,
+      "view_count": 210504,
       "duration_minutes": 23,
       "url": "https://www.youtube.com/watch?v=Y3W1Es5xiMo"
     },
@@ -392,31 +394,42 @@
       "channel_title": "David Senra",
       "source_type": "Independent creator",
       "published_at": "2026-12-27T13:00:17Z",
-      "view_count": 61926,
+      "view_count": 64733,
       "duration_minutes": 69,
       "url": "https://www.youtube.com/watch?v=SqWNNX5L-mA"
     },
     {
-      "video_id": "62rs5mQlPoM",
-      "title": "I Started This Business In College. It's About To Hit $5M ARR",
-      "channel_id": "UChhw6DlKKTQ9mYSpTfXUYqA",
-      "channel_title": "Starter Story",
+      "video_id": "hRAxPjo0TR0",
+      "title": "I made $1,305,830 in 2026 (solo)",
+      "channel_id": "UC12JO2IPlEViR-o6SLXKx1A",
+      "channel_title": "Marc Lou",
       "source_type": "Additional curated source",
-      "published_at": "2026-12-27T18:00:09Z",
-      "view_count": 41775,
-      "duration_minutes": 18,
-      "url": "https://www.youtube.com/watch?v=62rs5mQlPoM"
+      "published_at": "2026-12-31T12:30:11Z",
+      "view_count": 58613,
+      "duration_minutes": 10,
+      "url": "https://www.youtube.com/watch?v=hRAxPjo0TR0"
     },
     {
-      "video_id": "1efPlb3ayrQ",
-      "title": "What Actually Makes A Marriage Last?",
+      "video_id": "Q7dUDbm2kSk",
+      "title": "Money Advice That Sounds Good But Will Destroy You In 2027",
       "channel_id": "UC5fI3kxC-ewZ6ZXEYgznM7g",
       "channel_title": "Codie Sanchez",
       "source_type": "Additional curated source",
-      "published_at": "2026-12-28T02:59:36Z",
-      "view_count": 36916,
-      "duration_minutes": 1,
-      "url": "https://www.youtube.com/watch?v=1efPlb3ayrQ"
+      "published_at": "2026-12-30T16:17:38Z",
+      "view_count": 55033,
+      "duration_minutes": 22,
+      "url": "https://www.youtube.com/watch?v=Q7dUDbm2kSk"
+    },
+    {
+      "video_id": "vJwTtUSi4NE",
+      "title": "How I Built It: $25K/Month Mobile App",
+      "channel_id": "UChhw6DlKKTQ9mYSpTfXUYqA",
+      "channel_title": "Starter Story",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-30T18:00:20Z",
+      "view_count": 46736,
+      "duration_minutes": 15,
+      "url": "https://www.youtube.com/watch?v=vJwTtUSi4NE"
     },
     {
       "video_id": "rv0w5sCEPkI",
@@ -425,20 +438,9 @@
       "channel_title": "20VC with Harry Stebbings",
       "source_type": "Venture capital",
       "published_at": "2026-12-28T15:00:02Z",
-      "view_count": 20666,
+      "view_count": 22296,
       "duration_minutes": 51,
       "url": "https://www.youtube.com/watch?v=rv0w5sCEPkI"
-    },
-    {
-      "video_id": "opcy3IlEovo",
-      "title": "Hacker Steals Google Gemini AI Code",
-      "channel_id": "UCrM7B7SL_g1edFOnmj-SDKg",
-      "channel_title": "Bloomberg Tech",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-29T21:34:14Z",
-      "view_count": 16904,
-      "duration_minutes": 5,
-      "url": "https://www.youtube.com/watch?v=opcy3IlEovo"
     },
     {
       "video_id": "I0FtrWmzwQg",
@@ -447,20 +449,20 @@
       "channel_title": "Y Combinator",
       "source_type": "Accelerator",
       "published_at": "2026-12-29T15:00:08Z",
-      "view_count": 16451,
+      "view_count": 18449,
       "duration_minutes": 38,
       "url": "https://www.youtube.com/watch?v=I0FtrWmzwQg"
     },
     {
-      "video_id": "FsuogNBZxPk",
-      "title": "Kevin Systrom on starting a company",
-      "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
-      "channel_title": "a16z",
-      "source_type": "Venture capital",
-      "published_at": "2026-12-28T16:00:24Z",
-      "view_count": 7692,
-      "duration_minutes": 0,
-      "url": "https://www.youtube.com/watch?v=FsuogNBZxPk"
+      "video_id": "opcy3IlEovo",
+      "title": "Hacker Steals Google Gemini AI Code",
+      "channel_id": "UCrM7B7SL_g1edFOnmj-SDKg",
+      "channel_title": "Bloomberg Tech",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-29T21:34:14Z",
+      "view_count": 18020,
+      "duration_minutes": 5,
+      "url": "https://www.youtube.com/watch?v=opcy3IlEovo"
     }
   ]
 }

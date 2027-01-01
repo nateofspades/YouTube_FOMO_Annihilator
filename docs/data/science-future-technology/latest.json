@@ -1,7 +1,7 @@
 {
   "slug": "science-future-technology",
   "title": "Science and future technology",
-  "generated_at": "2026-12-31T16:49:50.260933Z",
+  "generated_at": "2027-01-01T16:58:02.426510Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 1,
@@ -74,14 +74,14 @@
       "handle": "@NASA",
       "source_type": "Government",
       "channel_id": "UCLA_DiR1FfKNvjuUpBHmylQ",
-      "recent_video_count": 7
+      "recent_video_count": 8
     },
     {
       "name": "European Space Agency",
       "handle": "@EuropeanSpaceAgency",
       "source_type": "Government",
       "channel_id": "UCIBaDdAbGlFDeS33shmlD0A",
-      "recent_video_count": 4
+      "recent_video_count": 5
     },
     {
       "name": "Cleo Abram",
@@ -146,7 +146,7 @@
       "handle": "@BranchEducation",
       "source_type": "Independent creator",
       "channel_id": "UCdp4_l1vPmpN-gDbUwhaRUQ",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Vsauce",
@@ -167,7 +167,7 @@
       "handle": "UCZYTClx2T1of7BRZ86-8fow",
       "source_type": "Additional curated source",
       "channel_id": "UCZYTClx2T1of7BRZ86-8fow",
-      "recent_video_count": 7
+      "recent_video_count": 6
     },
     {
       "name": "minutephysics",
@@ -181,7 +181,7 @@
       "handle": "UCeiYXex_fwgYDonaTcSIk6w",
       "source_type": "Additional curated source",
       "channel_id": "UCeiYXex_fwgYDonaTcSIk6w",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "NileRed",
@@ -209,7 +209,7 @@
       "handle": "UCy0tKL1T7wFoYcxCe0xjN6Q",
       "source_type": "Additional curated source",
       "channel_id": "UCy0tKL1T7wFoYcxCe0xjN6Q",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "Stuff Made Here",
@@ -286,7 +286,7 @@
       "handle": "UCYNbYGl89UUowy8oXkipC-Q",
       "source_type": "Additional curated source",
       "channel_id": "UCYNbYGl89UUowy8oXkipC-Q",
-      "recent_video_count": 6
+      "recent_video_count": 7
     },
     {
       "name": "Astrum",
@@ -314,7 +314,7 @@
       "handle": "UCYeF244yNGuFefuFKqxIAXw",
       "source_type": "Additional curated source",
       "channel_id": "UCYeF244yNGuFefuFKqxIAXw",
-      "recent_video_count": 1
+      "recent_video_count": 0
     },
     {
       "name": "New Scientist",
@@ -342,7 +342,7 @@
       "handle": "UCxzC4EngIsMrPmbm6Nxvb-A",
       "source_type": "Additional curated source",
       "channel_id": "UCxzC4EngIsMrPmbm6Nxvb-A",
-      "recent_video_count": 1
+      "recent_video_count": 2
     },
     {
       "name": "Primal Space",
@@ -359,18 +359,18 @@
       "recent_video_count": 0
     }
   ],
-  "candidate_count": 69,
+  "candidate_count": 68,
   "results": [
     {
-      "video_id": "XhxgnM3QQVk",
-      "title": "Batteries are really good now",
-      "channel_id": "UCy0tKL1T7wFoYcxCe0xjN6Q",
-      "channel_title": "Technology Connections",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-25T15:19:46Z",
-      "view_count": 4411926,
-      "duration_minutes": 52,
-      "url": "https://www.youtube.com/watch?v=XhxgnM3QQVk"
+      "video_id": "_lvztttSpS8",
+      "title": "Radon is a bigger problem than we thought",
+      "channel_id": "UCHnyfMqiRRG1u-2MsSQLbXA",
+      "channel_title": "Veritasium",
+      "source_type": "Independent creator",
+      "published_at": "2026-12-31T02:23:14Z",
+      "view_count": 3632338,
+      "duration_minutes": 41,
+      "url": "https://www.youtube.com/watch?v=_lvztttSpS8"
     },
     {
       "video_id": "MQtHyEiCqoY",
@@ -379,20 +379,9 @@
       "channel_title": "Cleo Abram",
       "source_type": "Editorial/media",
       "published_at": "2026-12-26T15:05:19Z",
-      "view_count": 1615286,
+      "view_count": 1649257,
       "duration_minutes": 1,
       "url": "https://www.youtube.com/watch?v=MQtHyEiCqoY"
-    },
-    {
-      "video_id": "_lvztttSpS8",
-      "title": "Radon is a bigger problem than we thought",
-      "channel_id": "UCHnyfMqiRRG1u-2MsSQLbXA",
-      "channel_title": "Veritasium",
-      "source_type": "Independent creator",
-      "published_at": "2026-12-31T02:23:14Z",
-      "view_count": 1429145,
-      "duration_minutes": 41,
-      "url": "https://www.youtube.com/watch?v=_lvztttSpS8"
     },
     {
       "video_id": "m8Iqrd9ZKpE",
@@ -401,31 +390,9 @@
       "channel_title": "Anton Petrov",
       "source_type": "Additional curated source",
       "published_at": "2026-12-26T22:00:15Z",
-      "view_count": 1047013,
+      "view_count": 1062137,
       "duration_minutes": 16,
       "url": "https://www.youtube.com/watch?v=m8Iqrd9ZKpE"
-    },
-    {
-      "video_id": "En5rSRdMh08",
-      "title": "Why Did Birds Lose Their Teeth?",
-      "channel_id": "UCeiYXex_fwgYDonaTcSIk6w",
-      "channel_title": "MinuteEarth",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-24T17:15:17Z",
-      "view_count": 795995,
-      "duration_minutes": 3,
-      "url": "https://www.youtube.com/watch?v=En5rSRdMh08"
-    },
-    {
-      "video_id": "W9f1h89iTg0",
-      "title": "Astronomers Find New Planet In Our Solar System",
-      "channel_id": "UC1yNl2E66ZzKApQdRuTQ4tw",
-      "channel_title": "Sabine Hossenfelder",
-      "source_type": "Additional curated source",
-      "published_at": "2026-12-28T16:00:09Z",
-      "view_count": 781594,
-      "duration_minutes": 7,
-      "url": "https://www.youtube.com/watch?v=W9f1h89iTg0"
     },
     {
       "video_id": "gxHdIwVCo_w",
@@ -434,9 +401,20 @@
       "channel_title": "Astrum",
       "source_type": "Additional curated source",
       "published_at": "2026-12-30T17:00:23Z",
-      "view_count": 688196,
+      "view_count": 949596,
       "duration_minutes": 32,
       "url": "https://www.youtube.com/watch?v=gxHdIwVCo_w"
+    },
+    {
+      "video_id": "W9f1h89iTg0",
+      "title": "Astronomers Find New Planet In Our Solar System",
+      "channel_id": "UC1yNl2E66ZzKApQdRuTQ4tw",
+      "channel_title": "Sabine Hossenfelder",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-28T16:00:09Z",
+      "view_count": 804906,
+      "duration_minutes": 7,
+      "url": "https://www.youtube.com/watch?v=W9f1h89iTg0"
     },
     {
       "video_id": "n0xHyQh5eIo",
@@ -445,9 +423,31 @@
       "channel_title": "SciShow",
       "source_type": "Additional curated source",
       "published_at": "2026-12-30T18:00:39Z",
-      "view_count": 406458,
+      "view_count": 627559,
       "duration_minutes": 6,
       "url": "https://www.youtube.com/watch?v=n0xHyQh5eIo"
+    },
+    {
+      "video_id": "NUmN4bMirSY",
+      "title": "Why Saber Tooth Species Always Go Extinct",
+      "channel_id": "UCeiYXex_fwgYDonaTcSIk6w",
+      "channel_title": "MinuteEarth",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-29T18:22:41Z",
+      "view_count": 467134,
+      "duration_minutes": 3,
+      "url": "https://www.youtube.com/watch?v=NUmN4bMirSY"
+    },
+    {
+      "video_id": "KwimFj8MIvo",
+      "title": "Super Heavy Booster 23 caught by Tower 2 at Starbase TX, on December 21, 2026.",
+      "channel_id": "UC6uKrU_WqJ1R2HMTY3LIx5Q",
+      "channel_title": "Everyday Astronaut",
+      "source_type": "Additional curated source",
+      "published_at": "2026-12-28T22:11:00Z",
+      "view_count": 403410,
+      "duration_minutes": 1,
+      "url": "https://www.youtube.com/watch?v=KwimFj8MIvo"
     },
     {
       "video_id": "CcHYkhb2M9Y",
@@ -456,20 +456,20 @@
       "channel_title": "Two Bit da Vinci",
       "source_type": "Independent creator",
       "published_at": "2026-12-26T14:12:14Z",
-      "view_count": 354176,
+      "view_count": 360315,
       "duration_minutes": 19,
       "url": "https://www.youtube.com/watch?v=CcHYkhb2M9Y"
     },
     {
-      "video_id": "0ZozwjqRTt4",
-      "title": "U.S. Spacewalk 102",
+      "video_id": "HTJjdMPllkQ",
+      "title": "U.S. Spacewalk 103",
       "channel_id": "UCLA_DiR1FfKNvjuUpBHmylQ",
       "channel_title": "NASA",
       "source_type": "Government",
-      "published_at": "2026-12-24T19:30:43Z",
-      "view_count": 347804,
-      "duration_minutes": 491,
-      "url": "https://www.youtube.com/watch?v=0ZozwjqRTt4"
+      "published_at": "2026-12-27T19:12:09Z",
+      "view_count": 312552,
+      "duration_minutes": 473,
+      "url": "https://www.youtube.com/watch?v=HTJjdMPllkQ"
     }
   ]
 }

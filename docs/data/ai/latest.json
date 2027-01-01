@@ -1,7 +1,7 @@
 {
   "slug": "ai",
   "title": "AI news",
-  "generated_at": "2026-12-31T16:49:50.260933Z",
+  "generated_at": "2027-01-01T16:58:02.426510Z",
   "time_zone": "America/New_York",
   "window_days": 7,
   "universe_version": 2,
@@ -18,14 +18,14 @@
       "handle": "@mreflow",
       "source_type": "AI-focused channel",
       "channel_id": "UChpleBmo18P08aKCIgti38g",
-      "recent_video_count": 6
+      "recent_video_count": 8
     },
     {
       "name": "TheAIGRID",
       "handle": "@TheAiGrid",
       "source_type": "AI-focused channel",
       "channel_id": "UCbY9xX3_jW5c2fjlZVBI4cg",
-      "recent_video_count": 7
+      "recent_video_count": 6
     },
     {
       "name": "WorldofAI",
@@ -60,7 +60,7 @@
       "handle": "@TwoMinutePapers",
       "source_type": "AI-focused channel",
       "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
-      "recent_video_count": 4
+      "recent_video_count": 3
     },
     {
       "name": "Google DeepMind",
@@ -74,7 +74,7 @@
       "handle": "@openai",
       "source_type": "AI-focused channel",
       "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Anthropic",
@@ -116,7 +116,7 @@
       "handle": "UCIgnGlGkVRhd4qNFcEwLL4A",
       "source_type": "AI-focused channel",
       "channel_id": "UCIgnGlGkVRhd4qNFcEwLL4A",
-      "recent_video_count": 2
+      "recent_video_count": 1
     },
     {
       "name": "Skill Leap AI",
@@ -130,7 +130,7 @@
       "handle": "UCawZsQWqfGSbCI5yjkdVkTA",
       "source_type": "AI-focused channel",
       "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "recent_video_count": 14
+      "recent_video_count": 12
     },
     {
       "name": "Fireship",
@@ -172,7 +172,7 @@
       "handle": "UCeeFfhMcJa1kjtfZAGskOCA",
       "source_type": "AI-focused channel",
       "channel_id": "UCeeFfhMcJa1kjtfZAGskOCA",
-      "recent_video_count": 2
+      "recent_video_count": 5
     },
     {
       "name": "CNET",
@@ -186,7 +186,7 @@
       "handle": "UCddiUEpeqJcYeBxX1IVBKvQ",
       "source_type": "AI-focused channel",
       "channel_id": "UCddiUEpeqJcYeBxX1IVBKvQ",
-      "recent_video_count": 8
+      "recent_video_count": 9
     },
     {
       "name": "Bloomberg Technology",
@@ -200,7 +200,7 @@
       "handle": "UCrp_UI8XtuYfpiqluWLD7Lw",
       "source_type": "AI-focused channel",
       "channel_id": "UCrp_UI8XtuYfpiqluWLD7Lw",
-      "recent_video_count": 106
+      "recent_video_count": 122
     },
     {
       "name": "TechCrunch",
@@ -333,7 +333,7 @@
       "handle": "UCLKPca3kwwd-B59HNr-_lvA",
       "source_type": "AI-focused channel",
       "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
-      "recent_video_count": 12
+      "recent_video_count": 13
     },
     {
       "name": "David Shapiro",
@@ -347,43 +347,32 @@
       "handle": "UCdHpbfqjELZmhqY3k0ELGcQ",
       "source_type": "AI-focused channel",
       "channel_id": "UCdHpbfqjELZmhqY3k0ELGcQ",
-      "recent_video_count": 6
+      "recent_video_count": 5
     }
   ],
-  "candidate_count": 244,
+  "candidate_count": 260,
   "results": [
     {
-      "video_id": "gnu19oapAd4",
-      "title": "The insane progress of AI",
-      "channel_id": "UCIgnGlGkVRhd4qNFcEwLL4A",
-      "channel_title": "AI Search",
+      "video_id": "NnIF1hB3h-Y",
+      "title": "RIP to the Tech That Died in 2026",
+      "channel_id": "UCOmcA3f_RrH6b9NmcNa4tdg",
+      "channel_title": "CNET",
       "source_type": "AI-focused channel",
-      "published_at": "2026-12-25T03:25:52Z",
-      "view_count": 507554,
-      "duration_minutes": 27,
-      "url": "https://www.youtube.com/watch?v=gnu19oapAd4"
+      "published_at": "2026-12-30T13:00:39Z",
+      "view_count": 460475,
+      "duration_minutes": 9,
+      "url": "https://www.youtube.com/watch?v=NnIF1hB3h-Y"
     },
     {
-      "video_id": "TQv-VaBpuqk",
-      "title": "Every big tech story of 2026 but I don't respect your time | Christmas Special",
+      "video_id": "6kRqlStNnzg",
+      "title": "Your GPU Has Secret Cores",
       "channel_id": "UCeeFfhMcJa1kjtfZAGskOCA",
       "channel_title": "TechLinked",
       "source_type": "AI-focused channel",
-      "published_at": "2026-12-26T00:09:41Z",
-      "view_count": 332371,
-      "duration_minutes": 30,
-      "url": "https://www.youtube.com/watch?v=TQv-VaBpuqk"
-    },
-    {
-      "video_id": "X0w_iz7OM_o",
-      "title": "What Anthropic Hid Inside Claude Desktop",
-      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channel_title": "Matthew Berman",
-      "source_type": "AI-focused channel",
-      "published_at": "2026-12-29T16:13:51Z",
-      "view_count": 317405,
-      "duration_minutes": 19,
-      "url": "https://www.youtube.com/watch?v=X0w_iz7OM_o"
+      "published_at": "2026-12-31T02:29:02Z",
+      "view_count": 413488,
+      "duration_minutes": 14,
+      "url": "https://www.youtube.com/watch?v=6kRqlStNnzg"
     },
     {
       "video_id": "Yw-A3DE1V0w",
@@ -392,20 +381,31 @@
       "channel_title": "IBM Technology",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-28T12:00:23Z",
-      "view_count": 298004,
+      "view_count": 343839,
       "duration_minutes": 20,
       "url": "https://www.youtube.com/watch?v=Yw-A3DE1V0w"
     },
     {
-      "video_id": "0R96QvzoPfI",
-      "title": "Get the most out of GPT-6.3 Astra",
-      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channel_title": "OpenAI",
+      "video_id": "X0w_iz7OM_o",
+      "title": "What Anthropic Hid Inside Claude Desktop",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channel_title": "Matthew Berman",
       "source_type": "AI-focused channel",
-      "published_at": "2026-12-24T17:00:02Z",
-      "view_count": 271981,
-      "duration_minutes": 4,
-      "url": "https://www.youtube.com/watch?v=0R96QvzoPfI"
+      "published_at": "2026-12-29T16:13:51Z",
+      "view_count": 331813,
+      "duration_minutes": 19,
+      "url": "https://www.youtube.com/watch?v=X0w_iz7OM_o"
+    },
+    {
+      "video_id": "-XTJ6clj_GM",
+      "title": "GPT Ada, Opus 5.6, cancer fraud, AI weddings, Anthropic controversy, Kimi K3.2, Ling 3.3: AI NEWS",
+      "channel_id": "UCIgnGlGkVRhd4qNFcEwLL4A",
+      "channel_title": "AI Search",
+      "source_type": "AI-focused channel",
+      "published_at": "2026-12-27T03:30:21Z",
+      "view_count": 311558,
+      "duration_minutes": 33,
+      "url": "https://www.youtube.com/watch?v=-XTJ6clj_GM"
     },
     {
       "video_id": "3RJKd9RCxaE",
@@ -414,7 +414,7 @@
       "channel_title": "TheAIGRID",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-29T14:30:15Z",
-      "view_count": 249697,
+      "view_count": 311198,
       "duration_minutes": 30,
       "url": "https://www.youtube.com/watch?v=3RJKd9RCxaE"
     },
@@ -425,31 +425,31 @@
       "channel_title": "Theo - t3․gg",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-27T13:00:18Z",
-      "view_count": 242267,
+      "view_count": 244630,
       "duration_minutes": 24,
       "url": "https://www.youtube.com/watch?v=1O_OzyG6AuQ"
     },
     {
-      "video_id": "aKJ9QLnPGsU",
-      "title": "Jobs that are repetitive in nature are most in danger due to AI, says Pelgo's Chieh Huang",
-      "channel_id": "UCrp_UI8XtuYfpiqluWLD7Lw",
-      "channel_title": "CNBC Television",
+      "video_id": "wcggb08BiX4",
+      "title": "What Anthropic Just Slipped Onto Your Computer",
+      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
+      "channel_title": "Two Minute Papers",
       "source_type": "AI-focused channel",
-      "published_at": "2026-12-24T17:11:34Z",
-      "view_count": 241216,
+      "published_at": "2026-12-31T10:15:08Z",
+      "view_count": 203116,
       "duration_minutes": 5,
-      "url": "https://www.youtube.com/watch?v=aKJ9QLnPGsU"
+      "url": "https://www.youtube.com/watch?v=wcggb08BiX4"
     },
     {
-      "video_id": "NnIF1hB3h-Y",
-      "title": "RIP to the Tech That Died in 2026",
-      "channel_id": "UCOmcA3f_RrH6b9NmcNa4tdg",
-      "channel_title": "CNET",
+      "video_id": "jL8TOX4IxLQ",
+      "title": "Preview iOS apps in Codex Cloud",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channel_title": "OpenAI",
       "source_type": "AI-focused channel",
-      "published_at": "2026-12-30T13:00:39Z",
-      "view_count": 209504,
-      "duration_minutes": 9,
-      "url": "https://www.youtube.com/watch?v=NnIF1hB3h-Y"
+      "published_at": "2026-12-30T22:48:47Z",
+      "view_count": 132647,
+      "duration_minutes": 0,
+      "url": "https://www.youtube.com/watch?v=jL8TOX4IxLQ"
     },
     {
       "video_id": "yOYZ9heWHWs",
@@ -458,7 +458,7 @@
       "channel_title": "Wes Roth",
       "source_type": "AI-focused channel",
       "published_at": "2026-12-29T10:57:05Z",
-      "view_count": 121217,
+      "view_count": 124516,
       "duration_minutes": 16,
       "url": "https://www.youtube.com/watch?v=yOYZ9heWHWs"
     }
